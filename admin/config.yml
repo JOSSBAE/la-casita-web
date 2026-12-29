@@ -3,6 +3,7 @@ backend:
   repo: JOSSBAE/la-casita-web
   branch: main
   base_url: https://api.netlify.com
+  site_domain: la-casita-web.netlify.app
 
 locale: es
 
