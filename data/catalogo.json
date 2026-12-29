@@ -1,3570 +1,448 @@
 {
   "categorias": [
-    {
-      "id": "abarrotes",
-      "name": "Abarrotes",
-      "emoji": "🛒"
-    },
-    {
-      "id": "bebidas",
-      "name": "Bebidas y Jugos",
-      "emoji": "🥤"
-    },
-    {
-      "id": "botanas",
-      "name": "Sabritas y Botanas",
-      "emoji": "🥔"
-    },
-    {
-      "id": "galletas",
-      "name": "Galletas",
-      "emoji": "🍪"
-    },
-    {
-      "id": "dulces",
-      "name": "Dulces",
-      "emoji": "🍬"
-    },
-    {
-      "id": "chocolates",
-      "name": "Dulces de Chocolate",
-      "emoji": "🍫"
-    },
-    {
-      "id": "sopas",
-      "name": "Sopas Instantáneas",
-      "emoji": "🍜"
-    },
-    {
-      "id": "energetizantes",
-      "name": "Energetizantes",
-      "emoji": "⚡"
-    },
-    {
-      "id": "snacks",
-      "name": "Snacks Preparados",
-      "emoji": "🍟"
-    },
-    {
-      "id": "limpieza",
-      "name": "Limpieza",
-      "emoji": "🧼"
-    },
-    {
-      "id": "mascotas",
-      "name": "Mascotas",
-      "emoji": "🐾"
-    },
-    {
-      "id": "gaming",
-      "name": "Renta de Videojuegos",
-      "emoji": "🎮"
-    }
+    { "id": "abarrotes", "name": "Abarrotes", "emoji": "🛒" },
+    { "id": "bebidas", "name": "Bebidas y Jugos", "emoji": "🥤" },
+    { "id": "botanas", "name": "Sabritas y Botanas", "emoji": "🥔" },
+    { "id": "galletas", "name": "Galletas", "emoji": "🍪" },
+    { "id": "dulces", "name": "Dulces", "emoji": "🍬" },
+    { "id": "chocolates", "name": "Dulces de Chocolate", "emoji": "🍫" },
+    { "id": "sopas", "name": "Sopas Instantáneas", "emoji": "🍜" },
+    { "id": "energetizantes", "name": "Energetizantes", "emoji": "⚡" },
+    { "id": "snacks", "name": "Snacks Preparados", "emoji": "🍟" },
+    { "id": "limpieza", "name": "Limpieza", "emoji": "🧼" },
+    { "id": "mascotas", "name": "Mascotas", "emoji": "🐾" },
+    { "id": "gaming", "name": "Renta de Videojuegos", "emoji": "🎮" }
   ],
   "productos": [
-    {
-      "id": "rifaglobos",
-      "name": "RIFA GLOBOS",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/rifa-globos.webp",
-      "barcode": "29929292"
-    },
-    {
-      "id": "barquillo",
-      "name": "BARQUILLO COOKIS & CREAM",
-      "price": 3,
-      "cat": "dulces",
-      "img": "img/barquillo-cookis-y-cream.webp",
-      "barcode": "603554000000"
-    },
-    {
-      "id": "chiclestatuaje",
-      "name": "CHICLES TATUAJE",
-      "price": 2,
-      "cat": "dulces",
-      "img": "img/chicles-tatuaje.webp",
-      "barcode": "75056377"
-    },
-    {
-      "id": "frujelly",
-      "name": "FRUTTI JELLY",
-      "price": 2,
-      "cat": "dulces",
-      "img": "img/frutti-jelly.webp",
-      "barcode": "SINBARRAS2"
-    },
-    {
-      "id": "chamoy",
-      "name": "CHAMOY CON CHILE",
-      "price": 3,
-      "cat": "dulces",
-      "img": "img/chamoy-con-chile.webp",
-      "barcode": "7501020000000"
-    },
-    {
-      "id": "tutsipop",
-      "name": "TUTSIPOP",
-      "price": 5,
-      "cat": "dulces",
-      "img": "img/tutsipop.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "picalimon",
-      "name": "PICA LIMON Y CHILE",
-      "price": 1,
-      "cat": "dulces",
-      "img": "img/pica-limon-y-chile.webp",
-      "barcode": "812999000000"
-    },
-    {
-      "id": "salchc",
-      "name": "SALCHICHAS CHIMEX",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/salchichas-chimex.webp",
-      "barcode": "987886677"
-    },
-    {
-      "id": "huevo",
-      "name": "HUEVO",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/huevo.webp",
-      "barcode": "20202"
-    },
-    {
-      "id": "pikaros",
-      "name": "PIKAROS",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/pikaros.webp",
-      "barcode": "7500810000000"
-    },
-    {
-      "id": "botanitas",
-      "name": "BOTANITAS MAIZ",
-      "price": 1,
-      "cat": "dulces",
-      "img": "img/botanitas-maiz.webp",
-      "barcode": "229923"
-    },
-    {
-      "id": "chiclosos",
-      "name": "CHICLOSOS CORONADO",
-      "price": 2,
-      "cat": "dulces",
-      "img": "img/chiclosos-coronado.webp",
-      "barcode": "SINBARRAS5"
-    },
-    {
-      "id": "monedas",
-      "name": "MONEDAS CHOCOLATE",
-      "price": 2,
-      "cat": "chocolates",
-      "img": "img/monedas-chocolate.webp",
-      "barcode": "7501090000000"
-    },
-    {
-      "id": "maxair",
-      "name": "MAX AIR",
-      "price": 2,
-      "cat": "dulces",
-      "img": "img/max-air.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "popotix",
-      "name": "POPOTIX POLVO FRUTAS",
-      "price": 2,
-      "cat": "dulces",
-      "img": "img/popotix-polvo-frutas.webp",
-      "barcode": "603554000000"
-    },
-    {
-      "id": "bocadin",
-      "name": "BOCADIN",
-      "price": 2,
-      "cat": "chocolates",
-      "img": "img/bocadin.webp",
-      "barcode": "757528000000"
-    },
-    {
-      "id": "rc237",
-      "name": "RC COLA 237 ML",
-      "price": 7,
-      "cat": "bebidas",
-      "img": "img/rc-cola-237-ml.webp",
-      "barcode": "7501200000000"
-    },
-    {
-      "id": "coco",
-      "name": "DULCE DE COCO ROMPEMUELA",
-      "price": 5,
-      "cat": "dulces",
-      "img": "img/dulce-de-coco-rompemuela.webp",
-      "barcode": "SINBARRAS10"
-    },
-    {
-      "id": "mazapan",
-      "name": "MAZAPAN",
-      "price": 5,
-      "cat": "dulces",
-      "img": "img/mazapan.webp",
-      "barcode": "724869000000"
-    },
-    {
-      "id": "ricaletas",
-      "name": "RICALETAS",
-      "price": 5,
-      "cat": "dulces",
-      "img": "img/ricaletas.webp",
-      "barcode": "659190000000"
-    },
-    {
-      "id": "vasos",
-      "name": "VASOS DESECHABLES",
-      "price": 2.5,
-      "cat": "abarrotes",
-      "img": "img/vasos-desechables.webp",
-      "barcode": "SINBARRAS8"
-    },
-    {
-      "id": "rascaditojug",
-      "name": "RASCADITO JUGUETES",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/rascadito-juguetes.webp",
-      "barcode": "SINBARRAS1"
-    },
-    {
-      "id": "dulces_suaves_colores",
-      "name": "DULCES SUAVES COLORES",
-      "price": 2,
-      "cat": "dulces",
-      "img": "img/dulces-suaves-colores.webp",
-      "barcode": "7500470000000"
-    },
-    {
-      "id": "banderillas",
-      "name": "BANDERILLAS",
-      "price": 5,
-      "cat": "dulces",
-      "img": "img/banderillas.webp",
-      "barcode": "7500530000000"
-    },
-    {
-      "id": "rascadito_anillos",
-      "name": "RASCADITO ANILLOS",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/rascadito-anillos.webp",
-      "barcode": "7502010000000"
-    },
-    {
-      "id": "vaso_cafe_helado",
-      "name": "VASO DE CAFE HELADO",
-      "price": 60,
-      "cat": "snacks",
-      "img": "img/vaso-de-cafe-helado.webp",
-      "barcode": "100220000000"
-    },
-    {
-      "id": "rc600",
-      "name": "RC COLA 600 ML",
-      "price": 16,
-      "cat": "bebidas",
-      "img": "img/rc-cola-600-ml.webp",
-      "barcode": "7501200000000"
-    },
-    {
-      "id": "chiclesbolita",
-      "name": "CHICLES DE BOLITA",
-      "price": 2,
-      "cat": "dulces",
-      "img": "img/chicles-de-bolita.webp",
-      "barcode": "SINBARRAS3"
-    },
-    {
-      "id": "jugoso",
-      "name": "JUGO DE OSOS",
-      "price": 10,
-      "cat": "bebidas",
-      "img": "img/jugo-de-osos.webp",
-      "barcode": "9228283"
-    },
-    {
-      "id": "frutal",
-      "name": "FRUTAL SODA POLVO ACIDULADO FRUTAS",
-      "price": 3,
-      "cat": "dulces",
-      "img": "img/frutal-soda-polvo-acidulado-frutas.webp",
-      "barcode": "603554000000"
-    },
-    {
-      "id": "chipiletas",
-      "name": "CHIPILETAS",
-      "price": 5,
-      "cat": "dulces",
-      "img": "img/chipiletas.webp",
-      "barcode": "812999000000"
-    },
-    {
-      "id": "soloplato",
-      "name": "SOLO PLATO DE NACHOS",
-      "price": 4,
-      "cat": "abarrotes",
-      "img": "img/solo-plato-de-nachos.webp",
-      "barcode": "SINBARRAS6"
-    },
-    {
-      "id": "pikaflak",
-      "name": "SABORINES PIKA FLAKITOS CHAMOY",
-      "price": 5,
-      "cat": "abarrotes",
-      "img": "img/saborines-pika-flakitos-chamoy.webp",
-      "barcode": "SINBARRAS16"
-    },
-    {
-      "id": "ricopollo",
-      "name": "RICO POLLO",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/rico-pollo.webp",
-      "barcode": "7506190000000"
-    },
-    {
-      "id": "saborin",
-      "name": "SABORIN",
-      "price": 5,
-      "cat": "abarrotes",
-      "img": "img/saborin.webp",
-      "barcode": "SINBARRAS9"
-    },
-    {
-      "id": "picalimonsal",
-      "name": "PICA LIMON Y SAL",
-      "price": 1,
-      "cat": "dulces",
-      "img": "img/pica-limon-y-sal.webp",
-      "barcode": "812999000000"
-    },
-    {
-      "id": "heladon",
-      "name": "HELADO EN VASO NORMAL COOKIS AND CREAM",
-      "price": 15,
-      "cat": "snacks",
-      "img": "img/helado-en-vaso-normal-cookis-and-cream.webp",
-      "barcode": "78742366852"
-    },
-    {
-      "id": "rc2",
-      "name": "RC COLA 2 L",
-      "price": 30,
-      "cat": "bebidas",
-      "img": "img/rc-cola-2-l.webp",
-      "barcode": "6717401"
-    },
-    {
-      "id": "canelam",
-      "name": "CANELA MOLIDA",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/canela-molida.webp",
-      "barcode": "SINBARRAS12"
-    },
-    {
-      "id": "oreop",
-      "name": "OREO PEQUEÑA",
-      "price": 12,
-      "cat": "galletas",
-      "img": "img/oreo-pequena.webp",
-      "barcode": "7622210000000"
-    },
-    {
-      "id": "chilem",
-      "name": "CHILE MOLIDO",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/chile-molido.webp",
-      "barcode": "SINBARRAS14"
-    },
-    {
-      "id": "malvaviscos",
-      "name": "MALVAVISCOS DE PAQUETITO",
-      "price": 5,
-      "cat": "dulces",
-      "img": "img/malvaviscos-de-paquetito.webp",
-      "barcode": "724869000000"
-    },
-    {
-      "id": "pelon",
-      "name": "PELON MINI",
-      "price": 4,
-      "cat": "dulces",
-      "img": "img/pelon-mini.webp",
-      "barcode": "719886000000"
-    },
-    {
-      "id": "coca25",
-      "name": "COCA COLA 2.5LT",
-      "price": 42,
-      "cat": "bebidas",
-      "img": "img/coca-cola-2-5lt.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "truenoc",
-      "name": "TRUENO CANGREJO",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/trueno-cangrejo.webp",
-      "barcode": "603554000000"
-    },
-    {
-      "id": "royal",
-      "name": "ROYAL",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/royal.webp",
-      "barcode": "SINBARRAS13"
-    },
-    {
-      "id": "sapito",
-      "name": "SAPITO CHOCOLATE",
-      "price": 5,
-      "cat": "chocolates",
-      "img": "img/sapito-chocolate.webp",
-      "barcode": "7502230000000"
-    },
-    {
-      "id": "bicarb",
-      "name": "BICARBONATO",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/bicarbonato.webp",
-      "barcode": "SINBARRAS15"
-    },
-    {
-      "id": "rockaleta",
-      "name": "ROCKALETA",
-      "price": 8,
-      "cat": "dulces",
-      "img": "img/rockaleta.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "coronado",
-      "name": "PALETA CORONADO DE CAJETA",
-      "price": 3,
-      "cat": "dulces",
-      "img": "img/paleta-coronado-de-cajeta.webp",
-      "barcode": "XUQV17691"
-    },
-    {
-      "id": "salchb",
-      "name": "SALCHICHAS BAFAR",
-      "price": 4,
-      "cat": "abarrotes",
-      "img": "img/salchichas-bafar.webp",
-      "barcode": "7501520000000"
-    },
-    {
-      "id": "jugobf",
-      "name": "JUGO BIDA FRESA",
-      "price": 17,
-      "cat": "bebidas",
-      "img": "img/jugo-bida-fresa.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "rc355",
-      "name": "RC COLA 355 ML",
-      "price": 13,
-      "cat": "bebidas",
-      "img": "img/rc-cola-355-ml.webp",
-      "barcode": "7501200000000"
-    },
-    {
-      "id": "truenoh",
-      "name": "TRUENO HUEVITO",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/trueno-huevito.webp",
-      "barcode": "603554000000"
-    },
-    {
-      "id": "pralina",
-      "name": "PRALINA CHOCOLATE TIPO FERRERO",
-      "price": 10,
-      "cat": "chocolates",
-      "img": "img/pralina-chocolate-tipo-ferrero.webp",
-      "barcode": "7500530000000"
-    },
-    {
-      "id": "coca600",
-      "name": "COCA 600ML",
-      "price": 25,
-      "cat": "bebidas",
-      "img": "img/coca-600ml.webp",
-      "barcode": "75007614"
-    },
-    {
-      "id": "cremino",
-      "name": "CREMINO",
-      "price": 4,
-      "cat": "chocolates",
-      "img": "img/cremino.webp",
-      "barcode": "75024635"
-    },
-    {
-      "id": "nissincp",
-      "name": "SOPA NISSIN CAMARON PICANTE",
-      "price": 17,
-      "cat": "sopas",
-      "img": "img/sopa-nissin-camaron-picante.webp",
-      "barcode": "7503060000000"
-    },
-    {
-      "id": "nissinc",
-      "name": "SOPA NISSIN CAMARON, HABANERO Y LIMON",
-      "price": 17,
-      "cat": "sopas",
-      "img": "img/sopa-nissin-camaron-habanero-y-limon.webp",
-      "barcode": "7503060000000"
-    },
-    {
-      "id": "nachos",
-      "name": "NACHOS CON QUESO Y JALAPEÑO 120G",
-      "price": 30,
-      "cat": "snacks",
-      "img": "img/nachos-con-queso-y-jalapeno-120g.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "palomitas_cheddar",
-      "name": "PALOMITAS CHEDDAR",
-      "price": 6,
-      "cat": "botanas",
-      "img": "img/palomitas-cheddar.webp",
-      "barcode": "7503020000000"
-    },
-    {
-      "id": "croquetas_kg",
-      "name": "CROQUETAS",
-      "price": 44,
-      "cat": "mascotas",
-      "img": "img/croquetas.webp",
-      "barcode": "SINBARRAS18"
-    },
-    {
-      "id": "topsalsa",
-      "name": "TOP TOP SALSA NEGRA",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/top-top-salsa-negra.webp",
-      "barcode": "7500370000000"
-    },
-    {
-      "id": "sunchos",
-      "name": "SUNCHOS",
-      "price": 2,
-      "cat": "dulces",
-      "img": "img/sunchos.webp",
-      "barcode": "SINBARRAS17"
-    },
-    {
-      "id": "polvorones_suelto",
-      "name": "POLVORONES SUELTO",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/polvorones-suelto.webp",
-      "barcode": "8767777777"
-    },
-    {
-      "id": "palomitas",
-      "name": "PALOMITAS",
-      "price": 16,
-      "cat": "abarrotes",
-      "img": "img/palomitas.webp",
-      "barcode": "20857004"
-    },
-    {
-      "id": "voltblue",
-      "name": "VOLT AZUL BAJO",
-      "price": 23,
-      "cat": "energetizantes",
-      "img": "img/volt-azul-bajo.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "knorr",
-      "name": "KNORR SUIZA",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/knorr-suiza.webp",
-      "barcode": "7506190000000"
-    },
-    {
-      "id": "jugobm",
-      "name": "JUGO BIDA MANGO",
-      "price": 17,
-      "cat": "bebidas",
-      "img": "img/jugo-bida-mango.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "maruchan2",
-      "name": "MARUCHAN SABOR CAMARON, LIMON Y HABANERO",
-      "price": 14,
-      "cat": "sopas",
-      "img": "img/maruchan-sabor-camaron-limon-y-habanero.webp",
-      "barcode": "41789002960"
-    },
-    {
-      "id": "frutzuco",
-      "name": "FRUTZUCO POLVO FRUTAS",
-      "price": 4,
-      "cat": "dulces",
-      "img": "img/frutzuco-polvo-frutas.webp",
-      "barcode": "603554000000"
-    },
-    {
-      "id": "pinachil",
-      "name": "PALETA PIÑA CHILOSA",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/paleta-pina-chilosa.webp",
-      "barcode": "7503010000000"
-    },
-    {
-      "id": "cheetosn",
-      "name": "CHEETOS NARANJAS",
-      "price": 12,
-      "cat": "botanas",
-      "img": "img/cheetos-naranjas.webp",
-      "barcode": "SINBARRAS21"
-    },
-    {
-      "id": "cucharas",
-      "name": "CUCHARAS PLASTICO",
-      "price": 2,
-      "cat": "abarrotes",
-      "img": "img/cucharas-plastico.webp",
-      "barcode": "SINBARRAS11"
-    },
-    {
-      "id": "crujfh",
-      "name": "CRUJIENTES FLAMIN HOT",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/crujientes-flamin-hot.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "voltyel",
-      "name": "VOLT YELLOW",
-      "price": 23,
-      "cat": "energetizantes",
-      "img": "img/volt-yellow.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "jugobmz",
-      "name": "JUGO BIDA MANZANA",
-      "price": 17,
-      "cat": "bebidas",
-      "img": "img/jugo-bida-manzana.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "paletak",
-      "name": "PALETA TAKIS",
-      "price": 12,
-      "cat": "dulces",
-      "img": "img/paleta-takis.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "nissinhs",
-      "name": "SOPA NISSIN HOT SAUCE CON CAMARON",
-      "price": 17,
-      "cat": "sopas",
-      "img": "img/sopa-nissin-hot-sauce-con-camaron.webp",
-      "barcode": "7503060000000"
-    },
-    {
-      "id": "lucasm",
-      "name": "LUCAS MUECAS",
-      "price": 13,
-      "cat": "dulces",
-      "img": "img/lucas-muecas.webp",
-      "barcode": "7502230000000"
-    },
-    {
-      "id": "bubbaloo",
-      "name": "BUBBALOO",
-      "price": 2,
-      "cat": "dulces",
-      "img": "img/bubbaloo.webp",
-      "barcode": "75073244"
-    },
-    {
-      "id": "nissinp",
-      "name": "SOPA NISSIN POLLO",
-      "price": 17,
-      "cat": "sopas",
-      "img": "img/sopa-nissin-pollo.webp",
-      "barcode": "70662140031"
-    },
-    {
-      "id": "pachicleta",
-      "name": "PACHICLETA FUEGO",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/pachicleta-fuego.webp",
-      "barcode": "744218000000"
-    },
-    {
-      "id": "doritosd",
-      "name": "DORITOS DINAMITA",
-      "price": 21,
-      "cat": "botanas",
-      "img": "img/doritos-dinamita.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "jugobu",
-      "name": "JUGO BIDA UVA",
-      "price": 17,
-      "cat": "bebidas",
-      "img": "img/jugo-bida-uva.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "nissinhp",
-      "name": "SOPAS NISSIN HOT SAUCE SABOR POLLO",
-      "price": 17,
-      "cat": "sopas",
-      "img": "img/sopas-nissin-hot-sauce-sabor-pollo.webp",
-      "barcode": "70662242032"
-    },
-    {
-      "id": "sandichil",
-      "name": "PALETA SANDIA CHILOSA",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/paleta-sandia-chilosa.webp",
-      "barcode": "100101000000"
-    },
-    {
-      "id": "tangp",
-      "name": "TANG DE PIÑA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/tang-de-pina.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "heladog",
-      "name": "HELADO EN VASO GRANDE COOKIS AND CREAM",
-      "price": 18,
-      "cat": "snacks",
-      "img": "img/helado-en-vaso-grande-cookis-and-cream.webp",
-      "barcode": "787424000000"
-    },
-    {
-      "id": "chizitos",
-      "name": "CHIZITOS ATREVIDOS",
-      "price": 12,
-      "cat": "botanas",
-      "img": "img/chizitos-atrevidos.webp",
-      "barcode": "6666666677"
-    },
-    {
-      "id": "coca25d",
-      "name": "COCA 2.5L DESECHABLE",
-      "price": 53,
-      "cat": "bebidas",
-      "img": "img/coca-2-5l-desechable.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "chicharron_preparado",
-      "name": "CHICHARRON PREPARADO",
-      "price": 35,
-      "cat": "snacks",
-      "img": "img/chicharron-preparado.webp",
-      "barcode": "SINBARRAS19"
-    },
-    {
-      "id": "helado_napolitano_n",
-      "name": "HELADO NAPOLITANO NORMAL 3 BOLAS",
-      "price": 15,
-      "cat": "snacks",
-      "img": "img/helado-napolitano-normal.webp",
-      "barcode": "29929293"
-    },
-    {
-      "id": "helado_napolitano_g",
-      "name": "HELADO NAPOLITANO GRANDE 4 BOLAS",
-      "price": 18,
-      "cat": "snacks",
-      "img": "img/helado-napolitano-grande.webp",
-      "barcode": "209393393"
-    },
-    {
-      "id": "chipsf",
-      "name": "CHIPS FUEGO",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/chips-fuego.webp",
-      "barcode": "757528000000"
-    },
-    {
-      "id": "voltdark",
-      "name": "VOLT DARK",
-      "price": 23,
-      "cat": "energetizantes",
-      "img": "img/volt-dark.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "palanquetas",
-      "name": "PALANQUETAS GRANDES",
-      "price": 11,
-      "cat": "dulces",
-      "img": "img/palanquetas-grandes.webp",
-      "barcode": "674548000000"
-    },
-    {
-      "id": "bidau",
-      "name": "BIDA DE UVA LATA",
-      "price": 18,
-      "cat": "bebidas",
-      "img": "img/bida-de-uva-lata.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "lucasp",
-      "name": "LUCAS PANZON CHAMOY",
-      "price": 13,
-      "cat": "dulces",
-      "img": "img/lucas-panzon-chamoy.webp",
-      "barcode": "7502230000000"
-    },
-    {
-      "id": "suavics",
-      "name": "SUAVITEL CUIDADO SUPERIOR",
-      "price": 24,
-      "cat": "limpieza",
-      "img": "img/suavitel-cuidado-superior.webp",
-      "barcode": "7509550000000"
-    },
-    {
-      "id": "tangt",
-      "name": "TANG TAMARINDO",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/tang-tamarindo.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "tangm",
-      "name": "TANG DE MANDARINA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/tang-de-mandarina.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "dona_chocolate",
-      "name": "DONA CHOCOLATE",
-      "price": 15,
-      "cat": "snacks",
-      "img": "img/dona-chocolate.webp",
-      "barcode": "7503050000000"
-    },
-    {
-      "id": "lucasgus",
-      "name": "LUCAS GUSANO",
-      "price": 13,
-      "cat": "dulces",
-      "img": "img/lucas-gusano.webp",
-      "barcode": "8865677"
-    },
-    {
-      "id": "mini_skwinkles",
-      "name": "MINI SKWINKLES",
-      "price": 8,
-      "cat": "dulces",
-      "img": "img/mini-skwinkles.webp",
-      "barcode": "SINBARRAS100"
-    },
-    {
-      "id": "crakisf",
-      "name": "CRAKIS FUEGO",
-      "price": 27,
-      "cat": "botanas",
-      "img": "img/crakis-fuego.webp",
-      "barcode": "20804039"
-    },
-    {
-      "id": "churrufh",
-      "name": "CHURRUMAIS FLAMIN HOT",
-      "price": 17,
-      "cat": "botanas",
-      "img": "img/churrumais-flamin-hot.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "bizcoch",
-      "name": "GALLETAS BIZCOCHITOS",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/galletas-bizcochitos.webp",
-      "barcode": "724865000000"
-    },
-    {
-      "id": "pancremas",
-      "name": "GALLETAS PANCREMAS",
-      "price": 21,
-      "cat": "galletas",
-      "img": "img/galletas-pancremas.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "cheetosj",
-      "name": "CHEETOS JALAPEÑO",
-      "price": 19,
-      "cat": "botanas",
-      "img": "img/cheetos-jalapeno.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "coca3",
-      "name": "COCA COLA 3L",
-      "price": 52,
-      "cat": "bebidas",
-      "img": "img/coca-cola-3l.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "zuko_jamaica",
-      "name": "ZUKO JAMAICA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/zuko-jamaica.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "soles",
-      "name": "GALLETAS SOLES",
-      "price": 25,
-      "cat": "galletas",
-      "img": "img/galletas-soles.webp",
-      "barcode": "724865000000"
-    },
-    {
-      "id": "fuze",
-      "name": "FUZE TEA",
-      "price": 25,
-      "cat": "bebidas",
-      "img": "img/fuze-tea.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "spaghet",
-      "name": "PASTA SPAGHETTI",
-      "price": 27,
-      "cat": "abarrotes",
-      "img": "img/pasta-spaghetti.webp",
-      "barcode": "7501790000000"
-    },
-    {
-      "id": "churrug",
-      "name": "CHURRUMAIS GRANDES",
-      "price": 17,
-      "cat": "botanas",
-      "img": "img/churrumais-grandes.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "canela",
-      "name": "CANELA",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/canela.webp",
-      "barcode": "SINBARRAS24"
-    },
-    {
-      "id": "aguabm",
-      "name": "AGUA BLUEBAY SABOR MANGO",
-      "price": 10,
-      "cat": "bebidas",
-      "img": "img/agua-bluebay-sabor-mango.webp",
-      "barcode": "20086206"
-    },
-    {
-      "id": "bidam",
-      "name": "BIDA DE MANGO LATA",
-      "price": 18,
-      "cat": "bebidas",
-      "img": "img/bida-de-mango-lata.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "mangochil",
-      "name": "PALETA MANGO CHILOSA",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/paleta-mango-chilosa.webp",
-      "barcode": "20102992"
-    },
-    {
-      "id": "bizcoch2",
-      "name": "BIZCOCHITOS SUPER",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/bizcochitos-super.webp",
-      "barcode": "724865000000"
-    },
-    {
-      "id": "bubulubu",
-      "name": "BUBU LUBU",
-      "price": 14,
-      "cat": "chocolates",
-      "img": "img/bubu-lubu.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "paletabx",
-      "name": "PALETA BUBBALO XTREME",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/paleta-bubbalo-xtreme.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "tangf",
-      "name": "TANG DE FRESA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/tang-de-fresa.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "tangh",
-      "name": "TANG DE HORCHATA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/tang-de-horchata.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "te_negro",
-      "name": "GREAT VALUE TE NEGRO",
-      "price": 15,
-      "cat": "abarrotes",
-      "img": "img/great-value-te-negro.webp",
-      "barcode": "7506500000000"
-    },
-    {
-      "id": "nissind",
-      "name": "SOPA NISSIN DIABLO",
-      "price": 17,
-      "cat": "sopas",
-      "img": "img/sopa-nissin-diablo.webp",
-      "barcode": "7503020000000"
-    },
-    {
-      "id": "sopabr",
-      "name": "SOPA RES BOLSA",
-      "price": 12,
-      "cat": "sopas",
-      "img": "img/sopa-bolsa-res.webp",
-      "barcode": "7506500000000"
-    },
-    {
-      "id": "frijollata",
-      "name": "FRIJOL LATA MOLIDO",
-      "price": 18,
-      "cat": "abarrotes",
-      "img": "img/frijol-lata-molido.webp",
-      "barcode": "977887"
-    },
-    {
-      "id": "suerox",
-      "name": "SUEROX",
-      "price": 22,
-      "cat": "abarrotes",
-      "img": "img/suerox.webp",
-      "barcode": "9999999099"
-    },
-    {
-      "id": "media_crema",
-      "name": "MEDIA CREMA",
-      "price": 23,
-      "cat": "abarrotes",
-      "img": "img/media-crema.webp",
-      "barcode": "MEDIA CREMA"
-    },
-    {
-      "id": "bolsa_mediana_negra",
-      "name": "BOLSA MEDIANA NEGRA",
-      "price": 5,
-      "cat": "abarrotes",
-      "img": "img/bolsa-mediana-negra.webp",
-      "barcode": "BOLS"
-    },
-    {
-      "id": "chiclescanels",
-      "name": "CHICLES CANELS",
-      "price": 1.5,
-      "cat": "dulces",
-      "img": "img/chicles-canels.webp",
-      "barcode": "18804002410"
-    },
-    {
-      "id": "powerblue",
-      "name": "POWERADE AZUL",
-      "price": 34,
-      "cat": "energetizantes",
-      "img": "img/powerade-azul.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "coca15",
-      "name": "COCA COLA 1.5",
-      "price": 32,
-      "cat": "bebidas",
-      "img": "img/coca-cola-1-5.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "paupau",
-      "name": "PAU PAU",
-      "price": 10,
-      "cat": "bebidas",
-      "img": "img/pau-pau.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "chipotles",
-      "name": "CHIPOTLES",
-      "price": 19,
-      "cat": "botanas",
-      "img": "img/chipotles.webp",
-      "barcode": "7500810000000"
-    },
-    {
-      "id": "tostitosfh",
-      "name": "TOSTITOS FLAMIN HOT",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/tostitos-flamin-hot.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "cloro",
-      "name": "CLORO",
-      "price": 22,
-      "cat": "limpieza",
-      "img": "img/cloro.webp",
-      "barcode": "75000615"
-    },
-    {
-      "id": "globitos",
-      "name": "GALLETAS GLOBITOS",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/galletas-globitos.webp",
-      "barcode": "724865000000"
-    },
-    {
-      "id": "papasfue",
-      "name": "PAPAS FUEGO",
-      "price": 17,
-      "cat": "botanas",
-      "img": "img/papas-fuego.webp",
-      "barcode": "7506500000000"
-    },
-    {
-      "id": "limones",
-      "name": "GALLETA LIMONES",
-      "price": 25,
-      "cat": "galletas",
-      "img": "img/galleta-limones.webp",
-      "barcode": "724865000000"
-    },
-    {
-      "id": "empchoc",
-      "name": "EMPERADOR DE CHOCOLATE",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/emperador-de-chocolate.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "voltpink",
-      "name": "VOLT PINK",
-      "price": 23,
-      "cat": "energetizantes",
-      "img": "img/volt-pink.webp",
-      "barcode": "7506240000000"
-    },
-    {
-      "id": "jabonp",
-      "name": "JABON PRINCESA AZUL",
-      "price": 15,
-      "cat": "limpieza",
-      "img": "img/jabon-princesa-azul.webp",
-      "barcode": "7502250000000"
-    },
-    {
-      "id": "cafe",
-      "name": "CAFE EN SOBRE",
-      "price": 17,
-      "cat": "abarrotes",
-      "img": "img/cafe-en-sobre.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "aguabf",
-      "name": "AGUA BLUEBAY SABOR FRESA",
-      "price": 10,
-      "cat": "bebidas",
-      "img": "img/agua-bluebay-sabor-fresa.webp",
-      "barcode": "20857936"
-    },
-    {
-      "id": "zuko_limon",
-      "name": "ZUKO LIMON",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/zuko-limon.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "hallsn",
-      "name": "HALLS NEGROS",
-      "price": 10,
-      "cat": "dulces",
-      "img": "img/halls-negros.webp",
-      "barcode": "7622210000000"
-    },
-    {
-      "id": "manita",
-      "name": "MANITA ELASTICA JUGUETE CON BOLSITA DE DULCE",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/manzanita.webp",
-      "barcode": "7503020000000"
-    },
-    {
-      "id": "maruchan",
-      "name": "MARUCHAN CAMARON PICANTE",
-      "price": 14,
-      "cat": "sopas",
-      "img": "img/maruchan-camaron-picante.webp",
-      "barcode": "41789002984"
-    },
-    {
-      "id": "saborig",
-      "name": "SABRITONES ORIGINAL",
-      "price": 17,
-      "cat": "botanas",
-      "img": "img/sabritones-original.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "suaviy",
-      "name": "SUAVITEL AMARILLO",
-      "price": 24,
-      "cat": "limpieza",
-      "img": "img/suavitel-amarillo.webp",
-      "barcode": "7509550000000"
-    },
-    {
-      "id": "aguall",
-      "name": "AGUA DE LITRO BLUEBAY LIMON",
-      "price": 18,
-      "cat": "bebidas",
-      "img": "img/agua-de-litro-bluebay-limon.webp",
-      "barcode": "20805494"
-    },
-    {
-      "id": "valle3l",
-      "name": "JUGO DEL VALLE FRUT 3 LITROS",
-      "price": 48,
-      "cat": "bebidas",
-      "img": "img/jugo-del-valle-frut-3-litros.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "dona_fresa",
-      "name": "DONA FRESA",
-      "price": 15,
-      "cat": "snacks",
-      "img": "img/dona-fresa.webp",
-      "barcode": "7503050000000"
-    },
-    {
-      "id": "picafre",
-      "name": "PALETA PICA FRESA",
-      "price": 10,
-      "cat": "dulces",
-      "img": "img/paleta-pica-fresa.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "aceitejusto",
-      "name": "ACEITE JUSTO VEGETAL 800ML",
-      "price": 33,
-      "cat": "abarrotes",
-      "img": "img/aceite-justo-vegetal-800ml.webp",
-      "barcode": "7501040000000"
-    },
-    {
-      "id": "fanta25",
-      "name": "FANTA 2.5L",
-      "price": 43,
-      "cat": "bebidas",
-      "img": "img/fanta-2-5l.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "focaliq",
-      "name": "DETERGENTE FOCA LIQUIDO",
-      "price": 22,
-      "cat": "limpieza",
-      "img": "img/detergente-foca-liquido.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "pure",
-      "name": "PURE DE TOMATE 354G",
-      "price": 18,
-      "cat": "abarrotes",
-      "img": "img/pure-de-tomate-354g.webp",
-      "barcode": "7501080000000"
-    },
-    {
-      "id": "troddosa",
-      "name": "TRODDOS ATREVIDOS",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/troddos-atrevidos.webp",
-      "barcode": "99887766677"
-    },
-    {
-      "id": "jumexp",
-      "name": "JUMEX PIÑA O PIÑA COCO 960ML",
-      "price": 32,
-      "cat": "bebidas",
-      "img": "img/jumex-pina-o-pina-coco-960ml.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "fresca25",
-      "name": "FRESCA 2.5L",
-      "price": 43,
-      "cat": "bebidas",
-      "img": "img/fresca-2-5l.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "maruchanpiquin",
-      "name": "MARUCHAN CHILE PIQUIN",
-      "price": 18,
-      "cat": "sopas",
-      "img": "img/maruchan-piquin.webp",
-      "barcode": "41789001987"
-    },
-    {
-      "id": "zuko_pina_colada",
-      "name": "ZUKO PIÑA COLADA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/zuko-pina-colada.webp",
-      "barcode": "7503060000000"
-    },
-    {
-      "id": "zuko_te_negro",
-      "name": "ZUKO TE NEGRO",
-      "price": 13,
-      "cat": "abarrotes",
-      "img": "img/zuko-te-negro.webp",
-      "barcode": "92929822"
-    },
-    {
-      "id": "pico_mix_cheddar",
-      "name": "PICO MIX CHEDDAR",
-      "price": 16,
-      "cat": "botanas",
-      "img": "img/pico-mix-cheddar.webp",
-      "barcode": "15030597"
-    },
-    {
-      "id": "tostitos",
-      "name": "TOSTITOS 50G",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/tostitos-50g.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "cheetosfh",
-      "name": "CHEETOS FLAMIN HOT 55G",
-      "price": 19,
-      "cat": "botanas",
-      "img": "img/cheetos-flamin-hot-55g.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "cheetosp",
-      "name": "CHEETOS POFF",
-      "price": 19,
-      "cat": "botanas",
-      "img": "img/cheetos-poff.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "emppir",
-      "name": "EMPERADOR PIRUETAS 115G",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/emperador-piruetas-115g.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "crakisr",
-      "name": "CRAKIS RULADAS",
-      "price": 27,
-      "cat": "botanas",
-      "img": "img/crakis-ruladas.webp",
-      "barcode": "20085490"
-    },
-    {
-      "id": "zuko_mango",
-      "name": "ZUKO MANGO",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/zuko-mango.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "zuko_tamarindo",
-      "name": "ZUKO TAMARINDO",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/zuko-tamarindo.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "garrafon",
-      "name": "GARRAFON DE AGUA",
-      "price": 18,
-      "cat": "abarrotes",
-      "img": "img/garrafon-de-agua.webp",
-      "barcode": "9192929293"
-    },
-    {
-      "id": "papasq",
-      "name": "PAPAS QUESO",
-      "price": 17,
-      "cat": "botanas",
-      "img": "img/papas-queso.webp",
-      "barcode": "7506500000000"
-    },
-    {
-      "id": "arcoiris",
-      "name": "GALLETA ARCOIRIS",
-      "price": 20,
-      "cat": "galletas",
-      "img": "img/galleta-arcoiris.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "cremaxv",
-      "name": "CREMAX VAINILLA GRANDES",
-      "price": 33,
-      "cat": "galletas",
-      "img": "img/cremax-vainilla-grandes.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "crakisq",
-      "name": "CRAKIS QUICKA RICOS",
-      "price": 26,
-      "cat": "botanas",
-      "img": "img/crakis-quicka-ricos.webp",
-      "barcode": "20089207"
-    },
-    {
-      "id": "zuko_horchata",
-      "name": "ZUKO SABOR HORCHATA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/zuko-sabor-horchata.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "fuzefr",
-      "name": "FUZE TEA SABOR FRUTOS ROJOS",
-      "price": 23,
-      "cat": "bebidas",
-      "img": "img/fuze-tea-sabor-frutos-rojos.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "hallsm",
-      "name": "HALLS MIEL Y LIMON",
-      "price": 10,
-      "cat": "dulces",
-      "img": "img/halls-miel-y-limon.webp",
-      "barcode": "7622210000000"
-    },
-    {
-      "id": "waferf",
-      "name": "WAFER SABOR FRESA",
-      "price": 5,
-      "cat": "galletas",
-      "img": "img/wafer-sabor-fresa.webp",
-      "barcode": "7406230000000"
-    },
-    {
-      "id": "agualf",
-      "name": "AGUA DE LITRO BLUEBAY FRESA",
-      "price": 18,
-      "cat": "bebidas",
-      "img": "img/agua-de-litro-bluebay-fresa.webp",
-      "barcode": "20805517"
-    },
-    {
-      "id": "catsup",
-      "name": "CATSUP 380G",
-      "price": 15,
-      "cat": "abarrotes",
-      "img": "img/catsup-380g.webp",
-      "barcode": "7501020000000"
-    },
-    {
-      "id": "troyanasc",
-      "name": "TROYANAS CHOCOLATE",
-      "price": 14,
-      "cat": "galletas",
-      "img": "img/troyanas-chocolate.webp",
-      "barcode": "766543000000000"
-    },
-    {
-      "id": "jugobu2",
-      "name": "JUGO BIDA UVA 946ML",
-      "price": 28,
-      "cat": "bebidas",
-      "img": "img/jugo-bida-uva-946ml.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "troddoss",
-      "name": "TRODDOS SALSA NEGRA",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/troddos-salsa-negra.webp",
-      "barcode": "7501480000000"
-    },
-    {
-      "id": "bunuelos",
-      "name": "BUÑUELOS",
-      "price": 15,
-      "cat": "galletas",
-      "img": "img/bunuelos.webp",
-      "barcode": "7503020000000"
-    },
-    {
-      "id": "mayopeq",
-      "name": "MAYONESA PEQUEÑA",
-      "price": 25,
-      "cat": "abarrotes",
-      "img": "img/mayonesa-pequena.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "mayolimp",
-      "name": "MAYONESA LIMON PEQUEÑA",
-      "price": 29,
-      "cat": "abarrotes",
-      "img": "img/mayonesa-limon-pequena.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "nissinq",
-      "name": "SOPA NISSIN QUESO JALAPEÑO",
-      "price": 17,
-      "cat": "sopas",
-      "img": "img/sopa-nissin-queso-jalapeno.webp",
-      "barcode": "7503020000000"
-    },
-    {
-      "id": "gvsopapq",
-      "name": "GREAT VALUE SOPA CHILE PIQUIN",
-      "price": 15,
-      "cat": "sopas",
-      "img": "img/gv-sopa-piquin.webp",
-      "barcode": "7506500000000"
-    },
-    {
-      "id": "sopabp",
-      "name": "SOPA BOLSA POLLO",
-      "price": 12,
-      "cat": "sopas",
-      "img": "img/sopa-bolsa-pollo.webp",
-      "barcode": "7506500000000"
-    },
-    {
-      "id": "frijol",
-      "name": "FRIJOL REFRITO NEGRO SIERRA",
-      "price": 18,
-      "cat": "abarrotes",
-      "img": "img/frijol-sierra-refrito.webp",
-      "barcode": "98877766"
-    },
-    {
-      "id": "cloro_chico",
-      "name": "CLORO CHICO",
-      "price": 9,
-      "cat": "limpieza",
-      "img": "img/clorochico.webp",
-      "barcode": "98667888"
-    },
-    {
-      "id": "cheetost",
-      "name": "CHEETOS TORCIDITOS",
-      "price": 19,
-      "cat": "botanas",
-      "img": "img/cheetos-torciditos.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "truenop",
-      "name": "TRUENO POP",
-      "price": 3,
-      "cat": "dulces",
-      "img": "img/trueno-pop.webp",
-      "barcode": "603554000000"
-    },
-    {
-      "id": "topchili",
-      "name": "TOP TOP HOT CHILI",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/top-top-hot-chili.webp",
-      "barcode": "7500370000000"
-    },
-    {
-      "id": "tostadas",
-      "name": "TOSTADAS",
-      "price": 25,
-      "cat": "abarrotes",
-      "img": "img/tostadas.webp",
-      "barcode": "102929"
-    },
-    {
-      "id": "fresca",
-      "name": "FRESCA",
-      "price": 23,
-      "cat": "bebidas",
-      "img": "img/fresca.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "sabcj",
-      "name": "SABRITAS CRUJIENTE JALAPEÑO",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/sabritas-crujiente-jalapeno.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "cheetoscol",
-      "name": "CHEETOS COLMILLOS",
-      "price": 16,
-      "cat": "botanas",
-      "img": "img/cheetos-colmillos.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "uffor",
-      "name": "UFFO RES",
-      "price": 26,
-      "cat": "sopas",
-      "img": "img/uffo-res.webp",
-      "barcode": "70662248164"
-    },
-    {
-      "id": "marias",
-      "name": "GALLETAS MARIAS",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/galletas-marias.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "soda",
-      "name": "GALLETA SODA",
-      "price": 24,
-      "cat": "galletas",
-      "img": "img/galleta-soda.webp",
-      "barcode": "724865000000"
-    },
-    {
-      "id": "cacahuate_japones",
-      "name": "CACAHUATE JAPONES",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/cacahuate-japones.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "florec",
-      "name": "FLORENTINAS SABOR CAJETA",
-      "price": 18,
-      "cat": "galletas",
-      "img": "img/florentinas-sabor-cajeta.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "foca",
-      "name": "DETERGENTE FOCA",
-      "price": 25,
-      "cat": "limpieza",
-      "img": "img/detergente-foca.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "sabado",
-      "name": "SABRITAS ADOBADAS",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/sabritas-adobadas.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "azucarm",
-      "name": "AZUCAR MERZA 450G",
-      "price": 15,
-      "cat": "abarrotes",
-      "img": "img/azucar-merza-450g.webp",
-      "barcode": "7503010000000"
-    },
-    {
-      "id": "chokis",
-      "name": "CHOKIS",
-      "price": 20,
-      "cat": "galletas",
-      "img": "img/chokis.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "jabonz",
-      "name": "JABON ZOTE",
-      "price": 15,
-      "cat": "limpieza",
-      "img": "img/jabon-zote.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "cremaxg",
-      "name": "CREMAX GRANDES CHOCOLATE",
-      "price": 33,
-      "cat": "galletas",
-      "img": "img/cremax-grandes-chocolate.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "sabfh",
-      "name": "SABRITAS FLAMIN HOT",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/sabritas-flamin-hot.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "zuko_manzana",
-      "name": "ZUKO MANZANA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/zuko-manzana.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "yoghurt",
-      "name": "YOGHURT DE FRESA",
-      "price": 12,
-      "cat": "abarrotes",
-      "img": "img/yoghurt-de-fresa.webp",
-      "barcode": "7501020000000"
-    },
-    {
-      "id": "elotechil",
-      "name": "PALETA ELOTE CHILOSA",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/paleta-elote-chilosa.webp",
-      "barcode": "7503010000000"
-    },
-    {
-      "id": "empsenso",
-      "name": "EMPERADOR SENSO",
-      "price": 24,
-      "cat": "galletas",
-      "img": "img/emperador-senso.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "pinol",
-      "name": "PINOL 250ML",
-      "price": 14,
-      "cat": "limpieza",
-      "img": "img/pinol-250ml.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "tangu",
-      "name": "TANG DE UVA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/tang-de-uva.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "sponch",
-      "name": "GALLETAS SPONCH",
-      "price": 28,
-      "cat": "galletas",
-      "img": "img/galletas-sponch.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "tubopr",
-      "name": "TUBO DE PRINCIPE DE CHOCOLATE",
-      "price": 36,
-      "cat": "galletas",
-      "img": "img/tubo-de-principe-de-chocolate.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "sabrejitas",
-      "name": "SABRITONES REJITAS",
-      "price": 17,
-      "cat": "botanas",
-      "img": "img/sabritones-rejitas.webp",
-      "barcode": "9928270000000"
-    },
-    {
-      "id": "vasito",
-      "name": "VASITO TAMARINDO",
-      "price": 12,
-      "cat": "dulces",
-      "img": "img/vasito-tamarindo.webp",
-      "barcode": "7503010000000"
-    },
-    {
-      "id": "powerrojo",
-      "name": "POWER ROJO",
-      "price": 32,
-      "cat": "energetizantes",
-      "img": "img/power-rojo.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "pakfh",
-      "name": "PAKETAXO XTRA FLAMIN HOT NORMAL",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/paketaxo-xtra-flamin-hot-normal.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "troyanasco",
-      "name": "TROYANAS COMBINADO",
-      "price": 14,
-      "cat": "galletas",
-      "img": "img/troyanas-combinado.webp",
-      "barcode": "38629002365"
-    },
-    {
-      "id": "troyanasn",
-      "name": "TROYANAS NUEZ",
-      "price": 14,
-      "cat": "galletas",
-      "img": "img/troyanas-nuez.webp",
-      "barcode": "38629002389"
-    },
-    {
-      "id": "sprite25",
-      "name": "SPRITE 2.5L",
-      "price": 43,
-      "cat": "bebidas",
-      "img": "img/sprite-2-5l.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "croquetas",
-      "name": "CROQUETAS FORTY DOG",
-      "price": 34,
-      "cat": "mascotas",
-      "img": "img/croquetas-forty-dog.webp",
-      "barcode": "20800765"
-    },
-    {
-      "id": "aguajam",
-      "name": "AGUA JAMAICA 1L BLUEBAY",
-      "price": 16,
-      "cat": "bebidas",
-      "img": "img/agua-jamaica-1l-bluebay.webp",
-      "barcode": "20805555"
-    },
-    {
-      "id": "jumexm2",
-      "name": "JUMEX MANGO 960ML",
-      "price": 32,
-      "cat": "bebidas",
-      "img": "img/jumex-mango-960ml.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "jugobmz2",
-      "name": "JUGO BIDA MANZANA 946ML",
-      "price": 28,
-      "cat": "bebidas",
-      "img": "img/jugo-bida-manzana-946ml.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "pak_verde_peq",
-      "name": "PAKETAXO VERDE PEQUEÑA",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/paketaxo-verde-pequena.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "capitan",
-      "name": "CAPITAN CHOCOLATE",
-      "price": 24,
-      "cat": "bebidas",
-      "img": "img/capitan-chocolate.webp",
-      "barcode": "29283883"
-    },
-    {
-      "id": "mayolim",
-      "name": "MAYONESA LIMON MEDIANA",
-      "price": 34,
-      "cat": "abarrotes",
-      "img": "img/mayonesa-limon-mediana.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "salvolim",
-      "name": "SALVO LIMON JABON",
-      "price": 16,
-      "cat": "limpieza",
-      "img": "img/salvo-limon-jabon.webp",
-      "barcode": "7500440000000"
-    },
-    {
-      "id": "frijolm",
-      "name": "FRIJOL SIERRA MOLIDO",
-      "price": 18,
-      "cat": "abarrotes",
-      "img": "img/frijol-sierra-molido.webp",
-      "barcode": "7501050000000"
-    },
-    {
-      "id": "tortillin",
-      "name": "TORTILLINAS TIA ROSA",
-      "price": 39,
-      "cat": "abarrotes",
-      "img": "img/tortillinas-tia-rosa.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "papelbano",
-      "name": "PAPEL BAÑO COMPLETO 4PZ",
-      "price": 20,
-      "cat": "abarrotes",
-      "img": "img/papel-bano-completo-4pz.webp",
-      "barcode": "20805357"
-    },
-    {
-      "id": "maruchanpollo",
-      "name": "MARUCHAN POLLO",
-      "price": 14,
-      "cat": "sopas",
-      "img": "img/maruchan-pollo.webp",
-      "barcode": "41789002977"
-    },
-    {
-      "id": "gvsopach",
-      "name": "GREAT VALUE SOPA CAMARON Y HABANERO",
-      "price": 15,
-      "cat": "sopas",
-      "img": "img/gv-sopa-camaron-hab.webp",
-      "barcode": "7506500000000"
-    },
-    {
-      "id": "gvsopac",
-      "name": "GREAT VALUE SOPA CAMARON",
-      "price": 15,
-      "cat": "sopas",
-      "img": "img/gv-sopa-camaron.webp",
-      "barcode": "7506500000000"
-    },
-    {
-      "id": "arroz",
-      "name": "ARROZ GREAT VALUE",
-      "price": 23,
-      "cat": "abarrotes",
-      "img": "img/arroz-great-value.webp",
-      "barcode": "8777780000000"
-    },
-    {
-      "id": "minipizzas",
-      "name": "MINI PIZZAS",
-      "price": 40,
-      "cat": "snacks",
-      "img": "img/mini-pizzas.webp",
-      "barcode": "2929939393"
-    },
-    {
-      "id": "pringles_original",
-      "name": "PRINGLES ORIGINAL 35G",
-      "price": 18,
-      "cat": "botanas",
-      "img": "img/pringles-original-35g.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "fritos_chile_limon",
-      "name": "FRITOS CHILE LIMON",
-      "price": 29,
-      "cat": "botanas",
-      "img": "img/fritos-chile-limon.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "foca_chico",
-      "name": "DETERGENTE FOCA CHICO",
-      "price": 15,
-      "cat": "limpieza",
-      "img": "img/detergentefocachico.webp",
-      "barcode": "9339390000000000000"
-    },
-    {
-      "id": "vuala_vainilla",
-      "name": "VUALA VAINILLA",
-      "price": 22,
-      "cat": "abarrotes",
-      "img": "img/vuala-vainilla.webp",
-      "barcode": "828822828"
-    },
-    {
-      "id": "shampoo_head_shoulders",
-      "name": "SHAMPOO HEAD Y SHOULDER",
-      "price": 20,
-      "cat": "abarrotes",
-      "img": "img/shampoo-head-y-shoulder.webp",
-      "barcode": "7506200000000"
-    },
-    {
-      "id": "shampoo_caprice",
-      "name": "SHAMPOO CAPRICE MORADO",
-      "price": 22,
-      "cat": "abarrotes",
-      "img": "img/shampoo-caprice-morado.webp",
-      "barcode": "7509550000000"
-    },
-    {
-      "id": "shampoo_savile",
-      "name": "SHAMPOO SAVILE",
-      "price": 21,
-      "cat": "abarrotes",
-      "img": "img/shampoo-savile.webp",
-      "barcode": "7506190000000"
-    },
-    {
-      "id": "frijol_lata_refritos",
-      "name": "FRIJOL LATA REFRITOS",
-      "price": 18,
-      "cat": "abarrotes",
-      "img": "img/frijol-lata-refritos.webp",
-      "barcode": "8767"
-    },
-    {
-      "id": "troddos_ranchero",
-      "name": "TRODDOS RANCHERO 55G",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/troddos-ranchero-55g.webp",
-      "barcode": "7501480000000"
-    },
-    {
-      "id": "troddos_quecho",
-      "name": "TRODDOS QUECHO",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/troddos-quecho.webp",
-      "barcode": "7501480000000"
-    },
-    {
-      "id": "charritos_15",
-      "name": "CHARRITOS $15",
-      "price": 15,
-      "cat": "abarrotes",
-      "img": "img/charritos-15.webp",
-      "barcode": "7501480000000"
-    },
-    {
-      "id": "carnation",
-      "name": "CARNATION 360G",
-      "price": 25,
-      "cat": "abarrotes",
-      "img": "img/carnation-360g.webp",
-      "barcode": "3949933"
-    },
-    {
-      "id": "leche_forty_deslactosada",
-      "name": "LECHE FORTY DESLACTOSADA",
-      "price": 26,
-      "cat": "abarrotes",
-      "img": "img/leche-forty-deslactosada.webp",
-      "barcode": "200202000000"
-    },
-    {
-      "id": "lechera_209g",
-      "name": "LECHERA 209G",
-      "price": 20,
-      "cat": "abarrotes",
-      "img": "img/lechera-209g.webp",
-      "barcode": "98888"
-    },
-    {
-      "id": "nissin_camaron_normal",
-      "name": "SOPA NISSIN CAMARON NORMAL",
-      "price": 17,
-      "cat": "sopas",
-      "img": "img/sopa-nissin-camaron-normal.webp",
-      "barcode": "NISSIN CAMARON"
-    },
-    {
-      "id": "aguamin2l",
-      "name": "AGUA MINERAL 2 LITROS",
-      "price": 25,
-      "cat": "bebidas",
-      "img": "img/agua-mineral-2l.webp",
-      "barcode": "2020200202"
-    },
-    {
-      "id": "payaso",
-      "name": "PALETA PAYASO",
-      "price": 18,
-      "cat": "chocolates",
-      "img": "img/paleta-payaso.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "fanta",
-      "name": "FANTA",
-      "price": 23,
-      "cat": "bebidas",
-      "img": "img/fanta.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "mirinda",
-      "name": "MIRINDA",
-      "price": 22,
-      "cat": "bebidas",
-      "img": "img/mirinda.webp",
-      "barcode": "7501020000000"
-    },
-    {
-      "id": "sprite",
-      "name": "SPRITE",
-      "price": 23,
-      "cat": "bebidas",
-      "img": "img/sprite.webp",
-      "barcode": "2226520000000"
-    },
-    {
-      "id": "cruj",
-      "name": "CRUJITOS",
-      "price": 19,
-      "cat": "botanas",
-      "img": "img/crujitos.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "oreocaj",
-      "name": "OREO SABOR CAJETA",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/oreo-sabor-cajeta.webp",
-      "barcode": "7622210000000"
-    },
-    {
-      "id": "cacahuate_cheetos",
-      "name": "CACAHUATE CHEETOS",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/cacahuate-cheetos.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "icecola",
-      "name": "ICE COLA",
-      "price": 15,
-      "cat": "bebidas",
-      "img": "img/ice-cola.webp",
-      "barcode": "20804145"
-    },
-    {
-      "id": "papasad",
-      "name": "PAPAS ADOBADAS",
-      "price": 17,
-      "cat": "botanas",
-      "img": "img/papas-adobadas.webp",
-      "barcode": "7506500000000"
-    },
-    {
-      "id": "empcomb",
-      "name": "EMPERADOR COMBINADO",
-      "price": 22,
-      "cat": "galletas",
-      "img": "img/emperador-combinado.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "empnuez",
-      "name": "EMPERADOR NUEZ",
-      "price": 20,
-      "cat": "galletas",
-      "img": "img/emperador-nuez.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "uffoc",
-      "name": "UFFO CAMARON FUEGO",
-      "price": 26,
-      "cat": "sopas",
-      "img": "img/uffo-camaron-fuego.webp",
-      "barcode": "70662248140"
-    },
-    {
-      "id": "uffok",
-      "name": "UFFO SPICY KOREAN BBQ",
-      "price": 26,
-      "cat": "sopas",
-      "img": "img/uffo-spicy-korean-bbq.webp",
-      "barcode": "7503020000000"
-    },
-    {
-      "id": "cremaxgf",
-      "name": "CREMAX GRANDES FRESA",
-      "price": 33,
-      "cat": "galletas",
-      "img": "img/cremax-grandes-fresa.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "pimienta",
-      "name": "PIMIENTA MOLIDA",
-      "price": 3,
-      "cat": "abarrotes",
-      "img": "img/pimienta-molida.webp",
-      "barcode": "SINBARRAS20"
-    },
-    {
-      "id": "oreoc",
-      "name": "OREO SABOR CHOCOLATE",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/oreo-sabor-chocolate.webp",
-      "barcode": "7622210000000"
-    },
-    {
-      "id": "cacahuates_flamin_hot",
-      "name": "CACAHUATES FLAMIN HOT",
-      "price": 18,
-      "cat": "botanas",
-      "img": "img/cacahuates-flamin-hot.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "fuzed",
-      "name": "FUZE TEA SABOR DURAZNO",
-      "price": 22,
-      "cat": "bebidas",
-      "img": "img/fuze-tea-sabor-durazno.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "obleas",
-      "name": "OBLEAS",
-      "price": 5,
-      "cat": "dulces",
-      "img": "img/obleas.webp",
-      "barcode": "75043377"
-    },
-    {
-      "id": "boingg",
-      "name": "BOING GUAYABA",
-      "price": 17,
-      "cat": "bebidas",
-      "img": "img/boing-guayaba.webp",
-      "barcode": "19836500035"
-    },
-    {
-      "id": "acido",
-      "name": "ACIDO MURIATICO 500 ML",
-      "price": 15,
-      "cat": "limpieza",
-      "img": "img/acido-muriatico-500-ml.webp",
-      "barcode": "737128000000"
-    },
-    {
-      "id": "tangj",
-      "name": "TANG JAMAICA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/tang-jamaica.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "tubott",
-      "name": "TUBO DE TRIKI TRAKES",
-      "price": 35,
-      "cat": "galletas",
-      "img": "img/tubo-de-triki-trakes.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "doritos3d",
-      "name": "DORITOS 3D FLAMIN HOT",
-      "price": 18,
-      "cat": "botanas",
-      "img": "img/doritos-3d-flamin-hot.webp",
-      "barcode": "100192000000"
-    },
-    {
-      "id": "pepsi25",
-      "name": "PEPSI 2.5 LITROS DESECHABLE",
-      "price": 42,
-      "cat": "bebidas",
-      "img": "img/pepsi-2-5-litros-desechable.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "aguallm",
-      "name": "AGUA DE LITRO BLUEBAY MANGO",
-      "price": 18,
-      "cat": "bebidas",
-      "img": "img/agua-de-litro-bluebay-mango.webp",
-      "barcode": "20805500"
-    },
-    {
-      "id": "sportbl",
-      "name": "SPORT BLUEBAY",
-      "price": 25,
-      "cat": "bebidas",
-      "img": "img/sport-bluebay.webp",
-      "barcode": "20802400"
-    },
-    {
-      "id": "tostaditas",
-      "name": "TOSTADITAS 260G",
-      "price": 34,
-      "cat": "abarrotes",
-      "img": "img/tostaditas-260g.webp",
-      "barcode": "98777677888"
-    },
-    {
-      "id": "charritos_120g",
-      "name": "CHARRITOS 120G",
-      "price": 29,
-      "cat": "abarrotes",
-      "img": "img/charritos-120g.webp",
-      "barcode": "7501480000000"
-    },
-    {
-      "id": "charritos_grandes",
-      "name": "CHARRITOS GRANDES",
-      "price": 52,
-      "cat": "abarrotes",
-      "img": "img/charritos-grandes.webp",
-      "barcode": "7501480000000"
-    },
-    {
-      "id": "jumexmz2",
-      "name": "JUMEX MANZANA 960ML",
-      "price": 32,
-      "cat": "bebidas",
-      "img": "img/jumex-manzana-960ml.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "fortycat",
-      "name": "FORTY CAT 700G",
-      "price": 35,
-      "cat": "mascotas",
-      "img": "img/forty-cat-700g.webp",
-      "barcode": "20806538"
-    },
-    {
-      "id": "giro",
-      "name": "GIRO CHOCOLATE",
-      "price": 19,
-      "cat": "galletas",
-      "img": "img/giro-chocolate.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "milky",
-      "name": "MILKY WAY CHOCOLATE",
-      "price": 22,
-      "cat": "chocolates",
-      "img": "img/milky-way-chocolate.webp",
-      "barcode": "7506170000000"
-    },
-    {
-      "id": "boingmc",
-      "name": "BOING MANGO CAJA",
-      "price": 18,
-      "cat": "bebidas",
-      "img": "img/boing-mango-caja.webp",
-      "barcode": "75003104"
-    },
-    {
-      "id": "orbit",
-      "name": "ORBIT CHICLE",
-      "price": 3,
-      "cat": "dulces",
-      "img": "img/orbit-chicle.webp",
-      "barcode": "7502270000000"
-    },
-    {
-      "id": "frijolisa",
-      "name": "FRIJOL ISADORA NEGRO REFRITOS",
-      "price": 18,
-      "cat": "abarrotes",
-      "img": "img/frijol-isadora-negro.webp",
-      "barcode": "7501070000000"
-    },
-    {
-      "id": "chiclemetro",
-      "name": "CHICLE DE METRO",
-      "price": 28,
-      "cat": "dulces",
-      "img": "img/chicle-metro.webp",
-      "barcode": "22110079806"
-    },
-    {
-      "id": "pakdark",
-      "name": "PAKETAXO DARK",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/paketaxo-dark.webp",
-      "barcode": "9299292933"
-    },
-    {
-      "id": "troyanasv",
-      "name": "TROYANAS VAINILLA",
-      "price": 14,
-      "cat": "galletas",
-      "img": "img/troyanas-vainilla.webp",
-      "barcode": "202992929"
-    },
-    {
-      "id": "gomitasskw",
-      "name": "GOMITAS SKWINKLES",
-      "price": 22,
-      "cat": "dulces",
-      "img": "img/gomitas-skwinkles.webp",
-      "barcode": "7502270000000"
-    },
-    {
-      "id": "maruchanbowl",
-      "name": "MARUCHAN BOWL CAMARON Y HABANERO",
-      "price": 26,
-      "cat": "sopas",
-      "img": "img/maruchan-bowl.webp",
-      "barcode": "41789003981"
-    },
-    {
-      "id": "charritos_picorey",
-      "name": "CHARRITOS PICOREY",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/charritos-picorey.webp",
-      "barcode": "7503020000000"
-    },
-    {
-      "id": "yomi_vainilla",
-      "name": "YOMI LALA VAINILLA",
-      "price": 43,
-      "cat": "abarrotes",
-      "img": "img/yomi-lala-vainilla.webp",
-      "barcode": "7501020000000"
-    },
-    {
-      "id": "maiz_palomero",
-      "name": "MAIZ PALOMERO",
-      "price": 20,
-      "cat": "abarrotes",
-      "img": "img/maiz-palomero.webp",
-      "barcode": "7501790000000"
-    },
-    {
-      "id": "bolsa_frijol_negro",
-      "name": "BOLSA FRIJOL NEGRO",
-      "price": 29,
-      "cat": "abarrotes",
-      "img": "img/bolsa-frijol-negro.webp",
-      "barcode": "7501790000000"
-    },
-    {
-      "id": "canelitas_maxi_tubo",
-      "name": "CANELITAS MAXI TUBO",
-      "price": 36,
-      "cat": "galletas",
-      "img": "img/canelitas-maxi-tubo.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "rastrillo_raser",
-      "name": "RASTRILLO RASER",
-      "price": 21,
-      "cat": "abarrotes",
-      "img": "img/rastrillo-raser.webp",
-      "barcode": "20800321"
-    },
-    {
-      "id": "bolsa_hielo",
-      "name": "BOLSA DE HIELO",
-      "price": 5,
-      "cat": "abarrotes",
-      "img": "img/bolsa-de-hielo.webp",
-      "barcode": "HIELOBOLSA"
-    },
-    {
-      "id": "flautis_spicyhot",
-      "name": "FLAUTIS SPICYHOT",
-      "price": 17,
-      "cat": "botanas",
-      "img": "img/flautis-spicyhot.webp",
-      "barcode": "7503060000000"
-    },
-    {
-      "id": "jabon_escudo",
-      "name": "JABON ESCUDO ANTIBACTERIAL",
-      "price": 19,
-      "cat": "abarrotes",
-      "img": "img/jabon-escudo-antibacterial.webp",
-      "barcode": "7506430000000"
-    },
-    {
-      "id": "jumex_uva_litro",
-      "name": "JUMEX UVA LITRO",
-      "price": 32,
-      "cat": "abarrotes",
-      "img": "img/jumex-uva-litro.webp",
-      "barcode": "88898"
-    },
-    {
-      "id": "arroz_450g",
-      "name": "ARROZ 450G",
-      "price": 14,
-      "cat": "abarrotes",
-      "img": "img/arroz-450g.webp",
-      "barcode": "ARROZ111"
-    },
-    {
-      "id": "pan_molido",
-      "name": "PAN MOLIDO 250G",
-      "price": 21,
-      "cat": "abarrotes",
-      "img": "img/pan-molido-250g.webp",
-      "barcode": "6172242"
-    },
-    {
-      "id": "chicharron_petuna",
-      "name": "CHICHARRON PETUÑA 60G",
-      "price": 35,
-      "cat": "abarrotes",
-      "img": "img/chicharron-petuna-60g.webp",
-      "barcode": "7501480000000"
-    },
-    {
-      "id": "empvain",
-      "name": "EMPERADOR VAINILLA",
-      "price": 22,
-      "cat": "galletas",
-      "img": "img/emperador-vainilla.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "takisor",
-      "name": "TAKIS ORIGINAL",
-      "price": 12,
-      "cat": "botanas",
-      "img": "img/takis-original.webp",
-      "barcode": "7501020000000"
-    },
-    {
-      "id": "crakisa",
-      "name": "CRAKIS ADOBADAS",
-      "price": 26,
-      "cat": "botanas",
-      "img": "img/crakis-adobadas.webp",
-      "barcode": "20089245"
-    },
-    {
-      "id": "manzanita",
-      "name": "MANZANITA",
-      "price": 22,
-      "cat": "bebidas",
-      "img": "img/manzanita.webp",
-      "barcode": "818111"
-    },
-    {
-      "id": "pepsi",
-      "name": "PEPSI",
-      "price": 23,
-      "cat": "bebidas",
-      "img": "img/pepsi.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "cheetosb",
-      "name": "CHEETOS BOLITA",
-      "price": 19,
-      "cat": "botanas",
-      "img": "img/cheetos-bolita.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "rufflesfh",
-      "name": "RUFFLES MEGA CRUNCH FLAMIN HOT",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/ruffles-mega-crunch-flamin-hot.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "crakisp",
-      "name": "CRAKIS PAPAS NATURALES",
-      "price": 26,
-      "cat": "botanas",
-      "img": "img/crakis-papas-naturales.webp",
-      "barcode": "20085568"
-    },
-    {
-      "id": "crackets",
-      "name": "GALLETAS CRACKETS",
-      "price": 22,
-      "cat": "galletas",
-      "img": "img/galletas-crackets.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "sabcre",
-      "name": "SABRITAS CREMA Y ESPECIAS",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/sabritas-crema-y-especias.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "doritosdf",
-      "name": "DORITOS DINAMITA FLAMIN HOT",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/doritos-dinamita-flamin-hot.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "aguamin",
-      "name": "AGUA MINERAL",
-      "price": 22,
-      "cat": "bebidas",
-      "img": "img/agua-mineral.webp",
-      "barcode": "7501070000000"
-    },
-    {
-      "id": "cremaxp",
-      "name": "CREMAX PEQUEÑA",
-      "price": 11,
-      "cat": "galletas",
-      "img": "img/cremax-pequena.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "oreog",
-      "name": "GALLETA OREO GRANDE",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/galleta-oreo-grande.webp",
-      "barcode": "7622210000000"
-    },
-    {
-      "id": "azucar1",
-      "name": "AZUCAR 1KG",
-      "price": 28,
-      "cat": "abarrotes",
-      "img": "img/azucar-1kg.webp",
-      "barcode": "7503010000000"
-    },
-    {
-      "id": "oreocv",
-      "name": "OREO CHOCO VAINILLA",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/oreo-choco-vainilla.webp",
-      "barcode": "8112217"
-    },
-    {
-      "id": "monster",
-      "name": "MONSTER ENERGY",
-      "price": 39,
-      "cat": "energetizantes",
-      "img": "img/monster-energy.webp",
-      "barcode": "70847896753"
-    },
-    {
-      "id": "monsterzu",
-      "name": "MONSTER ENERGY ZERO ULTRA",
-      "price": 39,
-      "cat": "energetizantes",
-      "img": "img/monster-energy-zero-ultra.webp",
-      "barcode": "70847036043"
-    },
-    {
-      "id": "jumexm",
-      "name": "JUMEX MANGO",
-      "price": 17,
-      "cat": "bebidas",
-      "img": "img/jumex-mango.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "jumexmz",
-      "name": "JUMEX MANZANA",
-      "price": 17,
-      "cat": "bebidas",
-      "img": "img/jumex-manzana.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "bigmixq",
-      "name": "BIG MIX QUESO",
-      "price": 60,
-      "cat": "botanas",
-      "img": "img/big-mix-queso.webp",
-      "barcode": "7500810000000"
-    },
-    {
-      "id": "boingf",
-      "name": "BOING FRESA",
-      "price": 17,
-      "cat": "bebidas",
-      "img": "img/boing-fresa.webp",
-      "barcode": "19836500011"
-    },
-    {
-      "id": "buldakq",
-      "name": "BULDAK SABOR QUESO PICANTE",
-      "price": 50,
-      "cat": "sopas",
-      "img": "img/buldak-sabor-queso-picante.webp",
-      "barcode": "8801070000000"
-    },
-    {
-      "id": "buldakhl",
-      "name": "BULDAK HABANERO LIMON",
-      "price": 50,
-      "cat": "sopas",
-      "img": "img/buldak-habanero-limon.webp",
-      "barcode": "8801070000000"
-    },
-    {
-      "id": "buldakd",
-      "name": "BULDAK SABOR DOBLE PICANTE",
-      "price": 50,
-      "cat": "sopas",
-      "img": "img/buldak-sabor-doble-picante.webp",
-      "barcode": "8801070000000"
-    },
-    {
-      "id": "buldakp",
-      "name": "BULDAK PICANTE",
-      "price": 50,
-      "cat": "sopas",
-      "img": "img/buldak-picante.webp",
-      "barcode": "8801070000000"
-    },
-    {
-      "id": "buldakpo",
-      "name": "BULDAK SABOR POLLO",
-      "price": 50,
-      "cat": "sopas",
-      "img": "img/buldak-sabor-pollo.webp",
-      "barcode": "8801070000000"
-    },
-    {
-      "id": "kitkat",
-      "name": "KITKAT",
-      "price": 20,
-      "cat": "chocolates",
-      "img": "img/kitkat.webp",
-      "barcode": "7891000000000"
-    },
-    {
-      "id": "buldakc",
-      "name": "BULDAK SABOR A CARBONARA PICANTE",
-      "price": 50,
-      "cat": "sopas",
-      "img": "img/buldak-sabor-a-carbonara-picante.webp",
-      "barcode": "8801070000000"
-    },
-    {
-      "id": "chicharron",
-      "name": "CHICHARRON REAL DE CERDO",
-      "price": 35,
-      "cat": "botanas",
-      "img": "img/chicharron-real-de-cerdo.webp",
-      "barcode": "20089887"
-    },
-    {
-      "id": "panito",
-      "name": "PAN NITO BIMBO",
-      "price": 24,
-      "cat": "galletas",
-      "img": "img/pan-nito-bimbo.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "agualb",
-      "name": "AGUA LITRO BLUE BAY",
-      "price": 16,
-      "cat": "bebidas",
-      "img": "img/agua-litro-blue-bay.webp",
-      "barcode": "20089313"
-    },
-    {
-      "id": "pakazulg",
-      "name": "PAKETAXO AZUL GRANDE",
-      "price": 56,
-      "cat": "botanas",
-      "img": "img/paketaxo-azul-grande.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "pakmezg",
-      "name": "PAKETAXO MEZCLADITO GRANDE",
-      "price": 56,
-      "cat": "botanas",
-      "img": "img/paketaxo-mezcladito-grande.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "aceitenut",
-      "name": "ACEITE NUTRIOLI 400ML",
-      "price": 24,
-      "cat": "abarrotes",
-      "img": "img/aceite-nutrioli-400ml.webp",
-      "barcode": "7501040000000"
-    },
-    {
-      "id": "teblue",
-      "name": "TE HELADO BLUEBAY",
-      "price": 16,
-      "cat": "bebidas",
-      "img": "img/te-helado-bluebay.webp",
-      "barcode": "20800208"
-    },
-    {
-      "id": "vuala",
-      "name": "VUALA CHOCOLATE",
-      "price": 22,
-      "cat": "chocolates",
-      "img": "img/vuala-chocolate.webp",
-      "barcode": "887777000000"
-    },
-    {
-      "id": "monsterj",
-      "name": "MONSTER JUICE",
-      "price": 43,
-      "cat": "energetizantes",
-      "img": "img/monster-juice.webp",
-      "barcode": "70847036272"
-    },
-    {
-      "id": "monsterlc",
-      "name": "MONSTER ENERGY LO-CARB",
-      "price": 39,
-      "cat": "energetizantes",
-      "img": "img/monster-energy-lo-carb.webp",
-      "barcode": "70847036005"
-    },
-    {
-      "id": "monsterup",
-      "name": "MONSTER ENERGY ULTRA PARADISE",
-      "price": 39,
-      "cat": "energetizantes",
-      "img": "img/monster-energy-ultra-paradise.webp",
-      "barcode": "70847036715"
-    },
-    {
-      "id": "snickers",
-      "name": "SNICKERS",
-      "price": 22,
-      "cat": "chocolates",
-      "img": "img/snickers.webp",
-      "barcode": "7506170000000"
-    },
-    {
-      "id": "mmcac",
-      "name": "M&M CACAHUATE",
-      "price": 22,
-      "cat": "chocolates",
-      "img": "img/m-y-m-cacahuate.webp",
-      "barcode": "7502270000000"
-    },
-    {
-      "id": "pakmez",
-      "name": "PAKETAXO MEZCLADITO NORMAL",
-      "price": 26,
-      "cat": "botanas",
-      "img": "img/paketaxo-mezcladito-normal.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "boingmzc",
-      "name": "BOING MANZANA CAJA",
-      "price": 18,
-      "cat": "bebidas",
-      "img": "img/boing-manzana-caja.webp",
-      "barcode": "75003159"
-    },
-    {
-      "id": "nutriled",
-      "name": "NUTRI LECHE DESLACTODADA",
-      "price": 27,
-      "cat": "abarrotes",
-      "img": "img/nutri-leche-deslactodada.webp",
-      "barcode": "9299293"
-    },
-    {
-      "id": "gvsopap",
-      "name": "GREAT VALUE SOPA POLLO",
-      "price": 15,
-      "cat": "sopas",
-      "img": "img/gv-sopa-pollo.webp",
-      "barcode": "029292929J"
-    },
-    {
-      "id": "barritas",
-      "name": "BARRITAS MARINELA GRANDE",
-      "price": 35,
-      "cat": "galletas",
-      "img": "img/barritas-marinela.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "chipsahoy",
-      "name": "CHIPS AHOY",
-      "price": 24,
-      "cat": "galletas",
-      "img": "img/chips-ahoy.webp",
-      "barcode": "20929393"
-    },
-    {
-      "id": "cheetosmix",
-      "name": "CHEETOS MIX",
-      "price": 10,
-      "cat": "botanas",
-      "img": "img/cheetos-mix.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "rufflesn",
-      "name": "RUFFLES NATURAL SAL",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/ruffles-natural.webp",
-      "barcode": "12993939"
-    },
-    {
-      "id": "doritos_diablo",
-      "name": "DORITOS DIABLO",
-      "price": 29,
-      "cat": "botanas",
-      "img": "img/doritos-diablo.webp",
-      "barcode": "8777788"
-    },
-    {
-      "id": "maruchan_camaron_hab",
-      "name": "MARUCHAN CAMARON Y HABANERO",
-      "price": 18,
-      "cat": "sopas",
-      "img": "img/maruchan-camaron-y-habanero.webp",
-      "barcode": "41789001864"
-    },
-    {
-      "id": "bigmix_moradas",
-      "name": "BIGMIX MORADAS GRANDE",
-      "price": 60,
-      "cat": "botanas",
-      "img": "img/bigmix-moradas-grande.webp",
-      "barcode": "1"
-    },
-    {
-      "id": "yomi_chocolate",
-      "name": "YOMI LALA CHOCOLATE",
-      "price": 43,
-      "cat": "abarrotes",
-      "img": "img/yomi-lala-chocolate.webp",
-      "barcode": "7501020000000"
-    },
-    {
-      "id": "yomi_fresa",
-      "name": "YOMI LALA FRESA",
-      "price": 43,
-      "cat": "abarrotes",
-      "img": "img/yomi-lala-fresa.webp",
-      "barcode": "7501020000000"
-    },
-    {
-      "id": "raid_killer",
-      "name": "RAID KILLER",
-      "price": 25,
-      "cat": "abarrotes",
-      "img": "img/raid-killer.webp",
-      "barcode": "7591010000000"
-    },
-    {
-      "id": "bigmix_inglesa",
-      "name": "BIG MIX SABOR INGLESA-LIMON",
-      "price": 60,
-      "cat": "botanas",
-      "img": "img/big-mix-sabor-inglesa-limon.webp",
-      "barcode": "7500810000000"
-    },
-    {
-      "id": "churricos_45g",
-      "name": "CHURRICOS 45G",
-      "price": 10,
-      "cat": "botanas",
-      "img": "img/churricos-45g.webp",
-      "barcode": "7501480000000"
-    },
-    {
-      "id": "lupimix_300g",
-      "name": "LUPIMIX 300G",
-      "price": 50,
-      "cat": "botanas",
-      "img": "img/lupimix-300g.webp",
-      "barcode": "7501480000000"
-    },
-    {
-      "id": "palitos_stix",
-      "name": "PALITOS DE PAPA STIX CHILE",
-      "price": 16,
-      "cat": "botanas",
-      "img": "img/palitos-de-papa-stix-chile.webp",
-      "barcode": "7503020000000"
-    },
-    {
-      "id": "tortilla",
-      "name": "TORTILLA",
-      "price": 26,
-      "cat": "abarrotes",
-      "img": "img/tortilla.webp",
-      "barcode": "11"
-    },
-    {
-      "id": "cucharamix",
-      "name": "CUCHARA MIX",
-      "price": 6,
-      "cat": "dulces",
-      "img": "img/cuchara-mix.webp",
-      "barcode": "703885000000"
-    },
-    {
-      "id": "chipss",
-      "name": "CHIPS SAL",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/chips-sal.webp",
-      "barcode": "757528000000"
-    },
-    {
-      "id": "chipsj",
-      "name": "CHIPS JALAPEÑO",
-      "price": 28,
-      "cat": "botanas",
-      "img": "img/chips-jalapeno.webp",
-      "barcode": "757528000000"
-    },
-    {
-      "id": "runners",
-      "name": "RUNNERS",
-      "price": 16,
-      "cat": "botanas",
-      "img": "img/runners.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "takis",
-      "name": "TAKIS FUEGO",
-      "price": 18,
-      "cat": "botanas",
-      "img": "img/takis-fuego.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "sabg",
-      "name": "PAPAS SABRITAS GRANDES",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/papas-sabritas-grandes.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "rancher",
-      "name": "RANCHERITOS",
-      "price": 19,
-      "cat": "botanas",
-      "img": "img/rancheritos.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "fritoss",
-      "name": "FRITOS SAL",
-      "price": 18,
-      "cat": "botanas",
-      "img": "img/fritos-sal.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "frutsi",
-      "name": "FRUTSI",
-      "price": 10,
-      "cat": "bebidas",
-      "img": "img/frutsi.webp",
-      "barcode": "15007964"
-    },
-    {
-      "id": "xbox30",
-      "name": "XBOX 30MIN",
-      "price": 15,
-      "cat": "gaming",
-      "img": "img/xbox-30min.webp",
-      "barcode": "2929923"
-    },
-    {
-      "id": "zuko_uva",
-      "name": "ZUKO UVA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/zuko-uva.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "fideos",
-      "name": "FIDEOS",
-      "price": 14,
-      "cat": "abarrotes",
-      "img": "img/fideos.webp",
-      "barcode": "724865000000"
-    },
-    {
-      "id": "cacahuate_churrumais",
-      "name": "CACAHUATE CHURRUMAIS",
-      "price": 15,
-      "cat": "botanas",
-      "img": "img/cacahuate-churrumais.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "palomitasprep",
-      "name": "PALOMITAS PREPARADAS",
-      "price": 23,
-      "cat": "snacks",
-      "img": "img/palomitas-preparadas.webp",
-      "barcode": "9292929"
-    },
-    {
-      "id": "floref",
-      "name": "FLORENTINAS SABOR FRESA",
-      "price": 18,
-      "cat": "galletas",
-      "img": "img/florentinas-sabor-fresa.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "animalitos",
-      "name": "GALLETA ANIMALITOS",
-      "price": 18,
-      "cat": "galletas",
-      "img": "img/galleta-animalitos.webp",
-      "barcode": "724865000000"
-    },
-    {
-      "id": "doritosx",
-      "name": "DORITOS XTRA FLAMIN HOT",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/doritos-xtra-flamin-hot.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "oreov",
-      "name": "OREO SABOR VAINILLA",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/oreo-sabor-vainilla.webp",
-      "barcode": "7622210000000"
-    },
-    {
-      "id": "ritz",
-      "name": "RITZ SANDWICH SABOR QUESO",
-      "price": 10,
-      "cat": "galletas",
-      "img": "img/ritz-sandwich-sabor-queso.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "recarga50",
-      "name": "RECARGA $50",
-      "price": 53,
-      "cat": "abarrotes",
-      "img": "img/recarga-50.webp",
-      "barcode": "20202"
-    },
-    {
-      "id": "crakisn",
-      "name": "CRAKIS NACHOS",
-      "price": 26,
-      "cat": "botanas",
-      "img": "img/crakis-nachos.webp",
-      "barcode": "20089191"
-    },
-    {
-      "id": "zuko_pina",
-      "name": "ZUKO PIÑA",
-      "price": 10,
-      "cat": "abarrotes",
-      "img": "img/zuko-pina.webp",
-      "barcode": "7503030000000"
-    },
-    {
-      "id": "andinietas",
-      "name": "ANDIINETAS CHOCOLATE",
-      "price": 5,
-      "cat": "chocolates",
-      "img": "img/andiinetas-chocolate.webp",
-      "barcode": "24142006829"
-    },
-    {
-      "id": "recarga30",
-      "name": "RECARGA $30",
-      "price": 33,
-      "cat": "abarrotes",
-      "img": "img/recarga-30.webp",
-      "barcode": "109292"
-    },
-    {
-      "id": "totisp",
-      "name": "TOTIS PAPS A LA FRANCESA",
-      "price": 7,
-      "cat": "botanas",
-      "img": "img/totis-paps-a-la-francesa.webp",
-      "barcode": "643796000000"
-    },
-    {
-      "id": "recarga20",
-      "name": "RECARGA $20",
-      "price": 23,
-      "cat": "abarrotes",
-      "img": "img/recarga-20.webp",
-      "barcode": "1020292"
-    },
-    {
-      "id": "doritosn",
-      "name": "DORITOS NACHO",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/doritos-nacho.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "pecositas",
-      "name": "PECOSITAS",
-      "price": 4,
-      "cat": "dulces",
-      "img": "img/pecositas.webp",
-      "barcode": "7622200000000"
-    },
-    {
-      "id": "lechelala",
-      "name": "LECHE LALA DESLACTOSADA",
-      "price": 34,
-      "cat": "abarrotes",
-      "img": "img/leche-lala-deslactosada.webp",
-      "barcode": "7501020000000"
-    },
-    {
-      "id": "lechefp",
-      "name": "LECHE FORTI PLUS",
-      "price": 25,
-      "cat": "abarrotes",
-      "img": "img/leche-forti-plus.webp",
-      "barcode": "7501060000000"
-    },
-    {
-      "id": "soloqueso",
-      "name": "SOLO QUESO Y JALAPEÑO",
-      "price": 17,
-      "cat": "snacks",
-      "img": "img/solo-queso-y-jalapeno.webp",
-      "barcode": "9292992"
-    },
-    {
-      "id": "rufflesq",
-      "name": "RUFFLES QUESO 48G",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/ruffles-queso-48g.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "waferc",
-      "name": "WAFER SABOR CHOCOLATE",
-      "price": 5,
-      "cat": "galletas",
-      "img": "img/wafer-sabor-chocolate.webp",
-      "barcode": "7406230000000"
-    },
-    {
-      "id": "gansito",
-      "name": "GANSITO CHOCOLATE",
-      "price": 23,
-      "cat": "galletas",
-      "img": "img/gansito-chocolate.webp",
-      "barcode": "199292000000"
-    },
-    {
-      "id": "xbox1h",
-      "name": "XBOX 1 HORA",
-      "price": 25,
-      "cat": "gaming",
-      "img": "img/xbox-1-hora.webp",
-      "barcode": "1029292"
-    },
-    {
-      "id": "nutrile",
-      "name": "NUTRI LECHE",
-      "price": 25,
-      "cat": "abarrotes",
-      "img": "img/nutri-leche.webp",
-      "barcode": "949394000000000"
-    },
-    {
-      "id": "xboxcontrol",
-      "name": "1 CONTROL XBOX",
-      "price": 5,
-      "cat": "gaming",
-      "img": "img/1-control-xbox.webp",
-      "barcode": "1292982823"
-    },
-    {
-      "id": "bolzazafh",
-      "name": "BOLZAZA CHEETOS FLAMIN HOT",
-      "price": 27,
-      "cat": "botanas",
-      "img": "img/bolzaza-cheetos-flamin-hot.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "pakazul",
-      "name": "PAKE TAXO AZUL NORMAL",
-      "price": 26,
-      "cat": "botanas",
-      "img": "img/pake-taxo-azul-normal.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "bolzazar",
-      "name": "BOLZAZA RUFFLES",
-      "price": 27,
-      "cat": "botanas",
-      "img": "img/bolzaza-ruffles.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "bolzazat",
-      "name": "BOLZAZA CHEETOS TORCIDOS",
-      "price": 27,
-      "cat": "botanas",
-      "img": "img/bolzaza-cheetos-torcidos.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "recarga10",
-      "name": "RECARGA 10",
-      "price": 13,
-      "cat": "abarrotes",
-      "img": "img/recarga-10.webp",
-      "barcode": "2929292"
-    },
-    {
-      "id": "mmchoc",
-      "name": "M&M'S CHOCOLATE",
-      "price": 22,
-      "cat": "chocolates",
-      "img": "img/m-y-m-s-chocolate.webp",
-      "barcode": "7502270000000"
-    },
-    {
-      "id": "ruffles",
-      "name": "RUFFLES MEGA CRUNCH",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/ruffles-mega-crunch.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "fritosc",
-      "name": "FRITOS CHORIZO MEDIANAS",
-      "price": 18,
-      "cat": "botanas",
-      "img": "img/fritos-chorizo-medianas.webp",
-      "barcode": "7500480000000"
-    },
-    {
-      "id": "pakfhg",
-      "name": "PAKETAXO XTRAFLAMINHOT GRANDE",
-      "price": 56,
-      "cat": "botanas",
-      "img": "img/paketaxo-xtraflaminhot-grande.webp",
-      "barcode": "87778878777"
-    },
-    {
-      "id": "doritosp",
-      "name": "DORITOS PIZZEROLA",
-      "price": 22,
-      "cat": "botanas",
-      "img": "img/doritos-pizzerola.webp",
-      "barcode": "7501010000000"
-    },
-    {
-      "id": "promosab",
-      "name": "PROMO SABRITAS DE SALIDA",
-      "price": 10,
-      "cat": "botanas",
-      "img": "img/promo-sabritas-de-salida.webp",
-      "barcode": "92992929"
-    },
-    {
-      "id": "mentos",
-      "name": "MENTOS MENTA DISPLAY",
-      "price": 12,
-      "cat": "dulces",
-      "img": "img/mentos-menta-display.webp",
-      "barcode": "19299292"
-    },
-    {
-      "id": "bonobon",
-      "name": "BON O BON BARRA",
-      "price": 10,
-      "cat": "chocolates",
-      "img": "img/bon-o-bon-barra.webp",
-      "barcode": "7502230000000"
-    },
-    {
-      "id": "mayomed",
-      "name": "MAYONESA MEDIANA",
-      "price": 35,
-      "cat": "abarrotes",
-      "img": "img/mayonesa-mediana.webp",
-      "barcode": "7501000000000"
-    },
-    {
-      "id": "pico_rey",
-      "name": "PICO REY",
-      "price": 4,
-      "cat": "dulces",
-      "img": "img/pico-rey.webp",
-      "barcode": "SINBARRAS4"
-    },
-    {
-      "id": "skittles_moras",
-      "name": "SKITTLES MORAS",
-      "price": 12,
-      "cat": "dulces",
-      "img": "img/skittles-moras.webp",
-      "barcode": "9293939393"
-    },
-    {
-      "id": "xbox2h",
-      "name": "XBOX 2 HORAS 4 CONTROLES",
-      "price": 50,
-      "cat": "gaming",
-      "img": "img/xbox-2-horas-4-controles.webp",
-      "barcode": "SINBARRAS101"
-    },
-    {
-      "id": "maquinita_xbox360_8m",
-      "name": "8 MINUTOS MAQUINITA XBOX 360",
-      "price": 1,
-      "cat": "gaming",
-      "img": "img/maquinita-xbox360-8m.webp",
-      "barcode": "SINBARRAS103"
-    },
-    {
-      "id": "maquinita_kof_8m",
-      "name": "8 MINUTOS MAQUINITA KOF",
-      "price": 1,
-      "cat": "gaming",
-      "img": "img/maquinita-kof-8m.webp",
-      "barcode": "SINBARRAS104"
-    },
-    {
-      "id": "polvorones_maxi_tubo",
-      "name": "POLVORONES MAXI TUBO",
-      "price": 37,
-      "cat": "galletas",
-      "img": "img/polvorones-maxi-tubo.webp",
-      "barcode": "7501030000000"
-    },
-    {
-      "id": "rollo_papel_suelto",
-      "name": "ROLLO PAPEL SUELTO",
-      "price": 5,
-      "cat": "abarrotes",
-      "img": "img/rollo-papel-suelto.webp",
-      "barcode": "PAPEL SUELTO"
-    },
-    {
-      "id": "tostaditas_botaneras",
-      "name": "TOSTADITAS BOTANERAS",
-      "price": 25,
-      "cat": "botanas",
-      "img": "img/tostaditas-botaneras.webp",
-      "barcode": "7503060000000"
-    }
+    { "id": "xboxcontrol", "name": "1 CONTROL XBOX", "price": 5, "cat": "gaming", "img": "img/1-control-xbox.webp", "barcode": "1292982823" },
+    { "id": "maquinita_kof_8m", "name": "8 MINUTOS MAQUINITA KOF", "price": 1, "cat": "gaming", "img": "img/maquinita-kof-8m.webp", "barcode": "SINBARRAS104" },
+    { "id": "maquinita_xbox360_8m", "name": "8 MINUTOS MAQUINITA XBOX 360", "price": 1, "cat": "gaming", "img": "img/maquinita-xbox360-8m.webp", "barcode": "SINBARRAS103" },
+    { "id": "aceitejusto", "name": "ACEITE JUSTO VEGETAL 800ML", "price": 33, "cat": "abarrotes", "img": "img/aceite-justo-vegetal-800ml.webp", "barcode": "7501040000000" },
+    { "id": "aceitenut", "name": "ACEITE NUTRIOLI 400ML", "price": 24, "cat": "abarrotes", "img": "img/aceite-nutrioli-400ml.webp", "barcode": "7501040000000" },
+    { "id": "acido", "name": "ACIDO MURIATICO 500 ML", "price": 15, "cat": "limpieza", "img": "img/acido-muriatico-500-ml.webp", "barcode": "737128000000" },
+    { "id": "agualf", "name": "AGUA DE LITRO BLUEBAY FRESA", "price": 18, "cat": "bebidas", "img": "img/agua-de-litro-bluebay-fresa.webp", "barcode": "20805517" },
+    { "id": "aguall", "name": "AGUA DE LITRO BLUEBAY LIMON", "price": 18, "cat": "bebidas", "img": "img/agua-de-litro-bluebay-limon.webp", "barcode": "20805494" },
+    { "id": "aguallm", "name": "AGUA DE LITRO BLUEBAY MANGO", "price": 18, "cat": "bebidas", "img": "img/agua-de-litro-bluebay-mango.webp", "barcode": "20805500" },
+    { "id": "aguajam", "name": "AGUA JAMAICA 1L BLUEBAY", "price": 16, "cat": "bebidas", "img": "img/agua-jamaica-1l-bluebay.webp", "barcode": "20805555" },
+    { "id": "agualb", "name": "AGUA LITRO BLUE BAY", "price": 16, "cat": "bebidas", "img": "img/agua-litro-blue-bay.webp", "barcode": "20089313" },
+    { "id": "aguamin", "name": "AGUA MINERAL", "price": 22, "cat": "bebidas", "img": "img/agua-mineral.webp", "barcode": "7501070000000" },
+    { "id": "aguamin2l", "name": "AGUA MINERAL 2 LITROS", "price": 25, "cat": "bebidas", "img": "img/agua-mineral-2l.webp", "barcode": "2020200202" },
+    { "id": "aguabf", "name": "AGUA BLUEBAY SABOR FRESA", "price": 10, "cat": "bebidas", "img": "img/agua-bluebay-sabor-fresa.webp", "barcode": "20857936" },
+    { "id": "aguabm", "name": "AGUA BLUEBAY SABOR MANGO", "price": 10, "cat": "bebidas", "img": "img/agua-bluebay-sabor-mango.webp", "barcode": "20086206" },
+    { "id": "andinietas", "name": "ANDIINETAS CHOCOLATE", "price": 5, "cat": "chocolates", "img": "img/andiinetas-chocolate.webp", "barcode": "24142006829" },
+    { "id": "arroz_450g", "name": "ARROZ 450G", "price": 14, "cat": "abarrotes", "img": "img/arroz-450g.webp", "barcode": "ARROZ111" },
+    { "id": "arroz", "name": "ARROZ GREAT VALUE", "price": 23, "cat": "abarrotes", "img": "img/arroz-great-value.webp", "barcode": "8777780000000" },
+    { "id": "azucar1", "name": "AZUCAR 1KG", "price": 28, "cat": "abarrotes", "img": "img/azucar-1kg.webp", "barcode": "7503010000000" },
+    { "id": "azucarm", "name": "AZUCAR MERZA 450G", "price": 15, "cat": "abarrotes", "img": "img/azucar-merza-450g.webp", "barcode": "7503010000000" },
+    { "id": "banderillas", "name": "BANDERILLAS", "price": 5, "cat": "dulces", "img": "img/banderillas.webp", "barcode": "7500530000000" },
+    { "id": "barquillo", "name": "BARQUILLO COOKIS & CREAM", "price": 3, "cat": "dulces", "img": "img/barquillo-cookis-y-cream.webp", "barcode": "603554000000" },
+    { "id": "barritas", "name": "BARRITAS MARINELA GRANDE", "price": 35, "cat": "galletas", "img": "img/barritas-marinela.webp", "barcode": "7501030000000" },
+    { "id": "bidam", "name": "BIDA DE MANGO LATA", "price": 18, "cat": "bebidas", "img": "img/bida-de-mango-lata.webp", "barcode": "7501010000000" },
+    { "id": "bidau", "name": "BIDA DE UVA LATA", "price": 18, "cat": "bebidas", "img": "img/bida-de-uva-lata.webp", "barcode": "7501010000000" },
+    { "id": "bigmix_inglesa", "name": "BIG MIX SABOR INGLESA-LIMON", "price": 60, "cat": "botanas", "img": "img/big-mix-sabor-inglesa-limon.webp", "barcode": "7500810000000" },
+    { "id": "bigmixq", "name": "BIG MIX QUESO", "price": 60, "cat": "botanas", "img": "img/big-mix-queso.webp", "barcode": "7500810000000" },
+    { "id": "bigmix_moradas", "name": "BIGMIX MORADAS GRANDE", "price": 60, "cat": "botanas", "img": "img/bigmix-moradas-grande.webp", "barcode": "1" },
+    { "id": "bizcoch2", "name": "BIZCOCHITOS SUPER", "price": 23, "cat": "galletas", "img": "img/bizcochitos-super.webp", "barcode": "724865000000" },
+    { "id": "bocadin", "name": "BOCADIN", "price": 2, "cat": "chocolates", "img": "img/bocadin.webp", "barcode": "757528000000" },
+    { "id": "boingf", "name": "BOING FRESA", "price": 17, "cat": "bebidas", "img": "img/boing-fresa.webp", "barcode": "19836500011" },
+    { "id": "boingg", "name": "BOING GUAYABA", "price": 17, "cat": "bebidas", "img": "img/boing-guayaba.webp", "barcode": "19836500035" },
+    { "id": "boingmc", "name": "BOING MANGO CAJA", "price": 18, "cat": "bebidas", "img": "img/boing-mango-caja.webp", "barcode": "75003104" },
+    { "id": "boingmzc", "name": "BOING MANZANA CAJA", "price": 18, "cat": "bebidas", "img": "img/boing-manzana-caja.webp", "barcode": "75003159" },
+    { "id": "bolsa_hielo", "name": "BOLSA DE HIELO", "price": 5, "cat": "abarrotes", "img": "img/bolsa-de-hielo.webp", "barcode": "HIELOBOLSA" },
+    { "id": "bolsa_frijol_negro", "name": "BOLSA FRIJOL NEGRO", "price": 29, "cat": "abarrotes", "img": "img/bolsa-frijol-negro.webp", "barcode": "7501790000000" },
+    { "id": "bolsa_mediana_negra", "name": "BOLSA MEDIANA NEGRA", "price": 5, "cat": "abarrotes", "img": "img/bolsa-mediana-negra.webp", "barcode": "BOLS" },
+    { "id": "bolzazafh", "name": "BOLZAZA CHEETOS FLAMIN HOT", "price": 27, "cat": "botanas", "img": "img/bolzaza-cheetos-flamin-hot.webp", "barcode": "7500480000000" },
+    { "id": "bolzazat", "name": "BOLZAZA CHEETOS TORCIDOS", "price": 27, "cat": "botanas", "img": "img/bolzaza-cheetos-torcidos.webp", "barcode": "7500480000000" },
+    { "id": "bolzazar", "name": "BOLZAZA RUFFLES", "price": 27, "cat": "botanas", "img": "img/bolzaza-ruffles.webp", "barcode": "7500480000000" },
+    { "id": "bonobon", "name": "BON O BON BARRA", "price": 10, "cat": "chocolates", "img": "img/bon-o-bon-barra.webp", "barcode": "7502230000000" },
+    { "id": "botanitas", "name": "BOTANITAS MAIZ", "price": 1, "cat": "dulces", "img": "img/botanitas-maiz.webp", "barcode": "229923" },
+    { "id": "bubbaloo", "name": "BUBBALOO", "price": 2, "cat": "dulces", "img": "img/bubbaloo.webp", "barcode": "75073244" },
+    { "id": "bubulubu", "name": "BUBU LUBU", "price": 14, "cat": "chocolates", "img": "img/bubu-lubu.webp", "barcode": "7622200000000" },
+    { "id": "buldakhl", "name": "BULDAK HABANERO LIMON", "price": 50, "cat": "sopas", "img": "img/buldak-habanero-limon.webp", "barcode": "8801070000000" },
+    { "id": "buldakp", "name": "BULDAK PICANTE", "price": 50, "cat": "sopas", "img": "img/buldak-picante.webp", "barcode": "8801070000000" },
+    { "id": "buldakc", "name": "BULDAK SABOR A CARBONARA PICANTE", "price": 50, "cat": "sopas", "img": "img/buldak-sabor-a-carbonara-picante.webp", "barcode": "8801070000000" },
+    { "id": "buldakd", "name": "BULDAK SABOR DOBLE PICANTE", "price": 50, "cat": "sopas", "img": "img/buldak-sabor-doble-picante.webp", "barcode": "8801070000000" },
+    { "id": "buldakpo", "name": "BULDAK SABOR POLLO", "price": 50, "cat": "sopas", "img": "img/buldak-sabor-pollo.webp", "barcode": "8801070000000" },
+    { "id": "buldakq", "name": "BULDAK SABOR QUESO PICANTE", "price": 50, "cat": "sopas", "img": "img/buldak-sabor-queso-picante.webp", "barcode": "8801070000000" },
+    { "id": "bunuelos", "name": "BUÑUELOS", "price": 15, "cat": "galletas", "img": "img/bunuelos.webp", "barcode": "7503020000000" },
+    { "id": "cacahuate_cheetos", "name": "CACAHUATE CHEETOS", "price": 15, "cat": "botanas", "img": "img/cacahuate-cheetos.webp", "barcode": "7500480000000" },
+    { "id": "cacahuate_churrumais", "name": "CACAHUATE CHURRUMAIS", "price": 15, "cat": "botanas", "img": "img/cacahuate-churrumais.webp", "barcode": "7500480000000" },
+    { "id": "cacahuate_japones", "name": "CACAHUATE JAPONES", "price": 15, "cat": "botanas", "img": "img/cacahuate-japones.webp", "barcode": "7500480000000" },
+    { "id": "cacahuates_flamin_hot", "name": "CACAHUATES FLAMIN HOT", "price": 18, "cat": "botanas", "img": "img/cacahuates-flamin-hot.webp", "barcode": "7500480000000" },
+    { "id": "cafe", "name": "CAFE EN SOBRE", "price": 17, "cat": "abarrotes", "img": "img/cafe-en-sobre.webp", "barcode": "7501000000000" },
+    { "id": "canela", "name": "CANELA", "price": 3, "cat": "abarrotes", "img": "img/canela.webp", "barcode": "SINBARRAS24" },
+    { "id": "canelam", "name": "CANELA MOLIDA", "price": 3, "cat": "abarrotes", "img": "img/canela-molida.webp", "barcode": "SINBARRAS12" },
+    { "id": "canelitas_maxi_tubo", "name": "CANELITAS MAXI TUBO", "price": 36, "cat": "galletas", "img": "img/canelitas-maxi-tubo.webp", "barcode": "7501030000000" },
+    { "id": "capitan", "name": "CAPITAN CHOCOLATE", "price": 24, "cat": "bebidas", "img": "img/capitan-chocolate.webp", "barcode": "29283883" },
+    { "id": "carnation", "name": "CARNATION 360G", "price": 25, "cat": "abarrotes", "img": "img/carnation-360g.webp", "barcode": "3949933" },
+    { "id": "catsup", "name": "CATSUP 380G", "price": 15, "cat": "abarrotes", "img": "img/catsup-380g.webp", "barcode": "7501020000000" },
+    { "id": "chamoy", "name": "CHAMOY CON CHILE", "price": 3, "cat": "dulces", "img": "img/chamoy-con-chile.webp", "barcode": "7501020000000" },
+    { "id": "charritos_15", "name": "CHARRITOS $15", "price": 15, "cat": "abarrotes", "img": "img/charritos-15.webp", "barcode": "7501480000000" },
+    { "id": "charritos_120g", "name": "CHARRITOS 120G", "price": 29, "cat": "abarrotes", "img": "img/charritos-120g.webp", "barcode": "7501480000000" },
+    { "id": "charritos_grandes", "name": "CHARRITOS GRANDES", "price": 52, "cat": "abarrotes", "img": "img/charritos-grandes.webp", "barcode": "7501480000000" },
+    { "id": "charritos_picorey", "name": "CHARRITOS PICOREY", "price": 15, "cat": "botanas", "img": "img/charritos-picorey.webp", "barcode": "7503020000000" },
+    { "id": "cheetosb", "name": "CHEETOS BOLITA", "price": 19, "cat": "botanas", "img": "img/cheetos-bolita.webp", "barcode": "7500480000000" },
+    { "id": "cheetoscol", "name": "CHEETOS COLMILLOS", "price": 16, "cat": "botanas", "img": "img/cheetos-colmillos.webp", "barcode": "7500480000000" },
+    { "id": "cheetosfh", "name": "CHEETOS FLAMIN HOT 55G", "price": 19, "cat": "botanas", "img": "img/cheetos-flamin-hot-55g.webp", "barcode": "7500480000000" },
+    { "id": "cheetosj", "name": "CHEETOS JALAPEÑO", "price": 19, "cat": "botanas", "img": "img/cheetos-jalapeno.webp", "barcode": "7500480000000" },
+    { "id": "cheetosmix", "name": "CHEETOS MIX", "price": 10, "cat": "botanas", "img": "img/cheetos-mix.webp", "barcode": "7500480000000" },
+    { "id": "cheetosn", "name": "CHEETOS NARANJAS", "price": 12, "cat": "botanas", "img": "img/cheetos-naranjas.webp", "barcode": "SINBARRAS21" },
+    { "id": "cheetosp", "name": "CHEETOS POFF", "price": 19, "cat": "botanas", "img": "img/cheetos-poff.webp", "barcode": "7500480000000" },
+    { "id": "cheetost", "name": "CHEETOS TORCIDITOS", "price": 19, "cat": "botanas", "img": "img/cheetos-torciditos.webp", "barcode": "7500480000000" },
+    { "id": "chicharron_petuna", "name": "CHICHARRON PETUÑA 60G", "price": 35, "cat": "abarrotes", "img": "img/chicharron-petuna-60g.webp", "barcode": "7501480000000" },
+    { "id": "chicharron_preparado", "name": "CHICHARRON PREPARADO", "price": 35, "cat": "snacks", "img": "img/chicharron-preparado.webp", "barcode": "SINBARRAS19" },
+    { "id": "chicharron", "name": "CHICHARRON REAL DE CERDO", "price": 35, "cat": "botanas", "img": "img/chicharron-real-de-cerdo.webp", "barcode": "20089887" },
+    { "id": "chiclemetro", "name": "CHICLE DE METRO", "price": 28, "cat": "dulces", "img": "img/chicle-metro.webp", "barcode": "22110079806" },
+    { "id": "chiclescanels", "name": "CHICLES CANELS", "price": 1.5, "cat": "dulces", "img": "img/chicles-canels.webp", "barcode": "18804002410" },
+    { "id": "chiclesbolita", "name": "CHICLES DE BOLITA", "price": 2, "cat": "dulces", "img": "img/chicles-de-bolita.webp", "barcode": "SINBARRAS3" },
+    { "id": "chiclestatuaje", "name": "CHICLES TATUAJE", "price": 2, "cat": "dulces", "img": "img/chicles-tatuaje.webp", "barcode": "75056377" },
+    { "id": "chiclosos", "name": "CHICLOSOS CORONADO", "price": 2, "cat": "dulces", "img": "img/chiclosos-coronado.webp", "barcode": "SINBARRAS5" },
+    { "id": "chilem", "name": "CHILE MOLIDO", "price": 3, "cat": "abarrotes", "img": "img/chile-molido.webp", "barcode": "SINBARRAS14" },
+    { "id": "chipsf", "name": "CHIPS FUEGO", "price": 22, "cat": "botanas", "img": "img/chips-fuego.webp", "barcode": "757528000000" },
+    { "id": "chipsj", "name": "CHIPS JALAPEÑO", "price": 28, "cat": "botanas", "img": "img/chips-jalapeno.webp", "barcode": "757528000000" },
+    { "id": "chipss", "name": "CHIPS SAL", "price": 15, "cat": "botanas", "img": "img/chips-sal.webp", "barcode": "757528000000" },
+    { "id": "chipsahoy", "name": "CHIPS AHOY", "price": 24, "cat": "galletas", "img": "img/chips-ahoy.webp", "barcode": "20929393" },
+    { "id": "chipiletas", "name": "CHIPILETAS", "price": 5, "cat": "dulces", "img": "img/chipiletas.webp", "barcode": "812999000000" },
+    { "id": "chipotles", "name": "CHIPOTLES", "price": 19, "cat": "botanas", "img": "img/chipotles.webp", "barcode": "7500810000000" },
+    { "id": "chizitos", "name": "CHIZITOS ATREVIDOS", "price": 12, "cat": "botanas", "img": "img/chizitos-atrevidos.webp", "barcode": "6666666677" },
+    { "id": "chokis", "name": "CHOKIS", "price": 20, "cat": "galletas", "img": "img/chokis.webp", "barcode": "7500480000000" },
+    { "id": "churricos_45g", "name": "CHURRICOS 45G", "price": 10, "cat": "botanas", "img": "img/churricos-45g.webp", "barcode": "7501480000000" },
+    { "id": "churrug", "name": "CHURRUMAIS GRANDES", "price": 17, "cat": "botanas", "img": "img/churrumais-grandes.webp", "barcode": "7500480000000" },
+    { "id": "churrufh", "name": "CHURRUMAIS FLAMIN HOT", "price": 17, "cat": "botanas", "img": "img/churrumais-flamin-hot.webp", "barcode": "7500480000000" },
+    { "id": "cloro", "name": "CLORO", "price": 22, "cat": "limpieza", "img": "img/cloro.webp", "barcode": "75000615" },
+    { "id": "cloro_chico", "name": "CLORO CHICO", "price": 9, "cat": "limpieza", "img": "img/cloro-chico.webp", "barcode": "98667888" },
+    { "id": "coca15", "name": "COCA COLA 1.5", "price": 32, "cat": "bebidas", "img": "img/coca-cola-1-5.webp", "barcode": "7501060000000" },
+    { "id": "coca25", "name": "COCA COLA 2.5LT", "price": 42, "cat": "bebidas", "img": "img/coca-cola-2-5lt.webp", "barcode": "7501060000000" },
+    { "id": "coca3", "name": "COCA COLA 3L", "price": 52, "cat": "bebidas", "img": "img/coca-cola-3l.webp", "barcode": "7501060000000" },
+    { "id": "coca25d", "name": "COCA 2.5L DESECHABLE", "price": 53, "cat": "bebidas", "img": "img/coca-2-5l-desechable.webp", "barcode": "7501060000000" },
+    { "id": "coca600", "name": "COCA 600ML", "price": 25, "cat": "bebidas", "img": "img/coca-600ml.webp", "barcode": "75007614" },
+    { "id": "cremaxg", "name": "CREMAX GRANDES CHOCOLATE", "price": 33, "cat": "galletas", "img": "img/cremax-grandes-chocolate.webp", "barcode": "7501000000000" },
+    { "id": "cremaxgf", "name": "CREMAX GRANDES FRESA", "price": 33, "cat": "galletas", "img": "img/cremax-grandes-fresa.webp", "barcode": "7501000000000" },
+    { "id": "cremaxp", "name": "CREMAX PEQUEÑA", "price": 11, "cat": "galletas", "img": "img/cremax-pequena.webp", "barcode": "7500480000000" },
+    { "id": "cremaxv", "name": "CREMAX VAINILLA GRANDES", "price": 33, "cat": "galletas", "img": "img/cremax-vainilla-grandes.webp", "barcode": "7501000000000" },
+    { "id": "cremino", "name": "CREMINO", "price": 4, "cat": "chocolates", "img": "img/cremino.webp", "barcode": "75024635" },
+    { "id": "crakisa", "name": "CRAKIS ADOBADAS", "price": 26, "cat": "botanas", "img": "img/crakis-adobadas.webp", "barcode": "20089245" },
+    { "id": "crakisf", "name": "CRAKIS FUEGO", "price": 27, "cat": "botanas", "img": "img/crakis-fuego.webp", "barcode": "20804039" },
+    { "id": "crakisn", "name": "CRAKIS NACHOS", "price": 26, "cat": "botanas", "img": "img/crakis-nachos.webp", "barcode": "20089191" },
+    { "id": "crakisp", "name": "CRAKIS PAPAS NATURALES", "price": 26, "cat": "botanas", "img": "img/crakis-papas-naturales.webp", "barcode": "20085568" },
+    { "id": "crakisq", "name": "CRAKIS QUICKA RICOS", "price": 26, "cat": "botanas", "img": "img/crakis-quicka-ricos.webp", "barcode": "20089207" },
+    { "id": "crakisr", "name": "CRAKIS RULADAS", "price": 27, "cat": "botanas", "img": "img/crakis-ruladas.webp", "barcode": "20085490" },
+    { "id": "croquetas", "name": "CROQUETAS FORTY DOG", "price": 34, "cat": "mascotas", "img": "img/croquetas-forty-dog.webp", "barcode": "20800765" },
+    { "id": "croquetas_kg", "name": "CROQUETAS", "price": 44, "cat": "mascotas", "img": "img/croquetas.webp", "barcode": "SINBARRAS18" },
+    { "id": "crujfh", "name": "CRUJIENTES FLAMIN HOT", "price": 22, "cat": "botanas", "img": "img/crujientes-flamin-hot.webp", "barcode": "7500480000000" },
+    { "id": "cruj", "name": "CRUJITOS", "price": 19, "cat": "botanas", "img": "img/crujitos.webp", "barcode": "7500480000000" },
+    { "id": "cucharamix", "name": "CUCHARA MIX", "price": 6, "cat": "dulces", "img": "img/cuchara-mix.webp", "barcode": "703885000000" },
+    { "id": "cucharas", "name": "CUCHARAS PLASTICO", "price": 2, "cat": "abarrotes", "img": "img/cucharas-plastico.webp", "barcode": "SINBARRAS11" },
+    { "id": "dona_chocolate", "name": "DONA CHOCOLATE", "price": 15, "cat": "snacks", "img": "img/dona-chocolate.webp", "barcode": "7503050000000" },
+    { "id": "dona_fresa", "name": "DONA FRESA", "price": 15, "cat": "snacks", "img": "img/dona-fresa.webp", "barcode": "7503050000000" },
+    { "id": "doritos_3d", "name": "DORITOS 3D FLAMIN HOT", "price": 18, "cat": "botanas", "img": "img/doritos-3d-flamin-hot.webp", "barcode": "100192000000" },
+    { "id": "doritosd", "name": "DORITOS DINAMITA", "price": 21, "cat": "botanas", "img": "img/doritos-dinamita.webp", "barcode": "7500480000000" },
+    { "id": "doritosdf", "name": "DORITOS DINAMITA FLAMIN HOT", "price": 22, "cat": "botanas", "img": "img/doritos-dinamita-flamin-hot.webp", "barcode": "7500480000000" },
+    { "id": "doritos_diablo", "name": "DORITOS DIABLO", "price": 29, "cat": "botanas", "img": "img/doritos-diablo.webp", "barcode": "8777788" },
+    { "id": "doritosn", "name": "DORITOS NACHO", "price": 22, "cat": "botanas", "img": "img/doritos-nacho.webp", "barcode": "7500480000000" },
+    { "id": "doritosp", "name": "DORITOS PIZZEROLA", "price": 22, "cat": "botanas", "img": "img/doritos-pizzerola.webp", "barcode": "7501010000000" },
+    { "id": "doritosx", "name": "DORITOS XTRA FLAMIN HOT", "price": 22, "cat": "botanas", "img": "img/doritos-xtra-flamin-hot.webp", "barcode": "7501000000000" },
+    { "id": "coco", "name": "DULCE DE COCO ROMPEMUELA", "price": 5, "cat": "dulces", "img": "img/dulce-de-coco-rompemuela.webp", "barcode": "SINBARRAS10" },
+    { "id": "dulces_suaves_colores", "name": "DULCES SUAVES COLORES", "price": 2, "cat": "dulces", "img": "img/dulces-suaves-colores.webp", "barcode": "7500470000000" },
+    { "id": "empcomb", "name": "EMPERADOR COMBINADO", "price": 22, "cat": "galletas", "img": "img/emperador-combinado.webp", "barcode": "7500480000000" },
+    { "id": "empchoc", "name": "EMPERADOR DE CHOCOLATE", "price": 23, "cat": "galletas", "img": "img/emperador-de-chocolate.webp", "barcode": "7500480000000" },
+    { "id": "empnuez", "name": "EMPERADOR NUEZ", "price": 20, "cat": "galletas", "img": "img/emperador-nuez.webp", "barcode": "7500480000000" },
+    { "id": "emppir", "name": "EMPERADOR PIRUETAS 115G", "price": 23, "cat": "galletas", "img": "img/emperador-piruetas-115g.webp", "barcode": "7500480000000" },
+    { "id": "empsenso", "name": "EMPERADOR SENSO", "price": 24, "cat": "galletas", "img": "img/emperador-senso.webp", "barcode": "7500480000000" },
+    { "id": "empvain", "name": "EMPERADOR VAINILLA", "price": 22, "cat": "galletas", "img": "img/emperador-vainilla.webp", "barcode": "7500480000000" },
+    { "id": "fanta", "name": "FANTA", "price": 23, "cat": "bebidas", "img": "img/fanta.webp", "barcode": "7501060000000" },
+    { "id": "fanta25", "name": "FANTA 2.5L", "price": 43, "cat": "bebidas", "img": "img/fanta-2-5l.webp", "barcode": "7501060000000" },
+    { "id": "fideos", "name": "FIDEOS", "price": 14, "cat": "abarrotes", "img": "img/fideos.webp", "barcode": "724865000000" },
+    { "id": "flautis_spicyhot", "name": "FLAUTIS SPICYHOT", "price": 17, "cat": "botanas", "img": "img/flautis-spicyhot.webp", "barcode": "7503060000000" },
+    { "id": "florec", "name": "FLORENTINAS SABOR CAJETA", "price": 18, "cat": "galletas", "img": "img/florentinas-sabor-cajeta.webp", "barcode": "7501000000000" },
+    { "id": "floref", "name": "FLORENTINAS SABOR FRESA", "price": 18, "cat": "galletas", "img": "img/florentinas-sabor-fresa.webp", "barcode": "7501000000000" },
+    { "id": "fortycat", "name": "FORTY CAT 700G", "price": 35, "cat": "mascotas", "img": "img/forty-cat-700g.webp", "barcode": "20806538" },
+    { "id": "frijol_lata_refritos", "name": "FRIJOL LATA REFRITOS", "price": 18, "cat": "abarrotes", "img": "img/frijol-lata-refritos.webp", "barcode": "8767" },
+    { "id": "frijol", "name": "FRIJOL REFRITO NEGRO SIERRA", "price": 18, "cat": "abarrotes", "img": "img/frijol-sierra-refrito.webp", "barcode": "98877766" },
+    { "id": "frijolisa", "name": "FRIJOL ISADORA NEGRO REFRITOS", "price": 18, "cat": "abarrotes", "img": "img/frijol-isadora-negro.webp", "barcode": "7501070000000" },
+    { "id": "frijollata", "name": "FRIJOL LATA MOLIDO", "price": 18, "cat": "abarrotes", "img": "img/frijol-lata-molido.webp", "barcode": "977887" },
+    { "id": "frijolm", "name": "FRIJOL SIERRA MOLIDO", "price": 18, "cat": "abarrotes", "img": "img/frijol-sierra-molido.webp", "barcode": "7501050000000" },
+    { "id": "fritos_chile_limon", "name": "FRITOS CHILE LIMON", "price": 29, "cat": "botanas", "img": "img/fritos-chile-limon.webp", "barcode": "7500480000000" },
+    { "id": "fritosc", "name": "FRITOS CHORIZO MEDIANAS", "price": 18, "cat": "botanas", "img": "img/fritos-chorizo-medianas.webp", "barcode": "7500480000000" },
+    { "id": "fritoss", "name": "FRITOS SAL", "price": 18, "cat": "botanas", "img": "img/fritos-sal.webp", "barcode": "7500480000000" },
+    { "id": "frutsi", "name": "FRUTSI", "price": 10, "cat": "bebidas", "img": "img/frutsi.webp", "barcode": "15007964" },
+    { "id": "frutal", "name": "FRUTAL SODA POLVO ACIDULADO FRUTAS", "price": 3, "cat": "dulces", "img": "img/frutal-soda-polvo-acidulado-frutas.webp", "barcode": "603554000000" },
+    { "id": "frujelly", "name": "FRUTTI JELLY", "price": 2, "cat": "dulces", "img": "img/frutti-jelly.webp", "barcode": "SINBARRAS2" },
+    { "id": "frutzuco", "name": "FRUTZUCO POLVO FRUTAS", "price": 4, "cat": "dulces", "img": "img/frutzuco-polvo-frutas.webp", "barcode": "603554000000" },
+    { "id": "fuze", "name": "FUZE TEA", "price": 25, "cat": "bebidas", "img": "img/fuze-tea.webp", "barcode": "7501060000000" },
+    { "id": "fuzed", "name": "FUZE TEA SABOR DURAZNO", "price": 22, "cat": "bebidas", "img": "img/fuze-tea-sabor-durazno.webp", "barcode": "7501060000000" },
+    { "id": "fuzefr", "name": "FUZE TEA SABOR FRUTOS ROJOS", "price": 23, "cat": "bebidas", "img": "img/fuze-tea-sabor-frutos-rojos.webp", "barcode": "7501060000000" },
+    { "id": "galleta_animalitos", "name": "GALLETA ANIMALITOS", "price": 18, "cat": "galletas", "img": "img/galleta-animalitos.webp", "barcode": "724865000000" },
+    { "id": "arcoiris", "name": "GALLETA ARCOIRIS", "price": 20, "cat": "galletas", "img": "img/galleta-arcoiris.webp", "barcode": "7501000000000" },
+    { "id": "limones", "name": "GALLETA LIMONES", "price": 25, "cat": "galletas", "img": "img/galleta-limones.webp", "barcode": "724865000000" },
+    { "id": "oreog", "name": "GALLETA OREO GRANDE", "price": 23, "cat": "galletas", "img": "img/galleta-oreo-grande.webp", "barcode": "7622210000000" },
+    { "id": "soda", "name": "GALLETA SODA", "price": 24, "cat": "galletas", "img": "img/galleta-soda.webp", "barcode": "724865000000" },
+    { "id": "bizcoch", "name": "GALLETAS BIZCOCHITOS", "price": 23, "cat": "galletas", "img": "img/galletas-bizcochitos.webp", "barcode": "724865000000" },
+    { "id": "crackets", "name": "GALLETAS CRACKETS", "price": 22, "cat": "galletas", "img": "img/galletas-crackets.webp", "barcode": "7500480000000" },
+    { "id": "globitos", "name": "GALLETAS GLOBITOS", "price": 23, "cat": "galletas", "img": "img/galletas-globitos.webp", "barcode": "724865000000" },
+    { "id": "marias", "name": "GALLETAS MARIAS", "price": 23, "cat": "galletas", "img": "img/galletas-marias.webp", "barcode": "7501000000000" },
+    { "id": "pancremas", "name": "GALLETAS PANCREMAS", "price": 21, "cat": "galletas", "img": "img/galletas-pancremas.webp", "barcode": "7500480000000" },
+    { "id": "soles", "name": "GALLETAS SOLES", "price": 25, "cat": "galletas", "img": "img/galletas-soles.webp", "barcode": "724865000000" },
+    { "id": "sponch", "name": "GALLETAS SPONCH", "price": 28, "cat": "galletas", "img": "img/galletas-sponch.webp", "barcode": "7501000000000" },
+    { "id": "gansito", "name": "GANSITO CHOCOLATE", "price": 23, "cat": "galletas", "img": "img/gansito-chocolate.webp", "barcode": "199292000000" },
+    { "id": "garrafon", "name": "GARRAFON DE AGUA", "price": 18, "cat": "abarrotes", "img": "img/garrafon-de-agua.webp", "barcode": "9192929293" },
+    { "id": "giro", "name": "GIRO CHOCOLATE", "price": 19, "cat": "galletas", "img": "img/giro-chocolate.webp", "barcode": "7500480000000" },
+    { "id": "gomitasskw", "name": "GOMITAS SKWINKLES", "price": 22, "cat": "dulces", "img": "img/gomitas-skwinkles.webp", "barcode": "7502270000000" },
+    { "id": "te_negro", "name": "GREAT VALUE TE NEGRO", "price": 15, "cat": "abarrotes", "img": "img/great-value-te-negro.webp", "barcode": "7506500000000" },
+    { "id": "gvsopach", "name": "GREAT VALUE SOPA CAMARON Y HABANERO", "price": 15, "cat": "sopas", "img": "img/gv-sopa-camaron-hab.webp", "barcode": "7506500000000" },
+    { "id": "gvsopac", "name": "GREAT VALUE SOPA CAMARON", "price": 15, "cat": "sopas", "img": "img/gv-sopa-camaron.webp", "barcode": "7506500000000" },
+    { "id": "gvsopapq", "name": "GREAT VALUE SOPA CHILE PIQUIN", "price": 15, "cat": "sopas", "img": "img/gv-sopa-piquin.webp", "barcode": "7506500000000" },
+    { "id": "gvsopap", "name": "GREAT VALUE SOPA POLLO", "price": 15, "cat": "sopas", "img": "img/gv-sopa-pollo.webp", "barcode": "029292929J" },
+    { "id": "hallsn", "name": "HALLS NEGROS", "price": 10, "cat": "dulces", "img": "img/halls-negros.webp", "barcode": "7622210000000" },
+    { "id": "hallsm", "name": "HALLS MIEL Y LIMON", "price": 10, "cat": "dulces", "img": "img/halls-miel-y-limon.webp", "barcode": "7622210000000" },
+    { "id": "helado_napolitano_g", "name": "HELADO NAPOLITANO GRANDE 4 BOLAS", "price": 18, "cat": "snacks", "img": "img/helado-napolitano-grande.webp", "barcode": "209393393" },
+    { "id": "helado_napolitano_n", "name": "HELADO NAPOLITANO NORMAL 3 BOLAS", "price": 15, "cat": "snacks", "img": "img/helado-napolitano-normal.webp", "barcode": "29929293" },
+    { "id": "heladog", "name": "HELADO EN VASO GRANDE COOKIS AND CREAM", "price": 18, "cat": "snacks", "img": "img/helado-en-vaso-grande-cookis-and-cream.webp", "barcode": "787424000000" },
+    { "id": "heladon", "name": "HELADO EN VASO NORMAL COOKIS AND CREAM", "price": 15, "cat": "snacks", "img": "img/helado-en-vaso-normal-cookis-and-cream.webp", "barcode": "78742366852" },
+    { "id": "huevo", "name": "HUEVO", "price": 3, "cat": "abarrotes", "img": "img/huevo.webp", "barcode": "20202" },
+    { "id": "icecola", "name": "ICE COLA", "price": 15, "cat": "bebidas", "img": "img/ice-cola.webp", "barcode": "20804145" },
+    { "id": "jabon_escudo", "name": "JABON ESCUDO ANTIBACTERIAL", "price": 19, "cat": "abarrotes", "img": "img/jabon-escudo-antibacterial.webp", "barcode": "7506430000000" },
+    { "id": "jabonp", "name": "JABON PRINCESA AZUL", "price": 15, "cat": "limpieza", "img": "img/jabon-princesa-azul.webp", "barcode": "7502250000000" },
+    { "id": "jabonz", "name": "JABON ZOTE", "price": 15, "cat": "limpieza", "img": "img/jabon-zote.webp", "barcode": "7501030000000" },
+    { "id": "jugobf", "name": "JUGO BIDA FRESA", "price": 17, "cat": "bebidas", "img": "img/jugo-bida-fresa.webp", "barcode": "7501010000000" },
+    { "id": "jugobm", "name": "JUGO BIDA MANGO", "price": 17, "cat": "bebidas", "img": "img/jugo-bida-mango.webp", "barcode": "7501010000000" },
+    { "id": "jugobmz", "name": "JUGO BIDA MANZANA", "price": 17, "cat": "bebidas", "img": "img/jugo-bida-manzana.webp", "barcode": "7501010000000" },
+    { "id": "jugobmz2", "name": "JUGO BIDA MANZANA 946ML", "price": 28, "cat": "bebidas", "img": "img/jugo-bida-manzana-946ml.webp", "barcode": "7501010000000" },
+    { "id": "jugobu", "name": "JUGO BIDA UVA", "price": 17, "cat": "bebidas", "img": "img/jugo-bida-uva.webp", "barcode": "7501010000000" },
+    { "id": "jugobu2", "name": "JUGO BIDA UVA 946ML", "price": 28, "cat": "bebidas", "img": "img/jugo-bida-uva-946ml.webp", "barcode": "7501010000000" },
+    { "id": "jugoso", "name": "JUGO DE OSOS", "price": 10, "cat": "bebidas", "img": "img/jugo-de-osos.webp", "barcode": "9228283" },
+    { "id": "valle3l", "name": "JUGO DEL VALLE FRUT 3 LITROS", "price": 48, "cat": "bebidas", "img": "img/jugo-del-valle-frut-3-litros.webp", "barcode": "7501060000000" },
+    { "id": "jumexm", "name": "JUMEX MANGO", "price": 17, "cat": "bebidas", "img": "img/jumex-mango.webp", "barcode": "7501010000000" },
+    { "id": "jumexm2", "name": "JUMEX MANGO 960ML", "price": 32, "cat": "bebidas", "img": "img/jumex-mango-960ml.webp", "barcode": "7501010000000" },
+    { "id": "jumexmz", "name": "JUMEX MANZANA", "price": 17, "cat": "bebidas", "img": "img/jumex-manzana.webp", "barcode": "7501010000000" },
+    { "id": "jumexmz2", "name": "JUMEX MANZANA 960ML", "price": 32, "cat": "bebidas", "img": "img/jumex-manzana-960ml.webp", "barcode": "7501010000000" },
+    { "id": "jumexp", "name": "JUMEX PIÑA O PIÑA COCO 960ML", "price": 32, "cat": "bebidas", "img": "img/jumex-pina-o-pina-coco-960ml.webp", "barcode": "7501010000000" },
+    { "id": "jumex_uva_litro", "name": "JUMEX UVA LITRO", "price": 32, "cat": "abarrotes", "img": "img/jumex-uva-litro.webp", "barcode": "88898" },
+    { "id": "kitkat", "name": "KITKAT", "price": 20, "cat": "chocolates", "img": "img/kitkat.webp", "barcode": "7891000000000" },
+    { "id": "knorr", "name": "KNORR SUIZA", "price": 3, "cat": "abarrotes", "img": "img/knorr-suiza.webp", "barcode": "7506190000000" },
+    { "id": "leche_forty_deslactosada", "name": "LECHE FORTY DESLACTOSADA", "price": 26, "cat": "abarrotes", "img": "img/leche-forty-deslactosada.webp", "barcode": "200202000000" },
+    { "id": "lechefp", "name": "LECHE FORTI PLUS", "price": 25, "cat": "abarrotes", "img": "img/leche-forti-plus.webp", "barcode": "7501060000000" },
+    { "id": "lechelala", "name": "LECHE LALA DESLACTOSADA", "price": 34, "cat": "abarrotes", "img": "img/leche-lala-deslactosada.webp", "barcode": "7501020000000" },
+    { "id": "lechera_209g", "name": "LECHERA 209G", "price": 20, "cat": "abarrotes", "img": "img/lechera-209g.webp", "barcode": "98888" },
+    { "id": "lucasm", "name": "LUCAS MUECAS", "price": 13, "cat": "dulces", "img": "img/lucas-muecas.webp", "barcode": "7502230000000" },
+    { "id": "lucasp", "name": "LUCAS PANZON CHAMOY", "price": 13, "cat": "dulces", "img": "img/lucas-panzon-chamoy.webp", "barcode": "7502230000000" },
+    { "id": "lucasgus", "name": "LUCAS GUSANO", "price": 13, "cat": "dulces", "img": "img/lucas-gusano.webp", "barcode": "8865677" },
+    { "id": "lupimix_300g", "name": "LUPIMIX 300G", "price": 50, "cat": "botanas", "img": "img/lupimix-300g.webp", "barcode": "7501480000000" },
+    { "id": "maiz_palomero", "name": "MAIZ PALOMERO", "price": 20, "cat": "abarrotes", "img": "img/maiz-palomero.webp", "barcode": "7501790000000" },
+    { "id": "malvaviscos", "name": "MALVAVISCOS DE PAQUETITO", "price": 5, "cat": "dulces", "img": "img/malvaviscos-de-paquetito.webp", "barcode": "724869000000" },
+    { "id": "manita", "name": "MANITA ELASTICA JUGUETE CON BOLSITA DE DULCE", "price": 6, "cat": "dulces", "img": "img/manzanita.webp", "barcode": "7503020000000" },
+    { "id": "manzanita", "name": "MANZANITA", "price": 22, "cat": "bebidas", "img": "img/manzanita.webp", "barcode": "818111" },
+    { "id": "maruchanbowl", "name": "MARUCHAN BOWL CAMARON Y HABANERO", "price": 26, "cat": "sopas", "img": "img/maruchan-bowl.webp", "barcode": "41789003981" },
+    { "id": "maruchan_camaron_hab", "name": "MARUCHAN CAMARON Y HABANERO", "price": 18, "cat": "sopas", "img": "img/maruchan-camaron-y-habanero.webp", "barcode": "41789001864" },
+    { "id": "maruchan", "name": "MARUCHAN CAMARON PICANTE", "price": 14, "cat": "sopas", "img": "img/maruchan-camaron-picante.webp", "barcode": "41789002984" },
+    { "id": "maruchanpiquin", "name": "MARUCHAN CHILE PIQUIN", "price": 18, "cat": "sopas", "img": "img/maruchan-piquin.webp", "barcode": "41789001987" },
+    { "id": "maruchanpollo", "name": "MARUCHAN POLLO", "price": 14, "cat": "sopas", "img": "img/maruchan-pollo.webp", "barcode": "41789002977" },
+    { "id": "maruchan2", "name": "MARUCHAN SABOR CAMARON, LIMON Y HABANERO", "price": 14, "cat": "sopas", "img": "img/maruchan-sabor-camaron-limon-y-habanero.webp", "barcode": "41789002960" },
+    { "id": "mayolim", "name": "MAYONESA LIMON MEDIANA", "price": 34, "cat": "abarrotes", "img": "img/mayonesa-limon-mediana.webp", "barcode": "7501000000000" },
+    { "id": "mayolimp", "name": "MAYONESA LIMON PEQUEÑA", "price": 29, "cat": "abarrotes", "img": "img/mayonesa-limon-pequena.webp", "barcode": "7501000000000" },
+    { "id": "mayomed", "name": "MAYONESA MEDIANA", "price": 35, "cat": "abarrotes", "img": "img/mayonesa-mediana.webp", "barcode": "7501000000000" },
+    { "id": "mayopeq", "name": "MAYONESA PEQUEÑA", "price": 25, "cat": "abarrotes", "img": "img/mayonesa-pequena.webp", "barcode": "7501000000000" },
+    { "id": "maxair", "name": "MAX AIR", "price": 2, "cat": "dulces", "img": "img/max-air.webp", "barcode": "7622200000000" },
+    { "id": "mazapan", "name": "MAZAPAN", "price": 5, "cat": "dulces", "img": "img/mazapan.webp", "barcode": "724869000000" },
+    { "id": "media_crema", "name": "MEDIA CREMA", "price": 23, "cat": "abarrotes", "img": "img/media-crema.webp", "barcode": "MEDIA CREMA" },
+    { "id": "mentos", "name": "MENTOS MENTA DISPLAY", "price": 12, "cat": "dulces", "img": "img/mentos-menta-display.webp", "barcode": "19299292" },
+    { "id": "milky", "name": "MILKY WAY CHOCOLATE", "price": 22, "cat": "chocolates", "img": "img/milky-way-chocolate.webp", "barcode": "7506170000000" },
+    { "id": "minipizzas", "name": "MINI PIZZAS", "price": 40, "cat": "snacks", "img": "img/mini-pizzas.webp", "barcode": "2929939393" },
+    { "id": "mini_skwinkles", "name": "MINI SKWINKLES", "price": 8, "cat": "dulces", "img": "img/mini-skwinkles.webp", "barcode": "SINBARRAS100" },
+    { "id": "mirinda", "name": "MIRINDA", "price": 22, "cat": "bebidas", "img": "img/mirinda.webp", "barcode": "7501020000000" },
+    { "id": "monedas", "name": "MONEDAS CHOCOLATE", "price": 2, "cat": "chocolates", "img": "img/monedas-chocolate.webp", "barcode": "7501090000000" },
+    { "id": "monsterlc", "name": "MONSTER ENERGY LO-CARB", "price": 39, "cat": "energetizantes", "img": "img/monster-energy-lo-carb.webp", "barcode": "70847036005" },
+    { "id": "monster", "name": "MONSTER ENERGY", "price": 39, "cat": "energetizantes", "img": "img/monster-energy.webp", "barcode": "70847896753" },
+    { "id": "monsterzu", "name": "MONSTER ENERGY ZERO ULTRA", "price": 39, "cat": "energetizantes", "img": "img/monster-energy-zero-ultra.webp", "barcode": "70847036043" },
+    { "id": "monsterup", "name": "MONSTER ENERGY ULTRA PARADISE", "price": 39, "cat": "energetizantes", "img": "img/monster-energy-ultra-paradise.webp", "barcode": "70847036715" },
+    { "id": "monsterj", "name": "MONSTER JUICE", "price": 43, "cat": "energetizantes", "img": "img/monster-juice.webp", "barcode": "70847036272" },
+    { "id": "mmcac", "name": "M&M CACAHUATE", "price": 22, "cat": "chocolates", "img": "img/m-y-m-cacahuate.webp", "barcode": "7502270000000" },
+    { "id": "mmchoc", "name": "M&M'S CHOCOLATE", "price": 22, "cat": "chocolates", "img": "img/m-y-m-s-chocolate.webp", "barcode": "7502270000000" },
+    { "id": "nachos", "name": "NACHOS CON QUESO Y JALAPEÑO 120G", "price": 30, "cat": "snacks", "img": "img/nachos-con-queso-y-jalapeno-120g.webp", "barcode": "7503030000000" },
+    { "id": "nutrile", "name": "NUTRI LECHE", "price": 25, "cat": "abarrotes", "img": "img/nutri-leche.webp", "barcode": "949394000000000" },
+    { "id": "nutriled", "name": "NUTRI LECHE DESLACTODADA", "price": 27, "cat": "abarrotes", "img": "img/nutri-leche-deslactodada.webp", "barcode": "9299293" },
+    { "id": "obleas", "name": "OBLEAS", "price": 5, "cat": "dulces", "img": "img/obleas.webp", "barcode": "75043377" },
+    { "id": "orbit", "name": "ORBIT CHICLE", "price": 3, "cat": "dulces", "img": "img/orbit-chicle.webp", "barcode": "7502270000000" },
+    { "id": "oreocv", "name": "OREO CHOCO VAINILLA", "price": 23, "cat": "galletas", "img": "img/oreo-choco-vainilla.webp", "barcode": "8112217" },
+    { "id": "oreop", "name": "OREO PEQUEÑA", "price": 12, "cat": "galletas", "img": "img/oreo-pequena.webp", "barcode": "7622210000000" },
+    { "id": "oreocaj", "name": "OREO SABOR CAJETA", "price": 23, "cat": "galletas", "img": "img/oreo-sabor-cajeta.webp", "barcode": "7622210000000" },
+    { "id": "oreoc", "name": "OREO SABOR CHOCOLATE", "price": 23, "cat": "galletas", "img": "img/oreo-sabor-chocolate.webp", "barcode": "7622210000000" },
+    { "id": "oreov", "name": "OREO SABOR VAINILLA", "price": 23, "cat": "galletas", "img": "img/oreo-sabor-vainilla.webp", "barcode": "7622210000000" },
+    { "id": "pachicleta", "name": "PACHICLETA FUEGO", "price": 6, "cat": "dulces", "img": "img/pachicleta-fuego.webp", "barcode": "744218000000" },
+    { "id": "pakdark", "name": "PAKETAXO DARK", "price": 15, "cat": "botanas", "img": "img/paketaxo-dark.webp", "barcode": "9299292933" },
+    { "id": "pakmezg", "name": "PAKETAXO MEZCLADITO GRANDE", "price": 56, "cat": "botanas", "img": "img/paketaxo-mezcladito-grande.webp", "barcode": "7501010000000" },
+    { "id": "pakmez", "name": "PAKETAXO MEZCLADITO NORMAL", "price": 26, "cat": "botanas", "img": "img/paketaxo-mezcladito-normal.webp", "barcode": "7500480000000" },
+    { "id": "pakfh", "name": "PAKETAXO XTRA FLAMIN HOT NORMAL", "price": 15, "cat": "botanas", "img": "img/paketaxo-xtra-flamin-hot-normal.webp", "barcode": "7500480000000" },
+    { "id": "pakfhg", "name": "PAKETAXO XTRAFLAMINHOT GRANDE", "price": 56, "cat": "botanas", "img": "img/paketaxo-xtraflaminhot-grande.webp", "barcode": "87778878777" },
+    { "id": "pakazulg", "name": "PAKETAXO AZUL GRANDE", "price": 56, "cat": "botanas", "img": "img/paketaxo-azul-grande.webp", "barcode": "7501010000000" },
+    { "id": "pak_verde_peq", "name": "PAKETAXO VERDE PEQUEÑA", "price": 15, "cat": "botanas", "img": "img/paketaxo-verde-pequena.webp", "barcode": "7500480000000" },
+    { "id": "pakazul", "name": "PAKE TAXO AZUL NORMAL", "price": 26, "cat": "botanas", "img": "img/pake-taxo-azul-normal.webp", "barcode": "7500480000000" },
+    { "id": "palanquetas", "name": "PALANQUETAS GRANDES", "price": 11, "cat": "dulces", "img": "img/palanquetas-grandes.webp", "barcode": "674548000000" },
+    { "id": "paletabx", "name": "PALETA BUBBALO XTREME", "price": 6, "cat": "dulces", "img": "img/paleta-bubbalo-xtreme.webp", "barcode": "7501060000000" },
+    { "id": "coronado", "name": "PALETA CORONADO DE CAJETA", "price": 3, "cat": "dulces", "img": "img/paleta-coronado-de-cajeta.webp", "barcode": "XUQV17691" },
+    { "id": "elotechil", "name": "PALETA ELOTE CHILOSA", "price": 6, "cat": "dulces", "img": "img/paleta-elote-chilosa.webp", "barcode": "7503010000000" },
+    { "id": "mangochil", "name": "PALETA MANGO CHILOSA", "price": 6, "cat": "dulces", "img": "img/paleta-mango-chilosa.webp", "barcode": "20102992" },
+    { "id": "payaso", "name": "PALETA PAYASO", "price": 18, "cat": "chocolates", "img": "img/paleta-payaso.webp", "barcode": "7622200000000" },
+    { "id": "picafre", "name": "PALETA PICA FRESA", "price": 10, "cat": "dulces", "img": "img/paleta-pica-fresa.webp", "barcode": "7622200000000" },
+    { "id": "pinachil", "name": "PALETA PIÑA CHILOSA", "price": 6, "cat": "dulces", "img": "img/paleta-pina-chilosa.webp", "barcode": "7503010000000" },
+    { "id": "sandichil", "name": "PALETA SANDIA CHILOSA", "price": 6, "cat": "dulces", "img": "img/paleta-sandia-chilosa.webp", "barcode": "100101000000" },
+    { "id": "paletak", "name": "PALETA TAKIS", "price": 12, "cat": "dulces", "img": "img/paleta-takis.webp", "barcode": "7503030000000" },
+    { "id": "palitos_stix", "name": "PALITOS DE PAPA STIX CHILE", "price": 16, "cat": "botanas", "img": "img/palitos-de-papa-stix-chile.webp", "barcode": "7503020000000" },
+    { "id": "palomitasprep", "name": "PALOMITAS PREPARADAS", "price": 23, "cat": "snacks", "img": "img/palomitas-preparadas.webp", "barcode": "9292929" },
+    { "id": "palomitas", "name": "PALOMITAS", "price": 16, "cat": "abarrotes", "img": "img/palomitas.webp", "barcode": "20857004" },
+    { "id": "palomitas_cheddar", "name": "PALOMITAS CHEDDAR", "price": 6, "cat": "botanas", "img": "img/palomitas-cheddar.webp", "barcode": "7503020000000" },
+    { "id": "pan_molido", "name": "PAN MOLIDO 250G", "price": 21, "cat": "abarrotes", "img": "img/pan-molido-250g.webp", "barcode": "6172242" },
+    { "id": "panito", "name": "PAN NITO BIMBO", "price": 24, "cat": "galletas", "img": "img/pan-nito-bimbo.webp", "barcode": "7501000000000" },
+    { "id": "papelbano", "name": "PAPEL BAÑO COMPLETO 4PZ", "price": 20, "cat": "abarrotes", "img": "img/papel-bano-completo-4pz.webp", "barcode": "20805357" },
+    { "id": "papasad", "name": "PAPAS ADOBADAS", "price": 17, "cat": "botanas", "img": "img/papas-adobadas.webp", "barcode": "7506500000000" },
+    { "id": "papasfue", "name": "PAPAS FUEGO", "price": 17, "cat": "botanas", "img": "img/papas-fuego.webp", "barcode": "7506500000000" },
+    { "id": "papasq", "name": "PAPAS QUESO", "price": 17, "cat": "botanas", "img": "img/papas-queso.webp", "barcode": "7506500000000" },
+    { "id": "sabg", "name": "PAPAS SABRITAS GRANDES", "price": 22, "cat": "botanas", "img": "img/papas-sabritas-grandes.webp", "barcode": "7500480000000" },
+    { "id": "spaghet", "name": "PASTA SPAGHETTI", "price": 27, "cat": "abarrotes", "img": "img/pasta-spaghetti.webp", "barcode": "7501790000000" },
+    { "id": "paupau", "name": "PAU PAU", "price": 10, "cat": "bebidas", "img": "img/pau-pau.webp", "barcode": "7501010000000" },
+    { "id": "pecositas", "name": "PECOSITAS", "price": 4, "cat": "dulces", "img": "img/pecositas.webp", "barcode": "7622200000000" },
+    { "id": "pelon", "name": "PELON MINI", "price": 4, "cat": "dulces", "img": "img/pelon-mini.webp", "barcode": "719886000000" },
+    { "id": "pepsi", "name": "PEPSI", "price": 23, "cat": "bebidas", "img": "img/pepsi.webp", "barcode": "7501030000000" },
+    { "id": "pepsi25", "name": "PEPSI 2.5 LITROS DESECHABLE", "price": 42, "cat": "bebidas", "img": "img/pepsi-2-5-litros-desechable.webp", "barcode": "7501030000000" },
+    { "id": "picafresas", "name": "PICA FRESAS", "price": 1, "cat": "dulces", "img": "img/pica-fresas.webp", "barcode": "7502270000000" },
+    { "id": "picalimon", "name": "PICA LIMON Y CHILE", "price": 1, "cat": "dulces", "img": "img/pica-limon-y-chile.webp", "barcode": "812999000000" },
+    { "id": "picalimonsal", "name": "PICA LIMON Y SAL", "price": 1, "cat": "dulces", "img": "img/pica-limon-y-sal.webp", "barcode": "812999000000" },
+    { "id": "pico_mix_cheddar", "name": "PICO MIX CHEDDAR", "price": 16, "cat": "botanas", "img": "img/pico-mix-cheddar.webp", "barcode": "15030597" },
+    { "id": "pico_rey", "name": "PICO REY", "price": 4, "cat": "dulces", "img": "img/pico-rey.webp", "barcode": "SINBARRAS4" },
+    { "id": "pikaros", "name": "PIKAROS", "price": 6, "cat": "dulces", "img": "img/pikaros.webp", "barcode": "7500810000000" },
+    { "id": "pimienta", "name": "PIMIENTA MOLIDA", "price": 3, "cat": "abarrotes", "img": "img/pimienta-molida.webp", "barcode": "SINBARRAS20" },
+    { "id": "pinol", "name": "PINOL 250ML", "price": 14, "cat": "limpieza", "img": "img/pinol-250ml.webp", "barcode": "7501030000000" },
+    { "id": "polvorones_maxi_tubo", "name": "POLVORONES MAXI TUBO", "price": 37, "cat": "galletas", "img": "img/polvorones-maxi-tubo.webp", "barcode": "7501030000000" },
+    { "id": "polvorones_suelto", "name": "POLVORONES SUELTO", "price": 3, "cat": "abarrotes", "img": "img/polvorones-suelto.webp", "barcode": "8767777777" },
+    { "id": "popotix", "name": "POPOTIX POLVO FRUTAS", "price": 2, "cat": "dulces", "img": "img/popotix-polvo-frutas.webp", "barcode": "603554000000" },
+    { "id": "powerblue", "name": "POWERADE AZUL", "price": 34, "cat": "energetizantes", "img": "img/powerade-azul.webp", "barcode": "7501060000000" },
+    { "id": "powerrojo", "name": "POWER ROJO", "price": 32, "cat": "energetizantes", "img": "img/power-rojo.webp", "barcode": "7501060000000" },
+    { "id": "pringles_original", "name": "PRINGLES ORIGINAL 35G", "price": 18, "cat": "botanas", "img": "img/pringles-original-35g.webp", "barcode": "7501010000000" },
+    { "id": "pralina", "name": "PRALINA CHOCOLATE TIPO FERRERO", "price": 10, "cat": "chocolates", "img": "img/pralina-chocolate-tipo-ferrero.webp", "barcode": "7500530000000" },
+    { "id": "promosab", "name": "PROMO SABRITAS DE SALIDA", "price": 10, "cat": "botanas", "img": "img/promo-sabritas-de-salida.webp", "barcode": "92992929" },
+    { "id": "pure", "name": "PURE DE TOMATE 354G", "price": 18, "cat": "abarrotes", "img": "img/pure-de-tomate-354g.webp", "barcode": "7501080000000" },
+    { "id": "raid_killer", "name": "RAID KILLER", "price": 25, "cat": "abarrotes", "img": "img/raid-killer.webp", "barcode": "7591010000000" },
+    { "id": "rancher", "name": "RANCHERITOS", "price": 19, "cat": "botanas", "img": "img/rancheritos.webp", "barcode": "7500480000000" },
+    { "id": "rascadito_anillos", "name": "RASCADITO ANILLOS", "price": 3, "cat": "abarrotes", "img": "img/rascadito-anillos.webp", "barcode": "7502010000000" },
+    { "id": "rascaditojug", "name": "RASCADITO JUGUETES", "price": 3, "cat": "abarrotes", "img": "img/rascadito-juguetes.webp", "barcode": "SINBARRAS1" },
+    { "id": "rastrillo_raser", "name": "RASTRILLO RASER", "price": 21, "cat": "abarrotes", "img": "img/rastrillo-raser.webp", "barcode": "20800321" },
+    { "id": "recarga50", "name": "RECARGA $50", "price": 53, "cat": "abarrotes", "img": "img/recarga-50.webp", "barcode": "20202" },
+    { "id": "recarga30", "name": "RECARGA $30", "price": 33, "cat": "abarrotes", "img": "img/recarga-30.webp", "barcode": "109292" },
+    { "id": "recarga20", "name": "RECARGA $20", "price": 23, "cat": "abarrotes", "img": "img/recarga-20.webp", "barcode": "1020292" },
+    { "id": "recarga10", "name": "RECARGA 10", "price": 13, "cat": "abarrotes", "img": "img/recarga-10.webp", "barcode": "2929292" },
+    { "id": "ricaletas", "name": "RICALETAS", "price": 5, "cat": "dulces", "img": "img/ricaletas.webp", "barcode": "659190000000" },
+    { "id": "rifaglobos", "name": "RIFA GLOBOS", "price": 3, "cat": "abarrotes", "img": "img/rifa-globos.webp", "barcode": "29929292" },
+    { "id": "ritz", "name": "RITZ SANDWICH SABOR QUESO", "price": 10, "cat": "galletas", "img": "img/ritz-sandwich-sabor-queso.webp", "barcode": "7622200000000" },
+    { "id": "rockaleta", "name": "ROCKALETA", "price": 8, "cat": "dulces", "img": "img/rockaleta.webp", "barcode": "7501010000000" },
+    { "id": "rollo_papel_suelto", "name": "ROLLO PAPEL SUELTO", "price": 5, "cat": "abarrotes", "img": "img/rollo-papel-suelto.webp", "barcode": "PAPEL SUELTO" },
+    { "id": "royal", "name": "ROYAL", "price": 3, "cat": "abarrotes", "img": "img/royal.webp", "barcode": "SINBARRAS13" },
+    { "id": "rufflesfh", "name": "RUFFLES MEGA CRUNCH FLAMIN HOT", "price": 22, "cat": "botanas", "img": "img/ruffles-mega-crunch-flamin-hot.webp", "barcode": "7500480000000" },
+    { "id": "ruffles", "name": "RUFFLES MEGA CRUNCH", "price": 22, "cat": "botanas", "img": "img/ruffles-mega-crunch.webp", "barcode": "7500480000000" },
+    { "id": "rufflesn", "name": "RUFFLES NATURAL SAL", "price": 22, "cat": "botanas", "img": "img/ruffles-natural.webp", "barcode": "12993939" },
+    { "id": "rufflesq", "name": "RUFFLES QUESO 48G", "price": 22, "cat": "botanas", "img": "img/ruffles-queso-48g.webp", "barcode": "7500480000000" },
+    { "id": "runners", "name": "RUNNERS", "price": 16, "cat": "botanas", "img": "img/runners.webp", "barcode": "7501000000000" },
+    { "id": "saborin", "name": "SABORIN", "price": 5, "cat": "abarrotes", "img": "img/saborin.webp", "barcode": "SINBARRAS9" },
+    { "id": "pikaflak", "name": "SABORINES PIKA FLAKITOS CHAMOY", "price": 5, "cat": "abarrotes", "img": "img/saborines-pika-flakitos-chamoy.webp", "barcode": "SINBARRAS16" },
+    { "id": "sabado", "name": "SABRITAS ADOBADAS", "price": 22, "cat": "botanas", "img": "img/sabritas-adobadas.webp", "barcode": "7500480000000" },
+    { "id": "sabcre", "name": "SABRITAS CREMA Y ESPECIAS", "price": 22, "cat": "botanas", "img": "img/sabritas-crema-y-especias.webp", "barcode": "7500480000000" },
+    { "id": "sabcj", "name": "SABRITAS CRUJIENTE JALAPEÑO", "price": 22, "cat": "botanas", "img": "img/sabritas-crujiente-jalapeno.webp", "barcode": "7500480000000" },
+    { "id": "sabfh", "name": "SABRITAS FLAMIN HOT", "price": 22, "cat": "botanas", "img": "img/sabritas-flamin-hot.webp", "barcode": "7500480000000" },
+    { "id": "sabrejitas", "name": "SABRITONES REJITAS", "price": 17, "cat": "botanas", "img": "img/sabritones-rejitas.webp", "barcode": "9928270000000" },
+    { "id": "saborig", "name": "SABRITONES ORIGINAL", "price": 17, "cat": "botanas", "img": "img/sabritones-original.webp", "barcode": "7500480000000" },
+    { "id": "salchb", "name": "SALCHICHAS BAFAR", "price": 4, "cat": "abarrotes", "img": "img/salchichas-bafar.webp", "barcode": "7501520000000" },
+    { "id": "salchc", "name": "SALCHICHAS CHIMEX", "price": 3, "cat": "abarrotes", "img": "img/salchichas-chimex.webp", "barcode": "987886677" },
+    { "id": "salvolim", "name": "SALVO LIMON JABON", "price": 16, "cat": "limpieza", "img": "img/salvo-limon-jabon.webp", "barcode": "7500440000000" },
+    { "id": "sapito", "name": "SAPITO CHOCOLATE", "price": 5, "cat": "chocolates", "img": "img/sapito-chocolate.webp", "barcode": "7502230000000" },
+    { "id": "shampoo_caprice", "name": "SHAMPOO CAPRICE MORADO", "price": 22, "cat": "abarrotes", "img": "img/shampoo-caprice-morado.webp", "barcode": "7509550000000" },
+    { "id": "shampoo_head_shoulders", "name": "SHAMPOO HEAD Y SHOULDER", "price": 20, "cat": "abarrotes", "img": "img/shampoo-head-y-shoulder.webp", "barcode": "7506200000000" },
+    { "id": "shampoo_savile", "name": "SHAMPOO SAVILE", "price": 21, "cat": "abarrotes", "img": "img/shampoo-savile.webp", "barcode": "7506190000000" },
+    { "id": "skittles_moras", "name": "SKITTLES MORAS", "price": 12, "cat": "dulces", "img": "img/skittles-moras.webp", "barcode": "9293939393" },
+    { "id": "snickers", "name": "SNICKERS", "price": 22, "cat": "chocolates", "img": "img/snickers.webp", "barcode": "7506170000000" },
+    { "id": "soloqueso", "name": "SOLO QUESO Y JALAPEÑO", "price": 17, "cat": "snacks", "img": "img/solo-queso-y-jalapeno.webp", "barcode": "9292992" },
+    { "id": "soloplato", "name": "SOLO PLATO DE NACHOS", "price": 4, "cat": "abarrotes", "img": "img/solo-plato-de-nachos.webp", "barcode": "SINBARRAS6" },
+    { "id": "nissin_camaron_normal", "name": "SOPA NISSIN CAMARON NORMAL", "price": 17, "cat": "sopas", "img": "img/sopa-nissin-camaron-normal.webp", "barcode": "NISSIN CAMARON" },
+    { "id": "nissincp", "name": "SOPA NISSIN CAMARON PICANTE", "price": 17, "cat": "sopas", "img": "img/sopa-nissin-camaron-picante.webp", "barcode": "7503060000000" },
+    { "id": "nissinc", "name": "SOPA NISSIN CAMARON, HABANERO Y LIMON", "price": 17, "cat": "sopas", "img": "img/sopa-nissin-camaron-habanero-y-limon.webp", "barcode": "7503060000000" },
+    { "id": "nissind", "name": "SOPA NISSIN DIABLO", "price": 17, "cat": "sopas", "img": "img/sopa-nissin-diablo.webp", "barcode": "7503020000000" },
+    { "id": "nissinhs", "name": "SOPA NISSIN HOT SAUCE CON CAMARON", "price": 17, "cat": "sopas", "img": "img/sopa-nissin-hot-sauce-con-camaron.webp", "barcode": "7503060000000" },
+    { "id": "nissinp", "name": "SOPA NISSIN POLLO", "price": 17, "cat": "sopas", "img": "img/sopa-nissin-pollo.webp", "barcode": "70662140031" },
+    { "id": "nissinq", "name": "SOPA NISSIN QUESO JALAPEÑO", "price": 17, "cat": "sopas", "img": "img/sopa-nissin-queso-jalapeno.webp", "barcode": "7503020000000" },
+    { "id": "sopabr", "name": "SOPA RES BOLSA", "price": 12, "cat": "sopas", "img": "img/sopa-bolsa-res.webp", "barcode": "7506500000000" },
+    { "id": "sopabp", "name": "SOPA BOLSA POLLO", "price": 12, "cat": "sopas", "img": "img/sopa-bolsa-pollo.webp", "barcode": "7506500000000" },
+    { "id": "nissinhp", "name": "SOPAS NISSIN HOT SAUCE SABOR POLLO", "price": 17, "cat": "sopas", "img": "img/sopas-nissin-hot-sauce-sabor-pollo.webp", "barcode": "70662242032" },
+    { "id": "sportbl", "name": "SPORT BLUEBAY", "price": 25, "cat": "bebidas", "img": "img/sport-bluebay.webp", "barcode": "20802400" },
+    { "id": "sprite", "name": "SPRITE", "price": 23, "cat": "bebidas", "img": "img/sprite.webp", "barcode": "2226520000000" },
+    { "id": "sprite25", "name": "SPRITE 2.5L", "price": 43, "cat": "bebidas", "img": "img/sprite-2-5l.webp", "barcode": "7501060000000" },
+    { "id": "suaviy", "name": "SUAVITEL AMARILLO", "price": 24, "cat": "limpieza", "img": "img/suavitel-amarillo.webp", "barcode": "7509550000000" },
+    { "id": "suavics", "name": "SUAVITEL CUIDADO SUPERIOR", "price": 24, "cat": "limpieza", "img": "img/suavitel-cuidado-superior.webp", "barcode": "7509550000000" },
+    { "id": "suerox", "name": "SUEROX", "price": 22, "cat": "abarrotes", "img": "img/suerox.webp", "barcode": "9999999099" },
+    { "id": "sunchos", "name": "SUNCHOS", "price": 2, "cat": "dulces", "img": "img/sunchos.webp", "barcode": "SINBARRAS17" },
+    { "id": "takis", "name": "TAKIS FUEGO", "price": 18, "cat": "botanas", "img": "img/takis-fuego.webp", "barcode": "7501030000000" },
+    { "id": "takisor", "name": "TAKIS ORIGINAL", "price": 12, "cat": "botanas", "img": "img/takis-original.webp", "barcode": "7501020000000" },
+    { "id": "tangf", "name": "TANG DE FRESA", "price": 10, "cat": "abarrotes", "img": "img/tang-de-fresa.webp", "barcode": "7622200000000" },
+    { "id": "tangh", "name": "TANG DE HORCHATA", "price": 10, "cat": "abarrotes", "img": "img/tang-de-horchata.webp", "barcode": "7622200000000" },
+    { "id": "tangm", "name": "TANG DE MANDARINA", "price": 10, "cat": "abarrotes", "img": "img/tang-de-mandarina.webp", "barcode": "7622200000000" },
+    { "id": "tangp", "name": "TANG DE PIÑA", "price": 10, "cat": "abarrotes", "img": "img/tang-de-pina.webp", "barcode": "7622200000000" },
+    { "id": "tangu", "name": "TANG DE UVA", "price": 10, "cat": "abarrotes", "img": "img/tang-de-uva.webp", "barcode": "7622200000000" },
+    { "id": "tangj", "name": "TANG JAMAICA", "price": 10, "cat": "abarrotes", "img": "img/tang-jamaica.webp", "barcode": "7622200000000" },
+    { "id": "tangt", "name": "TANG TAMARINDO", "price": 10, "cat": "abarrotes", "img": "img/tang-tamarindo.webp", "barcode": "7622200000000" },
+    { "id": "teblue", "name": "TE HELADO BLUEBAY", "price": 16, "cat": "bebidas", "img": "img/te-helado-bluebay.webp", "barcode": "20800208" },
+    { "id": "topchili", "name": "TOP TOP HOT CHILI", "price": 15, "cat": "botanas", "img": "img/top-top-hot-chili.webp", "barcode": "7500370000000" },
+    { "id": "topsalsa", "name": "TOP TOP SALSA NEGRA", "price": 15, "cat": "botanas", "img": "img/top-top-salsa-negra.webp", "barcode": "7500370000000" },
+    { "id": "tortilla", "name": "TORTILLA", "price": 26, "cat": "abarrotes", "img": "img/tortilla.webp", "barcode": "11" },
+    { "id": "tortillin", "name": "TORTILLINAS TIA ROSA", "price": 39, "cat": "abarrotes", "img": "img/tortillinas-tia-rosa.webp", "barcode": "7501030000000" },
+    { "id": "tostadas", "name": "TOSTADAS", "price": 25, "cat": "abarrotes", "img": "img/tostadas.webp", "barcode": "102929" },
+    { "id": "tostaditas", "name": "TOSTADITAS 260G", "price": 34, "cat": "abarrotes", "img": "img/tostaditas-260g.webp", "barcode": "98777677888" },
+    { "id": "tostaditas_botaneras", "name": "TOSTADITAS BOTANERAS", "price": 25, "cat": "botanas", "img": "img/tostaditas-botaneras.webp", "barcode": "7503060000000" },
+    { "id": "tostitos", "name": "TOSTITOS 50G", "price": 22, "cat": "botanas", "img": "img/tostitos-50g.webp", "barcode": "7500480000000" },
+    { "id": "tostitosfh", "name": "TOSTITOS FLAMIN HOT", "price": 22, "cat": "botanas", "img": "img/tostitos-flamin-hot.webp", "barcode": "7501010000000" },
+    { "id": "totisp", "name": "TOTIS PAPS A LA FRANCESA", "price": 7, "cat": "botanas", "img": "img/totis-paps-a-la-francesa.webp", "barcode": "643796000000" },
+    { "id": "troddosa", "name": "TRODDOS ATREVIDOS", "price": 15, "cat": "botanas", "img": "img/troddos-atrevidos.webp", "barcode": "99887766677" },
+    { "id": "troddos_quecho", "name": "TRODDOS QUECHO", "price": 15, "cat": "botanas", "img": "img/troddos-quecho.webp", "barcode": "7501480000000" },
+    { "id": "troddos_ranchero", "name": "TRODDOS RANCHERO 55G", "price": 15, "cat": "botanas", "img": "img/troddos-ranchero-55g.webp", "barcode": "7501480000000" },
+    { "id": "troddoss", "name": "TRODDOS SALSA NEGRA", "price": 15, "cat": "botanas", "img": "img/troddos-salsa-negra.webp", "barcode": "7501480000000" },
+    { "id": "troyanasc", "name": "TROYANAS CHOCOLATE", "price": 14, "cat": "galletas", "img": "img/troyanas-chocolate.webp", "barcode": "766543000000000" },
+    { "id": "troyanasco", "name": "TROYANAS COMBINADO", "price": 14, "cat": "galletas", "img": "img/troyanas-combinado.webp", "barcode": "38629002365" },
+    { "id": "troyanasn", "name": "TROYANAS NUEZ", "price": 14, "cat": "galletas", "img": "img/troyanas-nuez.webp", "barcode": "38629002389" },
+    { "id": "troyanasv", "name": "TROYANAS VAINILLA", "price": 14, "cat": "galletas", "img": "img/troyanas-vainilla.webp", "barcode": "202992929" },
+    { "id": "truenoc", "name": "TRUENO CANGREJO", "price": 6, "cat": "dulces", "img": "img/trueno-cangrejo.webp", "barcode": "603554000000" },
+    { "id": "truenoh", "name": "TRUENO HUEVITO", "price": 6, "cat": "dulces", "img": "img/trueno-huevito.webp", "barcode": "603554000000" },
+    { "id": "truenop", "name": "TRUENO POP", "price": 3, "cat": "dulces", "img": "img/trueno-pop.webp", "barcode": "603554000000" },
+    { "id": "tubopr", "name": "TUBO DE PRINCIPE DE CHOCOLATE", "price": 36, "cat": "galletas", "img": "img/tubo-de-principe-de-chocolate.webp", "barcode": "7501030000000" },
+    { "id": "tubott", "name": "TUBO DE TRIKI TRAKES", "price": 35, "cat": "galletas", "img": "img/tubo-de-triki-trakes.webp", "barcode": "7501030000000" },
+    { "id": "tutsipop", "name": "TUTSIPOP", "price": 5, "cat": "dulces", "img": "img/tutsipop.webp", "barcode": "7501060000000" },
+    { "id": "uffoc", "name": "UFFO CAMARON FUEGO", "price": 26, "cat": "sopas", "img": "img/uffo-camaron-fuego.webp", "barcode": "70662248140" },
+    { "id": "uffor", "name": "UFFO RES", "price": 26, "cat": "sopas", "img": "img/uffo-res.webp", "barcode": "70662248164" },
+    { "id": "uffok", "name": "UFFO SPICY KOREAN BBQ", "price": 26, "cat": "sopas", "img": "img/uffo-spicy-korean-bbq.webp", "barcode": "7503020000000" },
+    { "id": "vaso_cafe_helado", "name": "VASO DE CAFE HELADO", "price": 60, "cat": "snacks", "img": "img/vaso-de-cafe-helado.webp", "barcode": "100220000000" },
+    { "id": "vasito", "name": "VASITO TAMARINDO", "price": 12, "cat": "dulces", "img": "img/vasito-tamarindo.webp", "barcode": "7503010000000" },
+    { "id": "vasos", "name": "VASOS DESECHABLES", "price": 2.5, "cat": "abarrotes", "img": "img/vasos-desechables.webp", "barcode": "SINBARRAS8" },
+    { "id": "voltmora", "name": "VOLT BLUE MORA AZUL", "price": 23, "cat": "energetizantes", "img": "img/volt-blue-mora-azul.webp", "barcode": "7503030000000" },
+    { "id": "voltdark", "name": "VOLT DARK", "price": 23, "cat": "energetizantes", "img": "img/volt-dark.webp", "barcode": "7503030000000" },
+    { "id": "voltpink", "name": "VOLT PINK", "price": 23, "cat": "energetizantes", "img": "img/volt-pink.webp", "barcode": "7506240000000" },
+    { "id": "voltpinku", "name": "VOLT PINK UVA", "price": 22, "cat": "energetizantes", "img": "img/volt-pink-uva.webp", "barcode": "7503030000000" },
+    { "id": "voltyel", "name": "VOLT YELLOW", "price": 23, "cat": "energetizantes", "img": "img/volt-yellow.webp", "barcode": "7503030000000" },
+    { "id": "voltmora", "name": "VOLT BLUE MORA AZUL", "price": 23, "cat": "energetizantes", "img": "img/volt-blue-mora-azul.webp", "barcode": "7503030000000" },
+    { "id": "vuala_vainilla", "name": "VUALA VAINILLA", "price": 22, "cat": "abarrotes", "img": "img/vuala-vainilla.webp", "barcode": "828822828" },
+    { "id": "vuala", "name": "VUALA CHOCOLATE", "price": 22, "cat": "chocolates", "img": "img/vuala-chocolate.webp", "barcode": "887777000000" },
+    { "id": "waferc", "name": "WAFER SABOR CHOCOLATE", "price": 5, "cat": "galletas", "img": "img/wafer-sabor-chocolate.webp", "barcode": "7406230000000" },
+    { "id": "waferf", "name": "WAFER SABOR FRESA", "price": 5, "cat": "galletas", "img": "img/wafer-sabor-fresa.webp", "barcode": "7406230000000" },
+    { "id": "xbox1h", "name": "XBOX 1 HORA", "price": 25, "cat": "gaming", "img": "img/xbox-1-hora.webp", "barcode": "1029292" },
+    { "id": "xbox2h", "name": "XBOX 2 HORAS 4 CONTROLES", "price": 50, "cat": "gaming", "img": "img/xbox-2-horas-4-controles.webp", "barcode": "SINBARRAS101" },
+    { "id": "xbox30", "name": "XBOX 30MIN", "price": 15, "cat": "gaming", "img": "img/xbox-30min.webp", "barcode": "2929923" },
+    { "id": "yoghurt", "name": "YOGHURT DE FRESA", "price": 12, "cat": "abarrotes", "img": "img/yoghurt-de-fresa.webp", "barcode": "7501020000000" },
+    { "id": "yomi_chocolate", "name": "YOMI LALA CHOCOLATE", "price": 43, "cat": "abarrotes", "img": "img/yomi-lala-chocolate.webp", "barcode": "7501020000000" },
+    { "id": "yomi_fresa", "name": "YOMI LALA FRESA", "price": 43, "cat": "abarrotes", "img": "img/yomi-lala-fresa.webp", "barcode": "7501020000000" },
+    { "id": "yomi_vainilla", "name": "YOMI LALA VAINILLA", "price": 43, "cat": "abarrotes", "img": "img/yomi-lala-vainilla.webp", "barcode": "7501020000000" },
+    { "id": "zuko_jamaica", "name": "ZUKO JAMAICA", "price": 10, "cat": "abarrotes", "img": "img/zuko-jamaica.webp", "barcode": "7503030000000" },
+    { "id": "zuko_limon", "name": "ZUKO LIMON", "price": 10, "cat": "abarrotes", "img": "img/zuko-limon.webp", "barcode": "7503030000000" },
+    { "id": "zuko_mango", "name": "ZUKO MANGO", "price": 10, "cat": "abarrotes", "img": "img/zuko-mango.webp", "barcode": "7503030000000" },
+    { "id": "zuko_manzana", "name": "ZUKO MANZANA", "price": 10, "cat": "abarrotes", "img": "img/zuko-manzana.webp", "barcode": "7503030000000" },
+    { "id": "zuko_pina", "name": "ZUKO PIÑA", "price": 10, "cat": "abarrotes", "img": "img/zuko-pina.webp", "barcode": "7503030000000" },
+    { "id": "zuko_pina_colada", "name": "ZUKO PIÑA COLADA", "price": 10, "cat": "abarrotes", "img": "img/zuko-pina-colada.webp", "barcode": "7503060000000" },
+    { "id": "zuko_horchata", "name": "ZUKO SABOR HORCHATA", "price": 10, "cat": "abarrotes", "img": "img/zuko-sabor-horchata.webp", "barcode": "7503030000000" },
+    { "id": "zuko_tamarindo", "name": "ZUKO TAMARINDO", "price": 10, "cat": "abarrotes", "img": "img/zuko-tamarindo.webp", "barcode": "7503030000000" },
+    { "id": "zuko_te_negro", "name": "ZUKO TE NEGRO", "price": 13, "cat": "abarrotes", "img": "img/zuko-te-negro.webp", "barcode": "92929822" },
+    { "id": "zuko_uva", "name": "ZUKO UVA", "price": 10, "cat": "abarrotes", "img": "img/zuko-uva.webp", "barcode": "7503030000000" }
   ]
 }
