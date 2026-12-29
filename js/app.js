@@ -1,6 +1,6 @@
 /* ==========================================
    LÓGICA DE LA CASITA: carrusel, catálogo, buscador, carrito, rutas
-   Usa SLIDES, CATEGORIES y PRODUCTS de js/productos.js
+   Carga CATEGORIES y PRODUCTS desde data/catalogo.json
    ========================================== */
 (function(){
   'use strict';
@@ -8,6 +8,17 @@
   var WA_NUMBER = '529831121228';
   var CART_KEY  = 'casita_cart_v1';
 
+  /* Carga del catálogo desde data/catalogo.json (editable desde /admin/) */
+  fetch('data/catalogo.json?t=' + Date.now())
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      window.CATEGORIES = d.categorias || [];
+      window.PRODUCTS   = d.productos  || [];
+    })
+    .catch(function(e){ console.error('No se pudo cargar el catálogo:', e); })
+    .then(function(){ iniciar(); });
+
+  function iniciar(){
 
   var root = document.getElementById('casita-inicio');
   if(!root) return;
@@ -51,7 +62,6 @@
       var isActive = i === 0 ? 'active' : '';
       var bgHTML = '';
       if (s.type === 'image') {
-        // Versión ligera (-800) para celular; la primera carga con prioridad
         bgHTML = '<img class="cas-slide-bg" src="' + esc(s.src) + '"' +
           ' srcset="' + esc(s.src.replace('.webp', '-800.webp')) + ' 800w, ' + esc(s.src) + ' 1600w" sizes="100vw"' +
           (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') +
@@ -212,7 +222,6 @@
     views.forEach(function(v){ v.classList.toggle('active', v.dataset.view === name); });
   }
   
-  /* Lleva a una sección del inicio (Gaming, Contacto) aunque estés en el catálogo */
   function goToSection(id){
     var el = document.getElementById(id);
     if(!el) return;
@@ -781,4 +790,5 @@
     checkoutUrl: function(){ return checkout.href; }
   };
 
+  } // fin de iniciar()
 })();

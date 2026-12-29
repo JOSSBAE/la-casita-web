@@ -1,0 +1,51 @@
+backend:
+  name: git-gateway
+  branch: main
+
+locale: es
+
+media_folder: "img"
+public_folder: "img"
+
+collections:
+  - name: "catalogo"
+    label: "Catálogo"
+    files:
+      - name: "catalogo"
+        label: "Productos y categorías"
+        file: "data/catalogo.json"
+        fields:
+          - label: "Categorías"
+            name: "categorias"
+            widget: "list"
+            fields:
+              - { label: "ID (sin espacios, minúsculas)", name: "id",    widget: "string" }
+              - { label: "Nombre visible",                name: "name",  widget: "string" }
+              - { label: "Emoji",                        name: "emoji", widget: "string" }
+
+          - label: "Productos"
+            name: "productos"
+            widget: "list"
+            summary: "{{fields.name}} — ${{fields.price}}"
+            fields:
+              - { label: "ID único (sin espacios)", name: "id",      widget: "string" }
+              - { label: "Nombre",                  name: "name",    widget: "string" }
+              - { label: "Precio",                  name: "price",   widget: "number", value_type: "float", default: 0 }
+              - label: "Categoría"
+                name: "cat"
+                widget: "select"
+                options:
+                  - { label: "🛒 Abarrotes",            value: "abarrotes" }
+                  - { label: "🥤 Bebidas y Jugos",      value: "bebidas" }
+                  - { label: "🥔 Sabritas y Botanas",   value: "botanas" }
+                  - { label: "🍪 Galletas",             value: "galletas" }
+                  - { label: "🍬 Dulces",               value: "dulces" }
+                  - { label: "🍫 Chocolates",           value: "chocolates" }
+                  - { label: "🍜 Sopas Instantáneas",   value: "sopas" }
+                  - { label: "⚡ Energetizantes",       value: "energetizantes" }
+                  - { label: "🍟 Snacks Preparados",    value: "snacks" }
+                  - { label: "🧼 Limpieza",             value: "limpieza" }
+                  - { label: "🐾 Mascotas",             value: "mascotas" }
+                  - { label: "🎮 Renta de Videojuegos", value: "gaming" }
+              - { label: "Imagen",                  name: "img",     widget: "image", required: false }
+              - { label: "Código de barras",        name: "barcode", widget: "string", required: false }
