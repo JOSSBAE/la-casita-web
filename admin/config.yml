@@ -1,8 +1,9 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: JOSSBAE/la-casita-web
   branch: main
-  identity_url: https://la-casita-web.netlify.app/.netlify/identity
-  gateway_url: https://la-casita-web.netlify.app/.netlify/git
+  base_url: https://api.netlify.com
+
 locale: es
 
 media_folder: "img"
