@@ -3,7 +3,6 @@ backend:
   branch: main
   identity_url: https://la-casita-web.netlify.app/.netlify/identity
   gateway_url: https://la-casita-web.netlify.app/.netlify/git
-
 locale: es
 
 media_folder: "img"
