@@ -339,7 +339,7 @@
       "name": "BOLSA FRIJOL NEGRO",
       "price": 29,
       "cat": "abarrotes",
-      "img": "img/bolsa-frijol-negro.webp",
+      "img": "img/frijol-_1_.webp",
       "barcode": "7501790000000"
     },
     {
@@ -347,7 +347,7 @@
       "name": "BOLSA MEDIANA NEGRA",
       "price": 5,
       "cat": "abarrotes",
-      "img": "img/bolsa-mediana-negra.webp",
+      "img": "img/bolsa-negra-70x90-1.webp",
       "barcode": "BOLS"
     },
     {
@@ -539,7 +539,7 @@
       "name": "CARNATION 360G",
       "price": 25,
       "cat": "abarrotes",
-      "img": "img/carnation-360g.webp",
+      "img": "img/carnation-_1_.webp",
       "barcode": "3949933"
     },
     {
@@ -563,7 +563,7 @@
       "name": "CHARRITOS $15",
       "price": 15,
       "cat": "abarrotes",
-      "img": "img/charritos-15.webp",
+      "img": "img/charritos15.webp",
       "barcode": "7501480000000"
     },
     {
@@ -571,7 +571,7 @@
       "name": "CHARRITOS 120G",
       "price": 29,
       "cat": "abarrotes",
-      "img": "img/charritos-120g.webp",
+      "img": "img/charritos120.webp",
       "barcode": "7501480000000"
     },
     {
@@ -579,7 +579,7 @@
       "name": "CHARRITOS GRANDES",
       "price": 52,
       "cat": "abarrotes",
-      "img": "img/charritos-grandes.webp",
+      "img": "img/charritosgrandes.webp",
       "barcode": "7501480000000"
     },
     {
@@ -659,7 +659,7 @@
       "name": "CHICHARRON PETUÑA 60G",
       "price": 35,
       "cat": "abarrotes",
-      "img": "img/chicharron-petuna-60g.webp",
+      "img": "img/chicharronpetuña.webp",
       "barcode": "7501480000000"
     },
     {
@@ -1203,7 +1203,7 @@
       "name": "FRIJOL LATA REFRITOS",
       "price": 18,
       "cat": "abarrotes",
-      "img": "img/frijol-lata-refritos.webp",
+      "img": "img/frijolrefritolata-1-.webp",
       "barcode": "8767"
     },
     {
