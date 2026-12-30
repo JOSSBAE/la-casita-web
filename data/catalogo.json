@@ -275,7 +275,7 @@
       "name": "BIGMIX MORADAS GRANDE",
       "price": 60,
       "cat": "botanas",
-      "img": "img/bigmix-moradas-grande.webp",
+      "img": "img/bigmixmoradas.webp",
       "barcode": "1"
     },
     {
@@ -475,7 +475,7 @@
       "name": "CACAHUATE CHURRUMAIS",
       "price": 15,
       "cat": "botanas",
-      "img": "img/cacahuate-churrumais.webp",
+      "img": "img/cacahuateschurrumais.webp",
       "barcode": "7500480000000"
     },
     {
@@ -483,7 +483,7 @@
       "name": "CACAHUATE JAPONES",
       "price": 15,
       "cat": "botanas",
-      "img": "img/cacahuate-japones.webp",
+      "img": "img/cacahuates.webp",
       "barcode": "7500480000000"
     },
     {
@@ -491,7 +491,7 @@
       "name": "CACAHUATES FLAMIN HOT",
       "price": 18,
       "cat": "botanas",
-      "img": "img/cacahuates-flamin-hot.webp",
+      "img": "img/cacahuatesflamin.webp",
       "barcode": "7500480000000"
     },
     {
@@ -587,7 +587,7 @@
       "name": "CHARRITOS PICOREY",
       "price": 15,
       "cat": "botanas",
-      "img": "img/charritos-picorey.webp",
+      "img": "img/charritospicorey.webp",
       "barcode": "7503020000000"
     },
     {
@@ -795,7 +795,7 @@
       "name": "CHURRICOS 45G",
       "price": 10,
       "cat": "botanas",
-      "img": "img/churricos-45g.webp",
+      "img": "img/churricos.webp",
       "barcode": "7501480000000"
     },
     {
@@ -1051,7 +1051,7 @@
       "name": "DORITOS DIABLO",
       "price": 29,
       "cat": "botanas",
-      "img": "img/doritos-diablo.webp",
+      "img": "img/doritosdiablo.webp",
       "barcode": "8777788"
     },
     {
@@ -1171,7 +1171,7 @@
       "name": "FLAUTIS SPICYHOT",
       "price": 17,
       "cat": "botanas",
-      "img": "img/flautis-spicyhot.webp",
+      "img": "img/flautyspicy.webp",
       "barcode": "7503060000000"
     },
     {
@@ -1243,7 +1243,7 @@
       "name": "FRITOS CHILE LIMON",
       "price": 29,
       "cat": "botanas",
-      "img": "img/fritos-chile-limon.webp",
+      "img": "img/fritoschile.webp",
       "barcode": "7500480000000"
     },
     {
@@ -1763,7 +1763,7 @@
       "name": "LUPIMIX 300G",
       "price": 50,
       "cat": "botanas",
-      "img": "img/lupimix-300g.webp",
+      "img": "img/lupimix.webp",
       "barcode": "7501480000000"
     },
     {
