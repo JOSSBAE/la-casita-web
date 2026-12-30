@@ -1011,7 +1011,7 @@
       "name": "DONA CHOCOLATE",
       "price": 15,
       "cat": "snacks",
-      "img": "img/dona-chocolate.webp",
+      "img": "img/donachocolate.webp",
       "barcode": "7503050000000"
     },
     {
@@ -1019,7 +1019,7 @@
       "name": "DONA FRESA",
       "price": 15,
       "cat": "snacks",
-      "img": "img/dona-fresa.webp",
+      "img": "img/donafresa.webp",
       "barcode": "7503050000000"
     },
     {
@@ -2827,7 +2827,7 @@
       "name": "SOPA NISSIN CAMARON NORMAL",
       "price": 17,
       "cat": "sopas",
-      "img": "img/sopa-nissin-camaron-normal.webp",
+      "img": "img/nissincamaronnormal.webp",
       "barcode": "NISSIN CAMARON"
     },
     {
