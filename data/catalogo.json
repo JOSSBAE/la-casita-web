@@ -1899,7 +1899,7 @@
       "name": "MEDIA CREMA",
       "price": 23,
       "cat": "abarrotes",
-      "img": "img/media-crema.webp",
+      "img": "img/mediacrema.webp",
       "barcode": "MEDIA CREMA"
     },
     {
@@ -2275,7 +2275,7 @@
       "name": "PAN MOLIDO 250G",
       "price": 21,
       "cat": "abarrotes",
-      "img": "img/pan-molido-250g.webp",
+      "img": "img/panmolido.webp",
       "barcode": "6172242"
     },
     {
@@ -2451,7 +2451,7 @@
       "name": "POLVORONES SUELTO",
       "price": 3,
       "cat": "abarrotes",
-      "img": "img/polvorones-suelto.webp",
+      "img": "img/polvoroness.webp",
       "barcode": "8767777777"
     },
     {
@@ -2515,7 +2515,7 @@
       "name": "RAID KILLER",
       "price": 25,
       "cat": "abarrotes",
-      "img": "img/raid-killer.webp",
+      "img": "img/raidkiller.webp",
       "barcode": "7591010000000"
     },
     {
@@ -2547,7 +2547,7 @@
       "name": "RASTRILLO RASER",
       "price": 21,
       "cat": "abarrotes",
-      "img": "img/rastrillo-raser.webp",
+      "img": "img/rastrillo.webp",
       "barcode": "20800321"
     },
     {
@@ -2619,7 +2619,7 @@
       "name": "ROLLO PAPEL SUELTO",
       "price": 5,
       "cat": "abarrotes",
-      "img": "img/rollo-papel-suelto.webp",
+      "img": "img/papelsuelto.webp",
       "barcode": "PAPEL SUELTO"
     },
     {
