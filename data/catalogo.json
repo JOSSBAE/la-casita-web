@@ -523,7 +523,7 @@
       "name": "CANELITAS MAXI TUBO",
       "price": 36,
       "cat": "galletas",
-      "img": "img/canelitas-maxi-tubo.webp",
+      "img": "img/canelitasmaxitubo.webp",
       "barcode": "7501030000000"
     },
     {
@@ -2243,7 +2243,7 @@
       "name": "PALITOS DE PAPA STIX CHILE",
       "price": 16,
       "cat": "botanas",
-      "img": "img/palitos-de-papa-stix-chile.webp",
+      "img": "img/palitostix.webp",
       "barcode": "7503020000000"
     },
     {
@@ -2267,7 +2267,7 @@
       "name": "PALOMITAS CHEDDAR",
       "price": 6,
       "cat": "botanas",
-      "img": "img/palomitas-cheddar.webp",
+      "img": "img/palomitascheddar.jpg",
       "barcode": "7503020000000"
     },
     {
