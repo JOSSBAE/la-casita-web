@@ -331,7 +331,7 @@
       "name": "BOLSA DE HIELO",
       "price": 5,
       "cat": "abarrotes",
-      "img": "img/bolsa-de-hielo.webp",
+      "img": "img/hielo.webp",
       "barcode": "HIELOBOLSA"
     },
     {
