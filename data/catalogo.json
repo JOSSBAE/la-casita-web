@@ -1091,7 +1091,7 @@
       "name": "DULCES SUAVES COLORES",
       "price": 2,
       "cat": "dulces",
-      "img": "img/dulces-suaves-colores.webp",
+      "img": "img/dulcessuaves.webp",
       "barcode": "7500470000000"
     },
     {
@@ -1931,7 +1931,7 @@
       "name": "MINI SKWINKLES",
       "price": 8,
       "cat": "dulces",
-      "img": "img/mini-skwinkles.webp",
+      "img": "img/miniskinkles.webp",
       "barcode": "SINBARRAS100"
     },
     {
@@ -2163,7 +2163,7 @@
       "name": "PALANQUETAS GRANDES",
       "price": 11,
       "cat": "dulces",
-      "img": "img/palanquetas-grandes.webp",
+      "img": "img/palanquetas.webp",
       "barcode": "674548000000"
     },
     {
@@ -2407,14 +2407,6 @@
       "barcode": "15030597"
     },
     {
-      "id": "pico_rey",
-      "name": "PICO REY",
-      "price": 4,
-      "cat": "dulces",
-      "img": "img/pico-rey.webp",
-      "barcode": "SINBARRAS4"
-    },
-    {
       "id": "pikaros",
       "name": "PIKAROS",
       "price": 6,
@@ -2443,7 +2435,7 @@
       "name": "POLVORONES MAXI TUBO",
       "price": 37,
       "cat": "galletas",
-      "img": "img/polvorones-maxi-tubo.webp",
+      "img": "img/polvoronesmaxitubo.webp",
       "barcode": "7501030000000"
     },
     {
