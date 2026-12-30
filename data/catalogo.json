@@ -3311,14 +3311,6 @@
       "barcode": "7503030000000"
     },
     {
-      "id": "voltmora",
-      "name": "VOLT BLUE MORA AZUL",
-      "price": 23,
-      "cat": "energetizantes",
-      "img": "img/volt-blue-mora-azul.webp",
-      "barcode": "7503030000000"
-    },
-    {
       "id": "vuala_vainilla",
       "name": "VUALA VAINILLA",
       "price": 22,
