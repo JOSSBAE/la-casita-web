@@ -1555,7 +1555,7 @@
       "name": "JABON ESCUDO ANTIBACTERIAL",
       "price": 19,
       "cat": "abarrotes",
-      "img": "img/jabon-escudo-antibacterial.webp",
+      "img": "img/jabonescudo.webp",
       "barcode": "7506430000000"
     },
     {
@@ -1683,7 +1683,7 @@
       "name": "JUMEX UVA LITRO",
       "price": 32,
       "cat": "abarrotes",
-      "img": "img/jumex-uva-litro.webp",
+      "img": "img/jumexuvalitro.webp",
       "barcode": "88898"
     },
     {
@@ -1707,7 +1707,7 @@
       "name": "LECHE FORTY DESLACTOSADA",
       "price": 26,
       "cat": "abarrotes",
-      "img": "img/leche-forty-deslactosada.webp",
+      "img": "img/fortydeslac.webp",
       "barcode": "200202000000"
     },
     {
