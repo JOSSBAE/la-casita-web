@@ -155,7 +155,7 @@
       "name": "AGUA MINERAL 2 LITROS",
       "price": 25,
       "cat": "bebidas",
-      "img": "img/agua-mineral-2l.webp",
+      "img": "img/aguamineral2.webp",
       "barcode": "2020200202"
     },
     {
@@ -3331,7 +3331,7 @@
       "name": "VUALA VAINILLA",
       "price": 22,
       "cat": "abarrotes",
-      "img": "img/vuala-vainilla.webp",
+      "img": "img/vualavainilla.webp",
       "barcode": "828822828"
     },
     {
@@ -3339,7 +3339,7 @@
       "name": "VUALA CHOCOLATE",
       "price": 22,
       "cat": "chocolates",
-      "img": "img/vuala-chocolate.webp",
+      "img": "img/vualachocolate.webp",
       "barcode": "887777000000"
     },
     {
@@ -3395,7 +3395,7 @@
       "name": "YOMI LALA CHOCOLATE",
       "price": 43,
       "cat": "abarrotes",
-      "img": "img/yomi-lala-chocolate.webp",
+      "img": "img/yomichocolate.webp",
       "barcode": "7501020000000"
     },
     {
@@ -3403,7 +3403,7 @@
       "name": "YOMI LALA FRESA",
       "price": 43,
       "cat": "abarrotes",
-      "img": "img/yomi-lala-fresa.webp",
+      "img": "img/yomifresa.webp",
       "barcode": "7501020000000"
     },
     {
@@ -3411,7 +3411,7 @@
       "name": "YOMI LALA VAINILLA",
       "price": 43,
       "cat": "abarrotes",
-      "img": "img/yomi-lala-vainilla.webp",
+      "img": "img/yomivainilla.webp",
       "barcode": "7501020000000"
     },
     {
