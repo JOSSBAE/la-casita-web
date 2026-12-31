@@ -1,14 +1,21 @@
-
 /* ==========================================
    LA CASITA
    Carrusel, catálogo, buscador, carrito y rutas.
    Existencias conectadas con data/catalogo.json
+   + Estilo Mercado Libre / Sam's:
+     ofertas, promos tiempo limitado, envío gratis,
+     agotados al final con reacomodo automático.
    ========================================== */
 (function(){
   'use strict';
 
   var WA_NUMBER = '529831121228';
   var CART_KEY  = 'casita_cart_v1';
+  var ZONA_KEY  = 'casita_zona';
+
+  var ENVIO_GRATIS_DESDE = 150;
+  var ENVIO_COLONIA      = 10;
+  var ENVIO_LEJANOS      = 15;
 
   /* Cargar catálogo */
   fetch('data/catalogo.json?t=' + Date.now())
@@ -104,18 +111,10 @@
       }) || null;
     }
 
-    /*
-     * El stock negativo se considera agotado.
-     * Los valores inválidos o inexistentes también
-     * se consideran 0 para evitar vender sin inventario.
-     */
     function getStock(product){
       if(!product) return 0;
-
       var stock = Number(product.stock);
-
       if(!Number.isFinite(stock)) return 0;
-
       return Math.max(0, Math.floor(stock));
     }
 
@@ -125,6 +124,23 @@
 
     function getCartQty(id){
       return cart[id] ? Number(cart[id].qty) || 0 : 0;
+    }
+
+    /* ------------------------------------------
+       ENVÍO
+       ------------------------------------------ */
+
+    function getZona(){
+      return localStorage.getItem(ZONA_KEY) || 'colonia';
+    }
+
+    function setZona(z){
+      try { localStorage.setItem(ZONA_KEY, z); } catch(e){}
+    }
+
+    function calcularEnvio(subtotal, zona){
+      if(subtotal >= ENVIO_GRATIS_DESDE) return 0;
+      return zona === 'lejanos' ? ENVIO_LEJANOS : ENVIO_COLONIA;
     }
 
     /* ------------------------------------------
@@ -198,13 +214,8 @@
 
       if(!slides.length) return;
 
-      slides.forEach(function(s){
-        s.classList.remove('active');
-      });
-
-      dots.forEach(function(d){
-        d.classList.remove('active');
-      });
+      slides.forEach(function(s){ s.classList.remove('active'); });
+      dots.forEach(function(d){ d.classList.remove('active'); });
 
       if(slides[idx]) slides[idx].classList.add('active');
       if(dots[idx]) dots[idx].classList.add('active');
@@ -213,7 +224,6 @@
 
       slides.forEach(function(s, i){
         var vid = s.querySelector('video');
-
         if(vid){
           if(i === idx) vid.play().catch(function(){});
           else vid.pause();
@@ -223,15 +233,12 @@
 
     function nextSlide(){
       var next = currentSlide + 1;
-
       if(next >= SLIDES.length) next = 0;
-
       goToSlide(next);
     }
 
     function startSlideShow(){
       clearInterval(slideInterval);
-
       if(SLIDES.length > 1){
         slideInterval = setInterval(nextSlide, 8000);
       }
@@ -241,7 +248,6 @@
       carouselDots.addEventListener('click', function(e){
         var dot = e.target.closest('.cas-dot');
         if(!dot) return;
-
         goToSlide(parseInt(dot.dataset.idx, 10));
         startSlideShow();
       });
@@ -253,7 +259,6 @@
       heroCarousel.addEventListener('mouseenter', function(){
         clearInterval(slideInterval);
       });
-
       heroCarousel.addEventListener('mouseleave', startSlideShow);
     }
 
@@ -263,7 +268,6 @@
 
     function renderHomeCats(){
       if(!homeCats) return;
-
       homeCats.innerHTML = CATEGORIES.map(function(c){
         return '<a class="cas-cat" href="#/catalogo/' + esc(c.id) + '">' +
           '<span class="emoji">' + esc(c.emoji) + '</span>' +
@@ -274,7 +278,6 @@
 
     function renderFilterBar(){
       if(!filterBar) return;
-
       filterBar.innerHTML =
         '<button type="button" class="cas-chip active" data-goto="all">📦 Todos</button>' +
         CATEGORIES.map(function(c){
@@ -286,23 +289,54 @@
 
     function setActiveChip(target){
       if(!filterBar) return;
-
       filterBar.querySelectorAll('.cas-chip').forEach(function(chip){
         chip.classList.toggle('active', chip.dataset.goto === target);
       });
     }
 
     /* ------------------------------------------
-       TARJETAS DE PRODUCTOS
+       BADGES + TARJETAS
        ------------------------------------------ */
+
+    function buildBadges(p, agotado){
+      var badges = '';
+
+      if(p.oferta){
+        badges += '<span class="cas-badge oferta">🔥 OFERTA</span>';
+      }
+      if(p.descuento && p.descuento > 0){
+        badges += '<span class="cas-badge oferta" style="left:auto;right:10px">-' + p.descuento + '%</span>';
+      }
+      if(!agotado && p.envio_gratis){
+        badges += '<span class="cas-badge gratis" style="top:40px;left:10px">🚚 ENVÍO GRATIS</span>';
+      }
+      if(!agotado && p.stock !== undefined && p.stock > 0 && p.stock <= 3){
+        badges += '<span class="cas-badge bajo" style="top:40px;left:10px">⚠️ ÚLTIMAS ' + p.stock + '</span>';
+      }
+      if(agotado){
+        badges += '<span class="cas-badge-agotado">AGOTADO</span>';
+      }
+
+      return badges;
+    }
 
     function productCard(p){
       var stock = getStock(p);
       var available = stock > 0;
+      var agotado = !available;
 
       var img = p.img ?
         '<img src="' + esc(p.img) + '" alt="' + esc(p.name) +
         '" loading="lazy" onerror="this.remove()">' : '';
+
+      var desc = Number(p.descuento) || 0;
+      var oldPrice = desc > 0 ? Math.round((Number(p.price) || 0) / (1 - desc/100)) : null;
+
+      var priceHTML =
+        '<div class="cas-price">' + money(p.price) +
+          (oldPrice ? '<span class="cas-price-old">' + money(oldPrice) + '</span>' : '') +
+          (desc > 0 ? '<span class="cas-discount">-' + desc + '%</span>' : '') +
+        '</div>';
 
       var statusHTML = available ?
         '<div class="cas-stock-status is-available">' +
@@ -315,39 +349,83 @@
         '</div>' +
         '<div class="cas-stock-quantity">Existencias: <strong>0</strong> unidades</div>';
 
+      var addBtn =
+        '<button type="button" class="cas-add"' + (available ? '' : ' disabled') + '>' +
+          (available ? 'Agregar al carrito 🛒' : 'Producto agotado') +
+        '</button>';
+
+      var qtyBlock = agotado ? '' :
+        '<div class="cas-card-qty">' +
+          '<div class="cas-card-qty-group">' +
+            '<button type="button" data-card-act="minus" aria-label="Quitar uno" disabled>−</button>' +
+            '<span class="cas-card-count">0</span>' +
+            '<button type="button" data-card-act="plus" aria-label="Agregar uno">+</button>' +
+          '</div>' +
+          '<button type="button" class="cas-card-gocart">Ver carrito →</button>' +
+        '</div>';
+
       return '' +
-        '<article class="cas-product" data-id="' + esc(p.id) +
+        '<article class="cas-product' + (agotado ? ' is-agotado' : '') + '" data-id="' + esc(p.id) +
         '" data-name="' + esc(p.name) +
         '" data-price="' + (Number(p.price) || 0) +
         '" data-stock="' + stock + '">' +
 
-          '<div class="cas-prod-art">' + img + '</div>' +
+          '<div class="cas-prod-art" style="position:relative">' +
+            buildBadges(p, agotado) + img +
+          '</div>' +
 
           '<div class="cas-prod-info">' +
             '<div class="cas-small">' + esc(catName(p.cat)) + '</div>' +
             '<h3>' + esc(p.name) + '</h3>' +
-            '<div class="cas-price">' + money(p.price) + '</div>' +
-
+            priceHTML +
             statusHTML +
-
-            '<button type="button" class="cas-add"' +
-              (available ? '' : ' disabled') + '>' +
-              (available ? 'Agregar al carrito 🛒' : 'Producto agotado') +
-            '</button>' +
-
-            '<div class="cas-card-qty">' +
-              '<div class="cas-card-qty-group">' +
-                '<button type="button" data-card-act="minus" aria-label="Quitar uno" disabled>−</button>' +
-                '<span class="cas-card-count">0</span>' +
-                '<button type="button" data-card-act="plus" aria-label="Agregar uno"' +
-                  (available ? '' : ' disabled') + '>+</button>' +
-              '</div>' +
-              '<button type="button" class="cas-card-gocart">Ver carrito →</button>' +
-            '</div>' +
-
+            addBtn +
+            qtyBlock +
           '</div>' +
         '</article>';
     }
+
+    /* Tarjeta compacta para las secciones Home (ofertas/promos/gratis) */
+    function cardSeccion(p, opts){
+      opts = opts || {};
+      var stock = getStock(p);
+      var agotado = stock <= 0;
+      var desc = Number(p.descuento) || 0;
+      var oldPrice = desc > 0 ? Math.round((Number(p.price) || 0) / (1 - desc/100)) : null;
+
+      var img = p.img ?
+        '<img src="' + esc(p.img) + '" alt="' + esc(p.name) +
+        '" loading="lazy" onerror="this.remove()">' : '';
+
+      return '' +
+        '<article class="cas-product' + (agotado ? ' is-agotado' : '') +
+        (p.oferta ? ' is-oferta' : '') +
+        (p.envio_gratis ? ' is-gratis' : '') +
+        '" data-id="' + esc(p.id) + '" data-name="' + esc(p.name) +
+        '" data-price="' + (Number(p.price) || 0) + '" data-stock="' + stock + '"' +
+        ' style="min-width:220px;max-width:220px;scroll-snap-align:start">' +
+
+          '<div class="cas-prod-art" style="position:relative">' +
+            buildBadges(p, agotado) + img +
+          '</div>' +
+
+          '<div class="cas-prod-info">' +
+            '<div class="cas-small">' + esc(catName(p.cat)) + '</div>' +
+            '<h3>' + esc(p.name) + '</h3>' +
+            '<div class="cas-price">' + money(p.price) +
+              (oldPrice ? '<span class="cas-price-old">' + money(oldPrice) + '</span>' : '') +
+              (desc > 0 ? '<span class="cas-discount">-' + desc + '%</span>' : '') +
+            '</div>' +
+            '<button type="button" class="cas-add"' + (agotado ? ' disabled' : '') + '>' +
+              (agotado ? 'Producto agotado' : 'Agregar al carrito 🛒') +
+            '</button>' +
+          '</div>' +
+        '</article>';
+    }
+
+    /* ------------------------------------------
+       CATÁLOGO (agotados al final estilo Sam's)
+       ------------------------------------------ */
 
     function renderCatalog(filterCat){
       if(!grid) return;
@@ -356,18 +434,29 @@
 
       var catsToShow = filterCat === 'all' ?
         CATEGORIES :
-        CATEGORIES.filter(function(c){
-          return c.id === filterCat;
-        });
+        CATEGORIES.filter(function(c){ return c.id === filterCat; });
 
       var html = '';
+      var totalDisp = 0, totalAgot = 0;
 
       catsToShow.forEach(function(c){
-        var prods = PRODUCTS.filter(function(p){
-          return p.cat === c.id;
-        });
-
+        var prods = PRODUCTS.filter(function(p){ return p.cat === c.id; });
         if(!prods.length) return;
+
+        var disponibles = prods.filter(function(p){ return getStock(p) > 0; });
+        var agotados    = prods.filter(function(p){ return getStock(p) <= 0; });
+
+        var sortByName = function(a, b){
+          return String(a.name).localeCompare(String(b.name), 'es', {sensitivity:'base'});
+        };
+        disponibles.sort(sortByName);
+        agotados.sort(sortByName);
+
+        totalDisp += disponibles.length;
+        totalAgot += agotados.length;
+
+        var cardsDisp = disponibles.map(productCard).join('');
+        var cardsAgot = agotados.map(productCard).join('');
 
         html +=
           '<div class="cas-cat-section" id="cat-' + esc(c.id) +
@@ -376,11 +465,15 @@
             '<h2><span class="cas-cat-emoji">' +
               esc(c.emoji) + '</span>' +
               esc(c.name) +
-              ' <small>(' + prods.length + ' productos)</small>' +
+              ' <small>(' + disponibles.length + ' disponibles' +
+              (agotados.length ? ' · ' + agotados.length + ' agotados' : '') + ')</small>' +
             '</h2>' +
 
             '<div class="cas-products">' +
-              prods.map(productCard).join('') +
+              cardsDisp +
+              (agotados.length ?
+                '<div class="cas-agotados-divider">Agotados</div>' + cardsAgot
+                : '') +
             '</div>' +
 
           '</div>';
@@ -395,18 +488,20 @@
           '</div>';
       }
 
-      grid.innerHTML = html;
+      var statsHTML =
+        '<div class="cas-stats-bar">' +
+          '<span class="disp">✅ ' + totalDisp + ' disponibles</span>' +
+          (totalAgot ? '<span class="agot">⛔ ' + totalAgot + ' agotados</span>' : '') +
+        '</div>';
+
+      grid.innerHTML = statsHTML + html;
 
       if(catTitle){
         if(filterCat === 'all'){
           catTitle.textContent = 'Catálogo completo';
         } else {
-          var c = CATEGORIES.filter(function(x){
-            return x.id === filterCat;
-          })[0];
-
-          catTitle.textContent = c ?
-            c.emoji + ' ' + c.name : 'Catálogo';
+          var c = CATEGORIES.filter(function(x){ return x.id === filterCat; })[0];
+          catTitle.textContent = c ? c.emoji + ' ' + c.name : 'Catálogo';
         }
       }
 
@@ -428,9 +523,7 @@
         var addBtn = card.querySelector('.cas-add');
 
         if(countSpan) countSpan.textContent = q;
-
         if(minusBtn) minusBtn.disabled = q <= 0;
-
         if(plusBtn) plusBtn.disabled = stock <= 0 || q >= stock;
 
         if(addBtn){
@@ -442,6 +535,107 @@
 
         card.dataset.stock = stock;
       });
+    }
+
+    /* ------------------------------------------
+       SECCIONES HOME: ofertas, promos, envío gratis
+       ------------------------------------------ */
+
+    function renderHomeSections(){
+      var disponibles = PRODUCTS.filter(function(p){ return getStock(p) > 0; });
+
+      var ofertas = disponibles.filter(function(p){
+        return p.oferta || (p.descuento && p.descuento > 0);
+      });
+
+      var promos = disponibles.filter(function(p){
+        if(!p.promo_fin) return false;
+        var t = new Date(p.promo_fin).getTime();
+        return Number.isFinite(t) && t > Date.now();
+      });
+
+      var gratis = disponibles.filter(function(p){
+        return p.envio_gratis || (Number(p.price) || 0) >= ENVIO_GRATIS_DESDE;
+      });
+
+      var oSec = document.getElementById('cas-ofertas-section');
+      var oRow = document.getElementById('cas-ofertas-row');
+      var oCnt = document.getElementById('cas-ofertas-count');
+      if(ofertas.length && oSec && oRow){
+        oSec.style.display = 'block';
+        if(oCnt) oCnt.textContent = ' · ' + ofertas.length + ' productos en oferta';
+        oRow.innerHTML = ofertas.slice(0, 12).map(cardSeccion).join('');
+      }
+
+      var pSec = document.getElementById('cas-promos-section');
+      var pRow = document.getElementById('cas-promos-row');
+      if(promos.length && pSec && pRow){
+        pSec.style.display = 'block';
+        pRow.innerHTML = promos.slice(0, 12).map(cardSeccion).join('');
+      }
+
+      var gSec = document.getElementById('cas-gratis-section');
+      var gRow = document.getElementById('cas-gratis-row');
+      if(gratis.length && gSec && gRow){
+        gSec.style.display = 'block';
+        gRow.innerHTML = gratis.slice(0, 12).map(function(p){
+          return cardSeccion(p, {tagGratis:true});
+        }).join('');
+      }
+
+      /* Franja countdown con la promo más próxima a terminar */
+      var flashBar = document.getElementById('cas-flash-bar');
+      if(promos.length && flashBar){
+        flashBar.style.display = 'flex';
+        var fin = promos.reduce(function(min, p){
+          var t = new Date(p.promo_fin).getTime();
+          return t < min ? t : min;
+        }, Infinity);
+        iniciarCountdown(fin);
+      }
+
+      /* Delegación de eventos para botones en las secciones Home */
+      ['cas-ofertas-row','cas-promos-row','cas-gratis-row'].forEach(function(id){
+        var row = document.getElementById(id);
+        if(!row) return;
+        row.addEventListener('click', function(e){
+          var addBtn = e.target.closest('.cas-add');
+          if(!addBtn) return;
+          var card = addBtn.closest('.cas-product');
+          if(!card) return;
+          if(!addProduct(card, 1)) return;
+          toast('✓ Agregado al carrito');
+          addBtn.classList.add('is-added');
+          addBtn.textContent = '✓ Agregado';
+          setTimeout(function(){
+            addBtn.classList.remove('is-added');
+            addBtn.textContent = 'Agregar al carrito 🛒';
+          }, 900);
+        });
+      });
+    }
+
+    var countdownTimer;
+    function iniciarCountdown(finMs){
+      clearInterval(countdownTimer);
+      var el = document.getElementById('cas-countdown');
+      if(!el) return;
+      function tick(){
+        var diff = finMs - Date.now();
+        if(diff <= 0){
+          el.textContent = '00:00:00';
+          var bar = document.getElementById('cas-flash-bar');
+          if(bar) bar.style.display = 'none';
+          clearInterval(countdownTimer);
+          return;
+        }
+        var h = String(Math.floor(diff / 3600000)).padStart(2,'0');
+        var m = String(Math.floor((diff % 3600000) / 60000)).padStart(2,'0');
+        var s = String(Math.floor((diff % 60000) / 1000)).padStart(2,'0');
+        el.textContent = h + ':' + m + ':' + s;
+      }
+      tick();
+      countdownTimer = setInterval(tick, 1000);
     }
 
     /* ------------------------------------------
@@ -459,14 +653,11 @@
     function goToSection(id){
       var el = document.getElementById(id);
       if(!el) return;
-
       var view = el.closest('.cas-view');
-
       if(view && !view.classList.contains('active')){
         showView(view.dataset.view);
         history.replaceState(null, '', '#/' + view.dataset.view);
       }
-
       setTimeout(function(){
         el.scrollIntoView({behavior:'smooth', block:'start'});
       }, 50);
@@ -510,7 +701,6 @@
         suppressHashClear = false;
         return;
       }
-
       clearSearch();
       handleHash();
     });
@@ -519,11 +709,8 @@
       filterBar.addEventListener('click', function(e){
         var chip = e.target.closest('.cas-chip');
         if(!chip) return;
-
         var target = chip.dataset.goto;
-        var newHash = '#/catalogo' +
-          (target === 'all' ? '' : '/' + target);
-
+        var newHash = '#/catalogo' + (target === 'all' ? '' : '/' + target);
         if(location.hash === newHash){
           clearSearch();
           renderCatalog(target);
@@ -549,45 +736,25 @@
     function totals(){
       var qty = 0;
       var sum = 0;
-
       for(var id in cart){
         if(!Object.prototype.hasOwnProperty.call(cart, id)) continue;
-
         qty += cart[id].qty;
         sum += cart[id].qty * cart[id].price;
       }
-
       return {qty:qty, sum:sum};
     }
 
-    /*
-     * Antes de mostrar o enviar el carrito:
-     * - elimina productos que ya no existen;
-     * - elimina productos agotados;
-     * - limita cantidades al stock actualizado;
-     * - actualiza nombre, precio e imagen.
-     */
     function validateCart(){
       Object.keys(cart).forEach(function(id){
         var product = getProduct(id);
-
-        if(!product){
-          delete cart[id];
-          return;
-        }
-
+        if(!product){ delete cart[id]; return; }
         var stock = getStock(product);
-
-        if(stock <= 0){
-          delete cart[id];
-          return;
-        }
+        if(stock <= 0){ delete cart[id]; return; }
 
         cart[id].qty = Math.min(
           Math.max(1, Math.floor(Number(cart[id].qty) || 1)),
           stock
         );
-
         cart[id].name = product.name;
         cart[id].price = Number(product.price) || 0;
         cart[id].stock = stock;
@@ -597,24 +764,23 @@
 
     function buildMessage(){
       validateCart();
-
       var lines = ['Hola La Casita 👋 Quiero hacer este pedido:'];
-
       for(var id in cart){
         if(!Object.prototype.hasOwnProperty.call(cart, id)) continue;
-
         var it = cart[id];
-
-        lines.push(
-          '• ' + it.qty + 'x ' + it.name +
-          ' — ' + money(it.qty * it.price)
-        );
+        lines.push('• ' + it.qty + 'x ' + it.name + ' — ' + money(it.qty * it.price));
       }
+      var t = totals();
+      var zona = getZona();
+      var envio = calcularEnvio(t.sum, zona);
+      var zonaTxt = zona === 'lejanos' ? 'Fuera de la colonia' : 'Colonia Bicentenario';
 
       lines.push('');
-      lines.push('Total: ' + money(totals().sum));
+      lines.push('Subtotal: ' + money(t.sum));
+      lines.push('Envío (' + zonaTxt + '): ' + (envio === 0 ? 'GRATIS 🚚' : money(envio)));
+      lines.push('Total: ' + money(t.sum + envio));
+      lines.push('');
       lines.push('¿Me confirman disponibilidad? 🙌');
-
       return lines.join('\n');
     }
 
@@ -651,21 +817,16 @@
           var stock = getStock(getProduct(id));
           var thumb =
             '<div class="cas-cart-thumb">' +
-              (it.img ?
-                '<img src="' + esc(it.img) +
-                '" alt="" onerror="this.remove()">' : '') +
+              (it.img ? '<img src="' + esc(it.img) + '" alt="" onerror="this.remove()">' : '') +
             '</div>';
 
           return '' +
             '<div class="cas-cart-item" data-id="' + esc(id) + '">' +
-
               thumb +
-
               '<div class="cas-cart-info">' +
                 '<strong>' + esc(it.name) + '</strong>' +
                 '<span class="cas-cart-unit">' + money(it.price) + ' c/u</span>' +
                 '<small>Disponibles: ' + stock + ' unidades</small>' +
-
                 '<div class="cas-qty">' +
                   '<button type="button" data-act="minus" aria-label="Quitar uno">−</button>' +
                   '<span>' + it.qty + '</span>' +
@@ -673,23 +834,65 @@
                     (it.qty >= stock ? ' disabled' : '') + '>+</button>' +
                 '</div>' +
               '</div>' +
-
               '<div class="cas-cart-right">' +
-                '<span class="cas-line-total">' +
-                  money(it.qty * it.price) +
-                '</span>' +
+                '<span class="cas-line-total">' + money(it.qty * it.price) + '</span>' +
                 '<button type="button" class="cas-remove" data-act="remove" aria-label="Eliminar">🗑</button>' +
               '</div>' +
-
             '</div>';
         }).join('');
       }
 
+      /* Envío en el footer del carrito */
+      var foot = document.querySelector('.cas-cart-foot');
+      if(foot){
+        var oldInfo = foot.querySelector('.cas-shipping-info');
+        if(oldInfo) oldInfo.remove();
+
+        var zona = getZona();
+        var envio = calcularEnvio(t.sum, zona);
+        var falta = ENVIO_GRATIS_DESDE - t.sum;
+
+        if(t.qty > 0){
+          var envioHTML =
+            '<div class="cas-shipping-info">' +
+              '<div class="row"><span>Subtotal</span><span>' + money(t.sum) + '</span></div>' +
+              '<div class="row"><span>Envío (' + (zona === 'lejanos' ? 'Lejanos' : 'Colonia') + ')</span>' +
+                (envio === 0
+                  ? '<span class="gratis">GRATIS 🚚</span>'
+                  : '<span>' + money(envio) + '</span>') +
+              '</div>' +
+              (falta > 0
+                ? '<div style="margin-top:6px;color:#ff72bd;font-weight:700">Te faltan ' + money(falta) + ' para envío GRATIS</div>'
+                : '') +
+              '<select id="cas-zona-select">' +
+                '<option value="colonia"' + (zona === 'colonia' ? ' selected' : '') + '>Colonia Bicentenario ($10)</option>' +
+                '<option value="lejanos"' + (zona === 'lejanos' ? ' selected' : '') + '>Fuera de la colonia ($15)</option>' +
+              '</select>' +
+            '</div>';
+
+          var totalRow = foot.querySelector('.cas-total-row');
+          if(totalRow) totalRow.insertAdjacentHTML('afterend', envioHTML);
+          else foot.insertAdjacentHTML('afterbegin', envioHTML);
+
+          var sel = document.getElementById('cas-zona-select');
+          if(sel){
+            sel.addEventListener('change', function(){
+              setZona(sel.value);
+              renderCart();
+            });
+          }
+
+          /* Actualiza el total visible (subtotal + envío) */
+          var totalStrong = foot.querySelector('.cas-total-row strong');
+          if(totalStrong){
+            totalStrong.textContent = money(t.sum + envio);
+          }
+        }
+      }
+
       if(t.qty){
         checkout.classList.remove('is-off');
-        checkout.href =
-          'https://wa.me/' + WA_NUMBER +
-          '?text=' + encodeURIComponent(buildMessage());
+        checkout.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(buildMessage());
       } else {
         checkout.classList.add('is-off');
         checkout.href = '#';
@@ -728,15 +931,10 @@
         toastEl.className = 'cas-toast';
         root.appendChild(toastEl);
       }
-
       toastEl.textContent = msg;
       toastEl.classList.add('show');
-
       clearTimeout(toastTimer);
-
-      toastTimer = setTimeout(function(){
-        toastEl.classList.remove('show');
-      }, 1800);
+      toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
     }
 
     /* ------------------------------------------
@@ -746,20 +944,12 @@
     function addProduct(card, qty){
       var id = card.dataset.id;
       var product = getProduct(id);
-
-      if(!product){
-        toast('Producto no encontrado');
-        return false;
-      }
+      if(!product){ toast('Producto no encontrado'); return false; }
 
       var stock = getStock(product);
       var currentQty = getCartQty(id);
 
-      if(stock <= 0){
-        toast('Este producto está agotado');
-        return false;
-      }
-
+      if(stock <= 0){ toast('Este producto está agotado'); return false; }
       if(currentQty + qty > stock){
         toast('Solo hay ' + stock + ' unidades disponibles');
         return false;
@@ -769,7 +959,6 @@
         cart[id].qty += qty;
       } else {
         var imgEl = card.querySelector('.cas-prod-art img');
-
         cart[id] = {
           name: product.name,
           price: Number(product.price) || 0,
@@ -785,34 +974,25 @@
 
     if(grid){
       grid.addEventListener('click', function(e){
-
         var addBtn = e.target.closest('.cas-add');
-
         if(addBtn){
           var card = addBtn.closest('.cas-product');
           if(!card) return;
-
           if(!addProduct(card, 1)) return;
-
           toast('✓ Agregado al carrito');
-
           addBtn.classList.add('is-added');
           addBtn.textContent = '✓ Agregado';
-
           setTimeout(function(){
             syncCardQtys();
             addBtn.classList.remove('is-added');
           }, 900);
-
           return;
         }
 
         var qtyBtn = e.target.closest('[data-card-act]');
-
         if(qtyBtn){
           var c2 = qtyBtn.closest('.cas-product');
           if(!c2) return;
-
           var id = c2.dataset.id;
           var act = qtyBtn.dataset.cardAct;
           var product = getProduct(id);
@@ -823,35 +1003,20 @@
               toast('Ya alcanzaste las existencias disponibles');
               return;
             }
-
-            if(cart[id]){
-              cart[id].qty++;
-              renderCart();
-            } else {
-              addProduct(c2, 1);
-            }
-
+            if(cart[id]){ cart[id].qty++; renderCart(); }
+            else { addProduct(c2, 1); }
           } else if(act === 'minus'){
             if(cart[id]){
               cart[id].qty--;
-
-              if(cart[id].qty <= 0){
-                delete cart[id];
-              }
-
+              if(cart[id].qty <= 0) delete cart[id];
               renderCart();
             }
           }
-
           return;
         }
 
         var goBtn = e.target.closest('.cas-card-gocart');
-
-        if(goBtn){
-          openCart();
-          return;
-        }
+        if(goBtn){ openCart(); return; }
       });
     }
 
@@ -863,37 +1028,26 @@
       bodyEl.addEventListener('click', function(e){
         var btn = e.target.closest('[data-act]');
         if(!btn) return;
-
         var row = btn.closest('.cas-cart-item');
         if(!row) return;
-
         var id = row.dataset.id;
         var act = btn.dataset.act;
-
         if(!cart[id]) return;
 
         if(act === 'plus'){
           var product = getProduct(id);
           var stock = getStock(product);
-
           if(cart[id].qty >= stock){
             toast('No hay más existencias disponibles');
             return;
           }
-
           cart[id].qty++;
-
         } else if(act === 'minus'){
           cart[id].qty--;
-
-          if(cart[id].qty <= 0){
-            delete cart[id];
-          }
-
+          if(cart[id].qty <= 0) delete cart[id];
         } else if(act === 'remove'){
           delete cart[id];
         }
-
         renderCart();
       });
     }
@@ -911,7 +1065,6 @@
     if(clearBtn){
       clearBtn.addEventListener('click', function(){
         if(!Object.keys(cart).length) return;
-
         if(confirm('¿Vaciar el carrito?')){
           cart = {};
           renderCart();
@@ -923,14 +1076,12 @@
     if(checkout){
       checkout.addEventListener('click', function(e){
         validateCart();
-
         if(Object.keys(cart).length === 0){
           e.preventDefault();
           renderCart();
           toast('Tu carrito está vacío');
           return;
         }
-
         setTimeout(function(){
           cart = {};
           renderCart();
@@ -957,7 +1108,6 @@
 
     function clearSearchResults(){
       if(!resultsBox) return;
-
       resultsBox.innerHTML = '';
       resultsBox.classList.remove('open');
       searchResults = [];
@@ -973,11 +1123,8 @@
 
     function highlightMatch(text, q){
       if(!q) return esc(text);
-
       var idx = text.toLocaleLowerCase('es').indexOf(q.toLocaleLowerCase('es'));
-
       if(idx === -1) return esc(text);
-
       return esc(text.slice(0, idx)) +
         '<span class="cas-search-highlight">' +
         esc(text.slice(idx, idx + q.length)) +
@@ -987,18 +1134,11 @@
 
     function performLiveSearch(q){
       if(!resultsBox) return;
-
       q = (q || '').trim();
-
-      if(!q){
-        clearSearchResults();
-        return;
-      }
+      if(!q){ clearSearchResults(); return; }
 
       searchQuery = q;
-
       var ql = q.toLocaleLowerCase('es');
-
       var matches = PRODUCTS.filter(function(p){
         return String(p.name).toLocaleLowerCase('es').indexOf(ql) !== -1;
       });
@@ -1006,15 +1146,11 @@
       if(!matches.length){
         searchResults = [];
         searchActiveIdx = -1;
-
         resultsBox.innerHTML =
           '<div class="cas-search-empty">' +
             '🔍 Sin resultados para <strong>"' + esc(q) + '"</strong>' +
-            '<br><span style="font-size:11px;opacity:.7">' +
-              'Prueba con otra palabra' +
-            '</span>' +
+            '<br><span style="font-size:11px;opacity:.7">Prueba con otra palabra</span>' +
           '</div>';
-
         resultsBox.classList.add('open');
         return;
       }
@@ -1024,37 +1160,22 @@
       userNavigated = false;
 
       var itemsHTML = searchResults.map(function(p, i){
-        var thumb = p.img ?
-          '<img src="' + esc(p.img) +
-          '" alt="" onerror="this.remove()">' : '';
-
+        var thumb = p.img ? '<img src="' + esc(p.img) + '" alt="" onerror="this.remove()">' : '';
         var stock = getStock(p);
-
         var availabilityHTML = stock > 0 ?
-          '<div class="cas-search-stock is-available">● Disponible · ' +
-            stock + ' unidades</div>' :
+          '<div class="cas-search-stock is-available">● Disponible · ' + stock + ' unidades</div>' :
           '<div class="cas-search-stock is-out">● Agotado</div>';
 
         return '' +
           '<div class="cas-search-item" data-idx="' + i +
           '" data-pid="' + esc(p.id) + '" role="option">' +
-
             '<div class="cas-search-thumb">' + thumb + '</div>' +
-
             '<div class="cas-search-info">' +
-              '<div class="cas-search-name">' +
-                highlightMatch(p.name, q) +
-              '</div>' +
-              '<div class="cas-search-cat">' +
-                esc(catName(p.cat)) +
-              '</div>' +
+              '<div class="cas-search-name">' + highlightMatch(p.name, q) + '</div>' +
+              '<div class="cas-search-cat">' + esc(catName(p.cat)) + '</div>' +
               availabilityHTML +
             '</div>' +
-
-            '<div class="cas-search-price">' +
-              money(p.price) +
-            '</div>' +
-
+            '<div class="cas-search-price">' + money(p.price) + '</div>' +
           '</div>';
       }).join('');
 
@@ -1065,66 +1186,43 @@
 
       resultsBox.innerHTML = itemsHTML + seeAllHTML;
       resultsBox.classList.add('open');
-
       updateSearchActive();
     }
 
     function updateSearchActive(){
       if(!resultsBox) return;
-
       var items = resultsBox.querySelectorAll('.cas-search-item');
-
       items.forEach(function(el, i){
         el.classList.toggle('active', i === searchActiveIdx);
       });
-
       var active = items[searchActiveIdx];
-
-      if(active && active.scrollIntoView){
-        active.scrollIntoView({block:'nearest'});
-      }
+      if(active && active.scrollIntoView) active.scrollIntoView({block:'nearest'});
     }
 
     function selectSearchResult(pid){
       var product = getProduct(pid);
       if(!product) return;
-
       var targetHash = '#/catalogo/' + product.cat;
-
       clearSearch();
-
       if(location.hash === targetHash){
         renderCatalog(product.cat);
         setActiveChip(product.cat);
         highlightProductInGrid(pid);
       } else {
         location.hash = targetHash;
-
-        setTimeout(function(){
-          highlightProductInGrid(pid);
-        }, 150);
-
-        setTimeout(function(){
-          highlightProductInGrid(pid);
-        }, 400);
+        setTimeout(function(){ highlightProductInGrid(pid); }, 150);
+        setTimeout(function(){ highlightProductInGrid(pid); }, 400);
       }
     }
 
     function highlightProductInGrid(pid){
       if(!grid) return;
-
-      var card = grid.querySelector(
-        '.cas-product[data-id="' + pid + '"]'
-      );
-
+      var card = grid.querySelector('.cas-product[data-id="' + pid + '"]');
       if(!card) return;
-
       card.scrollIntoView({behavior:'smooth', block:'center'});
-
       card.style.transition = 'box-shadow .3s, transform .3s';
       card.style.boxShadow = '0 0 0 2px #ff4eaa, 0 0 30px #ff4eaa';
       card.style.transform = 'translateY(-3px)';
-
       setTimeout(function(){
         card.style.boxShadow = '';
         card.style.transform = '';
@@ -1133,68 +1231,46 @@
 
     function applyFilterToGrid(q){
       if(!grid) return;
-
       q = (q || '').toLocaleLowerCase('es');
-
       var oldNR = grid.querySelector('.cas-no-results');
       if(oldNR) oldNR.remove();
 
       if(!q){
-        grid.querySelectorAll('.cas-product').forEach(function(c){
-          c.style.display = '';
-        });
-
-        grid.querySelectorAll('.cas-cat-section').forEach(function(s){
-          s.style.display = '';
-        });
-
+        grid.querySelectorAll('.cas-product').forEach(function(c){ c.style.display = ''; });
+        grid.querySelectorAll('.cas-cat-section').forEach(function(s){ s.style.display = ''; });
         return;
       }
 
       var anyGlobal = false;
-
       grid.querySelectorAll('.cas-cat-section').forEach(function(sec){
         var anyVisible = false;
-
         sec.querySelectorAll('.cas-product').forEach(function(card){
           var name = (card.getAttribute('data-name') || '').toLocaleLowerCase('es');
           var match = name.indexOf(q) !== -1;
-
           card.style.display = match ? '' : 'none';
-
           if(match) anyVisible = true;
         });
-
         sec.style.display = anyVisible ? '' : 'none';
-
         if(anyVisible) anyGlobal = true;
       });
 
       if(!anyGlobal){
         var nr = document.createElement('div');
-
         nr.className = 'cas-no-results';
-
         nr.innerHTML =
           '<span>🔍</span>' +
           '<p>Sin resultados para "' + esc(q) + '"</p>' +
           '<small>Prueba con otra palabra o cambia de categoría.</small>';
-
         grid.appendChild(nr);
       }
-
       window.scrollTo({top:0, behavior:'smooth'});
     }
 
     function filterByQuery(q){
       if(!q) return;
-
       q = q.trim();
-
       var ql = q.toLocaleLowerCase('es');
-
       clearSearchResults();
-
       if(location.hash === '#/catalogo'){
         applyFilterToGrid(ql);
         if(input) input.value = q;
@@ -1208,142 +1284,81 @@
     /* Eventos del buscador */
 
     if(input && resultsBox){
-
       input.addEventListener('input', function(){
         clearTimeout(searchDebounce);
-
         var q = input.value;
-
         if(!q.trim()){
           if(grid){
-            grid.querySelectorAll('.cas-product').forEach(function(c){
-              c.style.display = '';
-            });
-
-            grid.querySelectorAll('.cas-cat-section').forEach(function(s){
-              s.style.display = '';
-            });
-
+            grid.querySelectorAll('.cas-product').forEach(function(c){ c.style.display = ''; });
+            grid.querySelectorAll('.cas-cat-section').forEach(function(s){ s.style.display = ''; });
             var oldNR = grid.querySelector('.cas-no-results');
             if(oldNR) oldNR.remove();
           }
-
           clearSearchResults();
           return;
         }
-
-        searchDebounce = setTimeout(function(){
-          performLiveSearch(q);
-        }, 120);
+        searchDebounce = setTimeout(function(){ performLiveSearch(q); }, 120);
       });
 
       input.addEventListener('focus', function(){
-        if(input.value.trim()){
-          performLiveSearch(input.value);
-        }
+        if(input.value.trim()) performLiveSearch(input.value);
       });
 
       input.addEventListener('keydown', function(e){
-
-        if(e.key === 'Escape'){
-          clearSearch();
-          input.blur();
-          return;
-        }
-
+        if(e.key === 'Escape'){ clearSearch(); input.blur(); return; }
         if(!resultsBox.classList.contains('open')) return;
-
         if(e.key === 'ArrowDown'){
           e.preventDefault();
-
           if(!searchResults.length) return;
-
           userNavigated = true;
-
-          searchActiveIdx =
-            (searchActiveIdx + 1) % searchResults.length;
-
+          searchActiveIdx = (searchActiveIdx + 1) % searchResults.length;
           updateSearchActive();
-
         } else if(e.key === 'ArrowUp'){
           e.preventDefault();
-
           if(!searchResults.length) return;
-
           userNavigated = true;
-
-          searchActiveIdx =
-            (searchActiveIdx - 1 + searchResults.length) %
-            searchResults.length;
-
+          searchActiveIdx = (searchActiveIdx - 1 + searchResults.length) % searchResults.length;
           updateSearchActive();
-
         } else if(e.key === 'Enter'){
-          if(
-            userNavigated &&
-            searchActiveIdx >= 0 &&
-            searchResults[searchActiveIdx]
-          ){
+          if(userNavigated && searchActiveIdx >= 0 && searchResults[searchActiveIdx]){
             e.preventDefault();
-
-            selectSearchResult(
-              searchResults[searchActiveIdx].id
-            );
+            selectSearchResult(searchResults[searchActiveIdx].id);
           }
         }
       });
     }
 
-    /* Click en resultados */
-
     if(resultsBox){
       resultsBox.addEventListener('mousedown', function(e){
-
         var item = e.target.closest('.cas-search-item');
-
         if(item){
           e.preventDefault();
           e.stopPropagation();
-
           selectSearchResult(item.dataset.pid);
           return;
         }
-
         var seeAll = e.target.closest('[data-seeall]');
-
         if(seeAll){
           e.preventDefault();
           e.stopPropagation();
-
           filterByQuery(searchQuery);
           return;
         }
       });
     }
 
-    /* Click fuera del buscador */
-
     document.addEventListener('mousedown', function(e){
       if(!searchWrap) return;
-
       if(!searchWrap.contains(e.target)){
         clearSearch();
       }
     });
 
-    /* Submit */
-
     if(form){
       form.addEventListener('submit', function(e){
         e.preventDefault();
-
         var q = input ? input.value.trim() : '';
-
-        if(!q){
-          clearSearchResults();
-          return;
-        }
-
+        if(!q){ clearSearchResults(); return; }
         filterByQuery(q);
       });
     }
@@ -1357,23 +1372,15 @@
     if(mapFacade){
       var loadMap = function(){
         if(!mapFacade.parentNode) return;
-
         var f = document.createElement('iframe');
-
         f.className = 'cas-visit-map';
         f.title = 'Mapa de ubicación de La Casita en Chetumal';
-
-        f.src =
-          'https://www.google.com/maps?q=MiniAbarrotes+La+Casita,+Calle+Aruba,+Bicentenario,+77086+Chetumal,+Q.R.&output=embed';
-
+        f.src = 'https://www.google.com/maps?q=MiniAbarrotes+La+Casita,+Calle+Aruba,+Bicentenario,+77086+Chetumal,+Q.R.&output=embed';
         f.referrerPolicy = 'no-referrer-when-downgrade';
         f.allowFullscreen = true;
-
         mapFacade.replaceWith(f);
       };
-
       mapFacade.addEventListener('click', loadMap);
-
       if('IntersectionObserver' in window){
         var mapObs = new IntersectionObserver(function(entries){
           if(entries[0].isIntersecting){
@@ -1381,7 +1388,6 @@
             loadMap();
           }
         });
-
         mapObs.observe(mapFacade);
       }
     }
@@ -1393,31 +1399,24 @@
     renderCarousel();
     renderHomeCats();
     renderFilterBar();
+    renderHomeSections();   // ← NUEVO
     renderCart();
     handleHash();
 
     /* ------------------------------------------
        PUENTE PARA CHATBOT
-       js/chatbot.js
        ------------------------------------------ */
 
     window.CASITA = {
-
       addById: function(id){
         var p = getProduct(id);
-
         if(!p) return false;
-
         var stock = getStock(p);
         var currentQty = getCartQty(id);
-
         if(stock <= 0) return false;
-
         if(currentQty >= stock) return false;
-
-        if(cart[id]){
-          cart[id].qty++;
-        } else {
+        if(cart[id]){ cart[id].qty++; }
+        else {
           cart[id] = {
             name: p.name,
             price: Number(p.price) || 0,
@@ -1426,24 +1425,16 @@
             stock: stock
           };
         }
-
         renderCart();
-
         return true;
       },
-
       totals: totals,
-
       openCart: openCart,
-
       checkoutUrl: function(){
         validateCart();
-
         if(!Object.keys(cart).length) return '#';
-
         return checkout.href;
       }
-
     };
 
   } // fin de iniciar()
