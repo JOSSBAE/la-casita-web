@@ -69,7 +69,7 @@
       "cat": "bebidas",
       "img": "img/coca-600ml.webp",
       "barcode": "75007614",
-      "stock": 12
+      "stock": 10
     },
     {
       "id": "mazapan",
@@ -258,7 +258,7 @@
       "cat": "botanas",
       "img": "img/takis-fuego.webp",
       "barcode": "7501030000000",
-      "stock": 30
+      "stock": 29
     },
     {
       "id": "takisor",
@@ -348,7 +348,7 @@
       "cat": "bebidas",
       "img": "img/coca-cola-2-5lt.webp",
       "barcode": "7501060000000",
-      "stock": 14
+      "stock": 12
     },
     {
       "id": "coca15",
@@ -366,7 +366,7 @@
       "cat": "abarrotes",
       "img": "img/tortilla.webp",
       "barcode": "11",
-      "stock": 0
+      "stock": 4
     },
     {
       "id": "crakisf",
@@ -483,7 +483,7 @@
       "cat": "sopas",
       "img": "img/sopa-nissin-camaron-habanero-y-limon.webp",
       "barcode": "7503060000000",
-      "stock": 10
+      "stock": 6
     },
     {
       "id": "fanta",
@@ -618,7 +618,7 @@
       "cat": "botanas",
       "img": "img/cheetos-colmillos.webp",
       "barcode": "7500480000000",
-      "stock": 3
+      "stock": 2
     },
     {
       "id": "oreocaj",
@@ -681,7 +681,7 @@
       "cat": "gaming",
       "img": "img/xbox-30min.webp",
       "barcode": "2929923",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "truenoc",
@@ -861,7 +861,7 @@
       "cat": "botanas",
       "img": "img/cheetos-jalapeno.webp",
       "barcode": "7500480000000",
-      "stock": 6
+      "stock": 5
     },
     {
       "id": "doritosdf",
@@ -1608,7 +1608,7 @@
       "cat": "bebidas",
       "img": "",
       "barcode": "7501198356182",
-      "stock": 40
+      "stock": 39
     },
     {
       "id": "pieza-rc-cola-355-ml-7501198355420",
@@ -1617,7 +1617,7 @@
       "cat": "bebidas",
       "img": "",
       "barcode": "7501198355420",
-      "stock": 14
+      "stock": 12
     },
     {
       "id": "pieza-rc-cola-2-l-06717401",
@@ -1743,7 +1743,7 @@
       "cat": "abarrotes",
       "img": "img/yoghurt-de-fresa.webp",
       "barcode": "7501020000000",
-      "stock": 3
+      "stock": 1
     },
     {
       "id": "buldakq",
@@ -1977,7 +1977,7 @@
       "cat": "dulces",
       "img": "img/max-air.webp",
       "barcode": "7622200000000",
-      "stock": 43
+      "stock": 40
     },
     {
       "id": "bubulubu",
@@ -2067,7 +2067,7 @@
       "cat": "abarrotes",
       "img": "img/leche-lala-deslactosada.webp",
       "barcode": "7501020000000",
-      "stock": 12
+      "stock": 11
     },
     {
       "id": "lechefp",
@@ -2319,7 +2319,7 @@
       "cat": "bebidas",
       "img": "img/pepsi-2-5-litros-desechable.webp",
       "barcode": "7501030000000",
-      "stock": 2
+      "stock": 1
     },
     {
       "id": "picalimonsal",
@@ -2436,7 +2436,7 @@
       "cat": "abarrotes",
       "img": "img/salchichas-bafar.webp",
       "barcode": "7501520000000",
-      "stock": 12
+      "stock": 8
     },
     {
       "id": "powerrojo",
@@ -2481,7 +2481,7 @@
       "cat": "gaming",
       "img": "",
       "barcode": "01292982823",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "bolzazafh",
@@ -2634,7 +2634,7 @@
       "cat": "abarrotes",
       "img": "img/pure-de-tomate-354g.webp",
       "barcode": "7501080000000",
-      "stock": 4
+      "stock": 3
     },
     {
       "id": "croquetas",
@@ -2715,7 +2715,7 @@
       "cat": "botanas",
       "img": "img/troddos-atrevidos.webp",
       "barcode": "99887766677",
-      "stock": 12
+      "stock": 10
     },
     {
       "id": "vuala",
@@ -3453,7 +3453,7 @@
       "cat": "abarrotes",
       "img": "img/frijol-sierra-refrito.webp",
       "barcode": "98877766",
-      "stock": 4
+      "stock": 2
     },
     {
       "id": "dulces_suaves_colores",
@@ -3606,7 +3606,7 @@
       "cat": "gaming",
       "img": "img/xbox-2-horas-4-controles.webp",
       "barcode": "SINBARRAS101",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "maquinita_xbox360_8m",
@@ -3615,7 +3615,7 @@
       "cat": "gaming",
       "img": "img/maquinita-xbox360-8m.webp",
       "barcode": "SINBARRAS103",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "maquinita_kof_8m",
@@ -3624,7 +3624,7 @@
       "cat": "gaming",
       "img": "img/maquinita-kof-8m.webp",
       "barcode": "SINBARRAS104",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "pieza-detergente-foca-chico-09339393939339399392",
@@ -3741,7 +3741,7 @@
       "cat": "abarrotes",
       "img": "img/vualavainilla.webp",
       "barcode": "828822828",
-      "stock": 13
+      "stock": 12
     },
     {
       "id": "polvorones_suelto",
@@ -4011,7 +4011,7 @@
       "cat": "abarrotes",
       "img": "",
       "barcode": "887777",
-      "stock": -50
+      "stock": 0
     },
     {
       "id": "pieza-pelon-pelonetes-75064631",
@@ -4057,5 +4057,5 @@
       "barcode": "7503030000000"
     }
   ],
-  "generado": "2026-12-31T09:37:13.028Z"
+  "generado": "2026-12-31T21:41:11.820Z"
 }
