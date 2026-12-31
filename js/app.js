@@ -1,4 +1,3 @@
-==========================================.txt
 /* ==========================================
    LA CASITA
    Carrusel, catálogo, buscador, carrito y rutas.
@@ -6,6 +5,7 @@
    + Estilo Mercado Libre / Sam's:
      ofertas, promos tiempo limitado, envío gratis,
      agotados al final con reacomodo automático.
+   + Envío a domicilio opcional con dirección.
    ========================================== */
 (function(){
   'use strict';
@@ -13,6 +13,8 @@
   var WA_NUMBER = '529831121228';
   var CART_KEY  = 'casita_cart_v1';
   var ZONA_KEY  = 'casita_zona';
+  var ENVIO_ON_KEY = 'casita_envio_on';
+  var DIR_KEY      = 'casita_direccion';
 
   var ENVIO_GRATIS_DESDE = 150;
   var ENVIO_COLONIA      = 10;
@@ -128,7 +130,7 @@
     }
 
     /* ------------------------------------------
-       ENVÍO
+       ENVÍO (opcional, con dirección)
        ------------------------------------------ */
 
     function getZona(){
@@ -139,7 +141,25 @@
       try { localStorage.setItem(ZONA_KEY, z); } catch(e){}
     }
 
-    function calcularEnvio(subtotal, zona){
+    function getEnvioOn(){
+      return localStorage.getItem(ENVIO_ON_KEY) === '1';
+    }
+
+    function setEnvioOn(v){
+      try { localStorage.setItem(ENVIO_ON_KEY, v ? '1' : '0'); } catch(e){}
+    }
+
+    function getDireccion(){
+      return localStorage.getItem(DIR_KEY) || '';
+    }
+
+    function setDireccion(v){
+      try { localStorage.setItem(DIR_KEY, v); } catch(e){}
+    }
+
+    /* Calcula el envío solo si el cliente marcó envío a domicilio */
+    function calcularEnvio(subtotal, zona, envioOn){
+      if(!envioOn) return 0;
       if(subtotal >= ENVIO_GRATIS_DESDE) return 0;
       return zona === 'lejanos' ? ENVIO_LEJANOS : ENVIO_COLONIA;
     }
@@ -386,7 +406,6 @@
         '</article>';
     }
 
-    /* Tarjeta compacta para las secciones Home (ofertas/promos/gratis) */
     function cardSeccion(p, opts){
       opts = opts || {};
       var stock = getStock(p);
@@ -584,7 +603,6 @@
         }).join('');
       }
 
-      /* Franja countdown con la promo más próxima a terminar */
       var flashBar = document.getElementById('cas-flash-bar');
       if(promos.length && flashBar){
         flashBar.style.display = 'flex';
@@ -595,7 +613,6 @@
         iniciarCountdown(fin);
       }
 
-      /* Delegación de eventos para botones en las secciones Home */
       ['cas-ofertas-row','cas-promos-row','cas-gratis-row'].forEach(function(id){
         var row = document.getElementById(id);
         if(!row) return;
@@ -772,13 +789,24 @@
         lines.push('• ' + it.qty + 'x ' + it.name + ' — ' + money(it.qty * it.price));
       }
       var t = totals();
+      var envioOn = getEnvioOn();
       var zona = getZona();
-      var envio = calcularEnvio(t.sum, zona);
-      var zonaTxt = zona === 'lejanos' ? 'Fuera de la colonia' : 'Colonia Bicentenario';
+      var envio = calcularEnvio(t.sum, zona, envioOn);
 
       lines.push('');
       lines.push('Subtotal: ' + money(t.sum));
-      lines.push('Envío (' + zonaTxt + '): ' + (envio === 0 ? 'GRATIS 🚚' : money(envio)));
+
+      if(envioOn){
+        var zonaTxt = zona === 'lejanos' ? 'Fuera de la colonia' : 'Colonia Bicentenario';
+        var dir = getDireccion().trim();
+        lines.push('Envío a domicilio: SÍ');
+        lines.push('Dirección: ' + (dir || '(no proporcionada)'));
+        lines.push('Zona: ' + zonaTxt);
+        lines.push('Costo envío: ' + (envio === 0 ? 'GRATIS 🚚' : money(envio)));
+      } else {
+        lines.push('Envío a domicilio: NO (recoger en tienda)');
+      }
+
       lines.push('Total: ' + money(t.sum + envio));
       lines.push('');
       lines.push('¿Me confirman disponibilidad? 🙌');
@@ -843,37 +871,71 @@
         }).join('');
       }
 
-      /* Envío en el footer del carrito */
+      /* Envío en el footer del carrito (con casilla + dirección + zona) */
       var foot = document.querySelector('.cas-cart-foot');
       if(foot){
         var oldInfo = foot.querySelector('.cas-shipping-info');
         if(oldInfo) oldInfo.remove();
 
+        var envioOn = getEnvioOn();
         var zona = getZona();
-        var envio = calcularEnvio(t.sum, zona);
+        var dir = getDireccion();
+        var envio = calcularEnvio(t.sum, zona, envioOn);
         var falta = ENVIO_GRATIS_DESDE - t.sum;
 
         if(t.qty > 0){
           var envioHTML =
             '<div class="cas-shipping-info">' +
               '<div class="row"><span>Subtotal</span><span>' + money(t.sum) + '</span></div>' +
-              '<div class="row"><span>Envío (' + (zona === 'lejanos' ? 'Lejanos' : 'Colonia') + ')</span>' +
-                (envio === 0
-                  ? '<span class="gratis">GRATIS 🚚</span>'
-                  : '<span>' + money(envio) + '</span>') +
+
+              '<label class="cas-envio-check">' +
+                '<input type="checkbox" id="cas-envio-on"' + (envioOn ? ' checked' : '') + '>' +
+                ' <span>🚚 Envío a domicilio</span>' +
+              '</label>' +
+
+              '<div id="cas-envio-extra" style="' + (envioOn ? '' : 'display:none') + '">' +
+                '<input type="text" id="cas-direccion" placeholder="Calle, número, colonia, referencias"' +
+                  ' value="' + esc(dir) + '" autocomplete="street-address">' +
+                '<select id="cas-zona-select">' +
+                  '<option value="colonia"' + (zona === 'colonia' ? ' selected' : '') + '>Colonia Bicentenario ($10)</option>' +
+                  '<option value="lejanos"' + (zona === 'lejanos' ? ' selected' : '') + '>Fuera de la colonia ($15)</option>' +
+                '</select>' +
+                '<div class="row" style="margin-top:6px"><span>Costo envío</span>' +
+                  (envio === 0
+                    ? '<span class="gratis">GRATIS 🚚</span>'
+                    : '<span>' + money(envio) + '</span>') +
+                '</div>' +
+                (falta > 0
+                  ? '<div style="margin-top:6px;color:#ff72bd;font-weight:700;font-size:12px">Te faltan ' + money(falta) + ' para envío GRATIS</div>'
+                  : '') +
               '</div>' +
-              (falta > 0
-                ? '<div style="margin-top:6px;color:#ff72bd;font-weight:700">Te faltan ' + money(falta) + ' para envío GRATIS</div>'
-                : '') +
-              '<select id="cas-zona-select">' +
-                '<option value="colonia"' + (zona === 'colonia' ? ' selected' : '') + '>Colonia Bicentenario ($10)</option>' +
-                '<option value="lejanos"' + (zona === 'lejanos' ? ' selected' : '') + '>Fuera de la colonia ($15)</option>' +
-              '</select>' +
             '</div>';
 
           var totalRow = foot.querySelector('.cas-total-row');
           if(totalRow) totalRow.insertAdjacentHTML('afterend', envioHTML);
           else foot.insertAdjacentHTML('afterbegin', envioHTML);
+
+          /* Total visible = subtotal + envío (si marcó envío) */
+          var totalStrong = foot.querySelector('.cas-total-row strong');
+          if(totalStrong){
+            totalStrong.textContent = money(t.sum + envio);
+          }
+
+          /* Eventos de los controles nuevos */
+          var chkEnvio = document.getElementById('cas-envio-on');
+          if(chkEnvio){
+            chkEnvio.addEventListener('change', function(){
+              setEnvioOn(chkEnvio.checked);
+              renderCart();
+            });
+          }
+
+          var dirInput = document.getElementById('cas-direccion');
+          if(dirInput){
+            dirInput.addEventListener('input', function(){
+              setDireccion(dirInput.value);
+            });
+          }
 
           var sel = document.getElementById('cas-zona-select');
           if(sel){
@@ -881,12 +943,6 @@
               setZona(sel.value);
               renderCart();
             });
-          }
-
-          /* Actualiza el total visible (subtotal + envío) */
-          var totalStrong = foot.querySelector('.cas-total-row strong');
-          if(totalStrong){
-            totalStrong.textContent = money(t.sum + envio);
           }
         }
       }
@@ -1082,6 +1138,17 @@
           renderCart();
           toast('Tu carrito está vacío');
           return;
+        }
+        // Si marcó envío a domicilio, exigir dirección
+        if(getEnvioOn()){
+          var dir = getDireccion().trim();
+          if(dir.length < 5){
+            e.preventDefault();
+            toast('Escribe tu dirección de envío 📍');
+            var dirInput = document.getElementById('cas-direccion');
+            if(dirInput) dirInput.focus();
+            return;
+          }
         }
         setTimeout(function(){
           cart = {};
@@ -1400,7 +1467,7 @@
     renderCarousel();
     renderHomeCats();
     renderFilterBar();
-    renderHomeSections();   // ← NUEVO
+    renderHomeSections();
     renderCart();
     handleHash();
 
