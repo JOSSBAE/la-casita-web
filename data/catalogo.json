@@ -3803,8 +3803,8 @@
       "descuento": 15,
       "price": 40,
       "name": "PIZZA INDIVIDUAL 22 CM",
-      "oferta": true,
-      "envio_gratis": true,
+      "oferta": false,
+      "envio_gratis": false,
       "stock": 99,
       "cat": "snacks",
       "id": "promo_pizza_individual"
