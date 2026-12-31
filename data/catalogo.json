@@ -429,5 +429,17 @@
     { "id": "zuko_tamarindo", "name": "PIEZA ZUKO TAMARINDO", "price": 10, "cat": "abarrotes", "img": "img/zuko-tamarindo.webp", "barcode": "7503030000000", "stock": 4 },
     { "id": "zuko_te_negro", "name": "PIEZA ZUKO TE NEGRO", "price": 13, "cat": "abarrotes", "img": "img/zuko-te-negro.webp", "barcode": "92929822", "stock": 3 },
     { "id": "zuko_uva", "name": "PIEZA ZUKO UVA", "price": 10, "cat": "abarrotes", "img": "img/zuko-uva.webp", "barcode": "7503030000000", "stock": 0 }
+        { "id": "promo_pizza_individual", "name": "PIZZA INDIVIDUAL 22 CM", "price": 40, "cat": "snacks", "img": "", "barcode": "PROMO-PIZZA", "stock": 99, "oferta": true, "descuento": 15, "envio_gratis": true },
+    { "id": "promo_sabritas_prep", "name": "SABRITAS PREPARADAS (+$17 EXTRA)", "price": 17, "cat": "snacks", "img": "", "barcode": "PROMO-SABRITAS-PREP", "stock": 99, "oferta": false, "descuento": 0 },
+    { "id": "promo_nissin_prep", "name": "NISSIN PREPARADA", "price": 23, "cat": "sopas", "img": "", "barcode": "PROMO-NISSIN-PREP", "stock": 99, "oferta": false, "descuento": 0 },
+    { "id": "promo_helado_cc_normal", "name": "HELADO COOKIES & CREAM VASO NORMAL", "price": 18, "cat": "snacks", "img": "", "barcode": "PROMO-HELADO-CC-N", "stock": 99, "oferta": false, "descuento": 0 },
+    { "id": "promo_helado_cc_peq", "name": "HELADO COOKIES & CREAM VASO PEQUEÑO", "price": 15, "cat": "snacks", "img": "", "barcode": "PROMO-HELADO-CC-P", "stock": 99, "oferta": false, "descuento": 0 },
+    { "id": "promo_helado_nap_normal", "name": "HELADO NAPOLITANO VASO NORMAL", "price": 18, "cat": "snacks", "img": "", "barcode": "PROMO-HELADO-NAP-N", "stock": 99, "oferta": false, "descuento": 0 },
+    { "id": "promo_helado_nap_peq", "name": "HELADO NAPOLITANO VASO PEQUEÑO", "price": 15, "cat": "snacks", "img": "", "barcode": "PROMO-HELADO-NAP-P", "stock": 99, "oferta": false, "descuento": 0 },
+    { "id": "promo_nachos", "name": "NACHOS CON QUESO Y JALAPEÑO", "price": 30, "cat": "snacks", "img": "", "barcode": "PROMO-NACHOS", "stock": 99, "oferta": true, "descuento": 10, "envio_gratis": true },
+    { "id": "promo_donas", "name": "DONAS (LA PIEZA)", "price": 15, "cat": "snacks", "img": "", "barcode": "PROMO-DONAS", "stock": 99, "oferta": false, "descuento": 0 },
+    { "id": "promo_duo_nachos_rc", "name": "DÚO NACHOS + 2 RC COLA 237ML", "price": 62, "cat": "snacks", "img": "", "barcode": "PROMO-DUO-NACHOS-RC", "stock": 99, "oferta": true, "descuento": 12, "envio_gratis": true },
+    { "id": "promo_duo_nachos", "name": "DÚO NACHOS", "price": 50, "cat": "snacks", "img": "", "barcode": "PROMO-DUO-NACHOS", "stock": 99, "oferta": true, "descuento": 10, "envio_gratis": true },
+    { "id": "promo_combo_pizza_bida", "name": "COMBO PIZZA + JUGO BIDA", "price": 53, "cat": "snacks", "img": "", "barcode": "PROMO-COMBO-PIZZA-BIDA", "stock": 99, "oferta": true, "descuento": 15, "envio_gratis": true }
   ]
 }
