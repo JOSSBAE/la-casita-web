@@ -21,13 +21,9 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 
-  <!-- Google Search Console: pega aquí la etiqueta de verificación que te da Google -->
-  <!-- <meta name="google-site-verification" content="CODIGO_DE_VERIFICACION"> -->
-
   <!-- ========================================== -->
   <!-- 🌐 ETIQUETAS PARA COMPARTIR EL LINK (OPEN GRAPH) -->
   <!-- ========================================== -->
-  <!-- IMPORTANTE: Si tu URL de GitHub Pages es diferente, cámbiala aquí abajo -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="La Casita">
@@ -47,7 +43,7 @@
   <meta name="twitter:image" content="https://jossbae.github.io/la-casita-web/img/og-la-casita.jpg">
 
   <!-- ========================================== -->
-  <!-- 🏪 DATOS ESTRUCTURADOS (Google entiende que es un negocio local) -->
+  <!-- 🏪 DATOS ESTRUCTURADOS -->
   <!-- ========================================== -->
   <script type="application/ld+json">
   {
@@ -86,7 +82,6 @@
     gtag('config', 'G-XBKY155981');
   </script>
 
-
   <!-- Íconos (Font Awesome) -->
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style"
     onload="this.onload=null;this.rel='stylesheet'">
@@ -94,20 +89,26 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   </noscript>
 
-
-  <!-- Imagen de portada: se descarga desde el inicio -->
+  <!-- Imagen de portada -->
   <link rel="preload" as="image" href="img/fachada-enfrente.webp"
     imagesrcset="img/fachada-enfrente-800.webp 800w, img/fachada-enfrente.webp 1600w" imagesizes="100vw"
     fetchpriority="high">
 
   <link rel="stylesheet" href="css/styles.css">
-    <link rel="preload" href="css/chatbot.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="css/chatbot.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="css/chatbot.css"></noscript>
 </head>
 
 <body style="margin:0;background:#100b16;">
 
   <div id="casita-inicio">
+
+    <!-- ====== BARRA ENVÍO GRATIS ====== -->
+    <div class="cas-shipping-bar">
+      🚚 <b>ENVÍO GRATIS</b> en compras desde <b>$150</b>
+      <small>Colonia Bicentenario $10 · Lejanos $15</small>
+    </div>
+
     <header class="cas-header">
       <a href="#/inicio" class="cas-logo">LA <span>CASITA</span><span class="cas-tag">ABARROTES · GAMING ·
           SNACKS</span></a>
@@ -122,13 +123,16 @@
       </nav>
     </header>
 
+    <!-- ====== FRANJA OFERTAS RELÁMPAGO ====== -->
+    <div class="cas-flash-bar" id="cas-flash-bar" style="display:none">
+      ⚡ Ofertas Relámpago — Termina en <span class="cas-countdown" id="cas-countdown">00:00:00</span>
+    </div>
+
     <!-- ============ VISTA INICIO ============ -->
     <div class="cas-view active" data-view="inicio">
 
       <section class="cas-hero-carousel" id="cas-carousel">
         <div id="cas-carousel-track">
-          <!-- Primera portada directo en el HTML: se ve al instante y Google lee el título.
-             Si cambias SLIDES[0] en productos.js, cambia también esto. -->
           <div class="cas-slide active" data-idx="0">
             <img class="cas-slide-bg" src="img/fachada-enfrente.webp"
               srcset="img/fachada-enfrente-800.webp 800w, img/fachada-enfrente.webp 1600w" sizes="100vw"
@@ -157,21 +161,37 @@
         </div>
       </section>
 
+      <!-- ====== OFERTAS ====== -->
+      <section class="cas-wrap" id="cas-ofertas-section" style="display:none">
+        <h2 class="cas-section-title"><span class="emoji">🔥</span> Ofertas <small id="cas-ofertas-count"></small></h2>
+        <div class="cas-row" id="cas-ofertas-row"></div>
+      </section>
+
+      <!-- ====== PROMOS TIEMPO LIMITADO ====== -->
+      <section class="cas-wrap" id="cas-promos-section" style="display:none">
+        <h2 class="cas-section-title"><span class="emoji">⏰</span> Promos de tiempo limitado <small>¡Se acaban!</small></h2>
+        <div class="cas-row" id="cas-promos-row"></div>
+      </section>
+
+      <!-- ====== ENVÍO GRATIS ====== -->
+      <section class="cas-wrap" id="cas-gratis-section" style="display:none">
+        <h2 class="cas-section-title"><span class="emoji">🚚</span> Envío GRATIS <small>En compras desde $150</small></h2>
+        <div class="cas-row" id="cas-gratis-row"></div>
+      </section>
+
       <section class="cas-wrap" style="margin-top:50px;">
         <h2 class="cas-title">Compra por categoría</h2>
         <p class="cas-subtitle">Encuentra algo para tu despensa o para quitarte el antojo.</p>
         <div class="cas-cats" id="cas-home-cats"></div>
       </section>
 
-      <!-- 👇 AQUÍ ESTÁ LA GALERÍA GAMING 👇 -->
+      <!-- 👇 GALERÍA GAMING 👇 -->
       <div class="cas-gaming-gallery" id="cas-gaming-gallery">
         <h2 class="gal-title">🎮 Nuestra Zona Gaming</h2>
         <p class="gal-subtitle">Ven a retar a tus amigos en nuestras maquinitas. ¡El mejor ambiente te espera!</p>
 
         <div class="gal-grid">
-          <!-- Imagen 1 -->
           <div class="gal-item">
-            <!-- Ruta corregida para GitHub Pages -->
             <img loading="lazy" decoding="async" src="img/maquinita-1-800.webp" alt="Maquinita 1"
               onerror="this.src='https://via.placeholder.com/400x300/1b1225/ff4eaa?text=Sube+tu+foto+a+la+carpeta+img'">
             <div class="gal-overlay">
@@ -180,7 +200,6 @@
             </div>
           </div>
 
-          <!-- Imagen 2 -->
           <div class="gal-item">
             <img loading="lazy" decoding="async" src="img/maquinita-2-800.webp" alt="Maquinita 2"
               onerror="this.src='https://via.placeholder.com/400x300/1b1225/ff4eaa?text=Sube+tu+foto+a+la+carpeta+img'">
@@ -190,7 +209,6 @@
             </div>
           </div>
 
-          <!-- Imagen 3 -->
           <div class="gal-item">
             <img loading="lazy" decoding="async" src="img/maquinita-3-800.webp" alt="Maquinita 3"
               onerror="this.src='https://via.placeholder.com/400x300/1b1225/ff4eaa?text=Sube+tu+foto+a+la+carpeta+img'">
@@ -201,9 +219,9 @@
           </div>
         </div>
       </div>
-      <!-- 👆 FIN DE LA GALERÍA GAMING 👆 -->
+      <!-- 👆 FIN GALERÍA GAMING 👆 -->
 
-      <!-- 👇 AQUÍ ESTÁ EL BLOQUE FINAL (CONTACTO) 👇 -->
+      <!-- 👇 BLOQUE FINAL (CONTACTO) 👇 -->
       <div class="cas-bloque-final" id="cas-contacto">
         <div class="cta-box">
           <div class="cta-text">
@@ -216,7 +234,7 @@
             💬 Pedir por WhatsApp
           </a>
         </div>
-        <!-- 📍 VISÍTANOS: ubicación, horario, pagos, envíos y mapa (también ayuda al SEO local) -->
+
         <section class="cas-visit" aria-labelledby="cas-visit-title">
           <h2 id="cas-visit-title">Visítanos en la Col. Bicentenario, Chetumal</h2>
           <div class="cas-visit-grid">
@@ -236,7 +254,7 @@
               <div class="cas-visit-item">
                 <span><i class="fa-solid fa-motorcycle"></i></span>
                 <div><strong>Envío a domicilio</strong>
-                  <p>$15 en la Col. y Fracc. Bicentenario. Pide por WhatsApp.</p>
+                  <p>GRATIS desde $150 · Colonia $10 · Lejanos $15. Pide por WhatsApp.</p>
                 </div>
               </div>
               <div class="cas-visit-item">
@@ -262,7 +280,6 @@
                 href="https://www.google.com/maps/search/?api=1&amp;query=MiniAbarrotes+La+Casita+Calle+Aruba+Bicentenario+Chetumal"
                 target="_blank" rel="noopener">Cómo llegar en Google Maps ↗</a>
             </div>
-            <!-- Mapa: se carga hasta que la persona baja a esta parte (ahorra ~400 KB al abrir la página) -->
             <button type="button" class="cas-visit-map cas-map-facade" id="cas-map-facade" aria-label="Cargar mapa de ubicación">
               <span>📍</span><strong>Ver mapa</strong><small>Toca para cargar Google Maps</small>
             </button>
@@ -277,7 +294,7 @@
             rel="noopener" style="color:#ff72bd">Síguenos en Facebook</a>
         </div>
       </div>
-      <!-- 👆 FIN DEL BLOQUE FINAL 👆 -->
+      <!-- 👆 FIN BLOQUE FINAL 👆 -->
 
     </div>
 
@@ -285,9 +302,8 @@
     <div class="cas-view" data-view="catalogo">
       <section class="cas-wrap">
         <h2 class="cas-title" id="cas-cat-title">Catálogo completo</h2>
-       
 
-        <!-- 🔎 BUSCADOR LIVE estilo ML / Amazon -->
+        <!-- 🔎 BUSCADOR LIVE -->
         <div class="cas-search-wrap" id="cas-search-wrap">
           <form class="cas-search" id="cas-search-form" autocomplete="off">
             <input id="cas-search-input" type="search" placeholder="Buscar dulces, bebidas, galletas..."
@@ -316,8 +332,7 @@
       <div class="cas-cart-body" id="cas-cart-body"></div>
       <div class="cas-cart-foot">
         <div class="cas-total-row"><span>Total</span><strong id="cas-cart-total">$0</strong></div>
-        <a class="cas-btn cas-btn-full is-off" id="cas-checkout" href="#" target="_blank" rel="noopener">Pedir por
-          WhatsApp</a>
+        <a class="cas-btn cas-btn-full is-off" id="cas-checkout" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
         <button type="button" class="cas-clear" id="cas-cart-clear">Vaciar carrito</button>
       </div>
     </aside>
