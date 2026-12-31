@@ -21,6 +21,7 @@ collections:
           - label: "Categorías"
             name: "categorias"
             widget: "list"
+            summary: "{{fields.emoji}} {{fields.name}}"
             fields:
               - { label: "ID (sin espacios, minúsculas)", name: "id",    widget: "string" }
               - { label: "Nombre visible",                name: "name",  widget: "string" }
@@ -52,3 +53,11 @@ collections:
                   - { label: "🎮 Renta de Videojuegos", value: "gaming" }
               - { label: "Imagen",                  name: "img",     widget: "image", required: false }
               - { label: "Código de barras",        name: "barcode", widget: "string", required: false }
+              - { label: "Stock (existencias)",     name: "stock",   widget: "number", value_type: "float", default: 0, required: false }
+
+              # ===== CAMPOS NUEVOS MERCADO LIBRE =====
+              - { label: "En oferta",           name: "oferta",       widget: "boolean", default: false, required: false }
+              - { label: "Descuento (%)",       name: "descuento",    widget: "number", value_type: "int", default: 0, min: 0, max: 100, required: false }
+              - { label: "Promo termina (fecha y hora)", name: "promo_fin", widget: "datetime", required: false, hint: "Fecha futura para que aparezca en 'Promos tiempo limitado' con countdown" }
+              - { label: "Envío gratis",        name: "envio_gratis", widget: "boolean", default: false, required: false }
+              - { label: "Alerta stock bajo",   name: "stock_bajo",   widget: "boolean", default: false, required: false }
