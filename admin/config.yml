@@ -12,6 +12,7 @@ media_folder: "img"
 public_folder: "img"
 
 collections:
+  # CATÁLOGO PRINCIPAL
   - name: "catalogo"
     label: "Catálogo"
     files:
@@ -32,3 +33,21 @@ collections:
             name: "productos"
             widget: "products-editor"
             required: false
+
+  # BIBLIOTECA AUXILIAR DE IMÁGENES
+  - name: "biblioteca"
+    label: "Biblioteca de imágenes"
+    folder: "data/biblioteca-imagenes"
+    create: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    summary: "{{title}}"
+    fields:
+      - { label: "Nombre de la imagen", name: "title", widget: "string" }
+      - label: "Fotografía"
+        name: "imagen"
+        widget: "image"
+        choose_url: false
+        media_library:
+          allow_multiple: false
