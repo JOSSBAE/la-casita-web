@@ -3721,7 +3721,7 @@
       "name": "PIEZA BOLSA DE HIELO",
       "price": 5,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/hielo.webp",
       "barcode": "HIELOBOLSA",
       "stock": 2
     },
