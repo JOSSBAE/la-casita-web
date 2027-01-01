@@ -7,151 +7,121 @@
   <title>Panel · La Casita</title>
 
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
+      padding: 20px;
       font-family: Arial, sans-serif;
       background: #f5f5f5;
       color: #333;
     }
 
-    .buscador-panel {
+    .contenedor {
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    .encabezado {
+      background: #202020;
+      color: white;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .encabezado h1 {
+      margin: 0 0 8px;
+    }
+
+    .panel {
       background: white;
-      padding: 22px;
-      border-bottom: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #00000012;
+      margin-bottom: 20px;
     }
 
-    .buscador-panel h2 {
-      margin: 0 0 15px;
-    }
-
-    #buscarProducto {
+    .buscador {
       width: 100%;
-      max-width: 650px;
-      padding: 13px;
+      padding: 14px;
+      font-size: 16px;
       border: 1px solid #ccc;
       border-radius: 8px;
-      font-size: 16px;
-    }
-
-    .resumen {
-      margin-top: 12px;
-      color: #666;
-      font-size: 13px;
-    }
-
-    #resultadosBusqueda {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 12px;
-      margin-top: 18px;
-      max-width: 1100px;
+      margin: 10px 0 15px;
     }
 
     .resultado {
-      background: white;
+      display: flex;
+      gap: 15px;
+      align-items: center;
       border: 1px solid #ddd;
       border-radius: 10px;
-      padding: 15px;
+      padding: 12px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
     }
 
-    .resultado strong {
+    .resultado img {
+      width: 75px;
+      height: 75px;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #f1f1f1;
+    }
+
+    .resultado-info {
+      flex: 1;
+      min-width: 180px;
+    }
+
+    .resultado-info strong {
       display: block;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
-    .detalle {
+    .resultado-info small {
+      display: block;
       color: #666;
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    .disponible {
-      color: #198754;
-      font-weight: bold;
-    }
-
-    .agotado {
-      color: #dc3545;
-      font-weight: bold;
-    }
-
-    .sin-resultados {
-      color: #777;
-      padding: 12px 0;
-    }
-
-    button {
-      cursor: pointer;
-      border: 0;
-      border-radius: 7px;
-      padding: 10px 15px;
-      font-size: 14px;
-      font-weight: bold;
-    }
-
-    .btn-editar {
-      background: #0d6efd;
-      color: white;
-      margin-top: 12px;
-    }
-
-    .btn-guardar {
-      background: #198754;
-      color: white;
-    }
-
-    .btn-cancelar {
-      background: #6c757d;
-      color: white;
-    }
-
-    .btn-cms {
-      background: #212529;
-      color: white;
+      line-height: 1.6;
     }
 
     .editor {
-      display: none;
-      background: white;
-      margin: 22px;
-      padding: 22px;
-      border: 1px solid #ddd;
-      border-radius: 12px;
-      max-width: 900px;
+      border: 2px solid #ddd;
+      padding: 18px;
+      border-radius: 10px;
+      margin-top: 20px;
+      background: #fafafa;
     }
 
-    .editor h2 {
+    .editor h3 {
       margin-top: 0;
     }
 
     .form-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 15px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
     }
 
     .campo {
       display: flex;
       flex-direction: column;
-      gap: 7px;
-    }
-
-    .campo.completo {
-      grid-column: 1 / -1;
+      gap: 6px;
     }
 
     .campo label {
-      font-size: 13px;
       font-weight: bold;
+      font-size: 14px;
     }
 
     .campo input,
-    .campo textarea,
-    .campo select {
+    .campo select,
+    .campo textarea {
       width: 100%;
-      padding: 11px;
+      padding: 10px;
       border: 1px solid #ccc;
       border-radius: 7px;
       font: inherit;
@@ -165,513 +135,467 @@
     .checks {
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 15px;
       margin: 18px 0;
     }
 
     .checks label {
       display: flex;
       align-items: center;
-      gap: 7px;
-      font-size: 14px;
+      gap: 6px;
     }
 
-    .acciones {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 20px;
+    button {
+      padding: 11px 16px;
+      border: 0;
+      border-radius: 7px;
+      cursor: pointer;
+      font-weight: bold;
+      margin: 5px 5px 5px 0;
     }
 
-    #mensajeEditor {
-      margin-top: 15px;
+    .btn-principal {
+      background: #198754;
+      color: white;
+    }
+
+    .btn-secundario {
+      background: #e5e5e5;
+      color: #333;
+    }
+
+    .btn-peligro {
+      background: #dc3545;
+      color: white;
+    }
+
+    .mensaje {
+      padding: 12px;
+      border-radius: 7px;
+      background: #e8f5e9;
+      margin-top: 12px;
+      display: none;
+    }
+
+    .contador {
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .nota {
+      color: #666;
       font-size: 13px;
-      line-height: 1.6;
+      line-height: 1.5;
     }
 
-    #nc-root {
-      background: white;
+    .sin-resultados {
+      padding: 18px;
+      background: #f7f7f7;
+      border-radius: 8px;
+      color: #666;
     }
 
-    @media (max-width: 600px) {
-      .form-grid {
-        grid-template-columns: 1fr;
+    @media(max-width: 600px) {
+      body {
+        padding: 10px;
       }
 
-      .editor {
-        margin: 12px;
-        padding: 15px;
+      .panel {
+        padding: 14px;
       }
     }
   </style>
 </head>
 
 <body>
+<div class="contenedor">
 
-  <section class="buscador-panel">
-    <h2>🔎 Buscador de productos · La Casita</h2>
+  <header class="encabezado">
+    <h1>La Casita</h1>
+    <div>Buscador y editor de productos</div>
+    <p class="nota" style="color:#ddd">
+      Los cambios se guardan desde el botón Guardar de Decap CMS.
+    </p>
+  </header>
 
-    <input
-      type="search"
-      id="buscarProducto"
-      placeholder="Nombre, código de barras, ID o categoría..."
-      autocomplete="off"
-    >
+  <div id="cms-root"></div>
 
-    <div class="resumen" id="resumen">
-      Cargando catálogo...
-    </div>
+</div>
 
-    <div id="resultadosBusqueda"></div>
-  </section>
+<!-- Decap CMS -->
+<script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
 
-  <!-- EDITOR INDIVIDUAL -->
-  <section class="editor" id="editorProducto">
+<script>
+(function () {
+  "use strict";
 
-    <h2>✏️ Editar producto</h2>
-    <p id="productoSeleccionado"></p>
+  const h = window.h;
+  const createClass = window.createClass;
 
-    <form id="formularioProducto">
+  const CATEGORIAS = [
+    { label: "🛒 Abarrotes", value: "abarrotes" },
+    { label: "🥤 Bebidas y Jugos", value: "bebidas" },
+    { label: "🥔 Sabritas y Botanas", value: "botanas" },
+    { label: "🍪 Galletas", value: "galletas" },
+    { label: "🍬 Dulces", value: "dulces" },
+    { label: "🍫 Chocolates", value: "chocolates" },
+    { label: "🍜 Sopas Instantáneas", value: "sopas" },
+    { label: "⚡ Energetizantes", value: "energetizantes" },
+    { label: "🍟 Snacks Preparados", value: "snacks" },
+    { label: "🧼 Limpieza", value: "limpieza" },
+    { label: "🐾 Mascotas", value: "mascotas" },
+    { label: "🎮 Renta de Videojuegos", value: "gaming" }
+  ];
 
-      <div class="form-grid">
+  function normalizar(valor) {
+    return String(valor || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim();
+  }
 
-        <div class="campo">
-          <label for="editId">ID del producto</label>
-          <input id="editId" type="text" readonly>
-        </div>
+  function productoVacio() {
+    return {
+      id: "",
+      name: "",
+      descripcion: "",
+      price: 0,
+      cat: "abarrotes",
+      img: "",
+      barcode: "",
+      stock: 0,
+      control_precio: false,
+      control_stock: false,
+      oferta: false,
+      descuento: 0,
+      promo_fin: "",
+      envio_gratis: false,
+      stock_bajo: false
+    };
+  }
 
-        <div class="campo">
-          <label for="editNombre">Nombre</label>
-          <input id="editNombre" type="text" required>
-        </div>
+  const ProductsEditor = createClass({
 
-        <div class="campo completo">
-          <label for="editDescripcion">Descripción</label>
-          <textarea id="editDescripcion"></textarea>
-        </div>
+    getInitialState: function () {
+      return {
+        busqueda: "",
+        seleccionado: -1,
+        mensaje: ""
+      };
+    },
 
-        <div class="campo">
-          <label for="editPrecio">Precio</label>
-          <input id="editPrecio" type="number" min="0" step="0.01" required>
-        </div>
+    obtenerProductos: function () {
+      return Array.isArray(this.props.value)
+        ? this.props.value
+        : [];
+    },
 
-        <div class="campo">
-          <label for="editStock">Stock</label>
-          <input id="editStock" type="number" min="0" step="1">
-        </div>
+    actualizarProducto: function (indice, cambios) {
+      const productos = this.obtenerProductos().slice();
 
-        <div class="campo">
-          <label for="editCodigo">Código de barras</label>
-          <input id="editCodigo" type="text">
-        </div>
+      productos[indice] = Object.assign(
+        {},
+        productos[indice],
+        cambios
+      );
 
-        <div class="campo">
-          <label for="editCategoria">Categoría</label>
-          <select id="editCategoria"></select>
-        </div>
+      this.props.onChange(productos);
+    },
 
-        <div class="campo completo">
-          <label for="editImagen">Ruta o URL de imagen</label>
-          <input id="editImagen" type="text">
-        </div>
+    agregarProducto: function () {
+      const productos = this.obtenerProductos().slice();
 
-        <div class="campo">
-          <label for="editDescuento">Descuento (%)</label>
-          <input id="editDescuento" type="number" min="0" max="100" step="1">
-        </div>
+      productos.push(productoVacio());
 
-        <div class="campo">
-          <label for="editPromoFin">Fin de promoción</label>
-          <input id="editPromoFin" type="datetime-local">
-        </div>
+      this.props.onChange(productos);
 
-      </div>
-
-      <div class="checks">
-        <label>
-          <input type="checkbox" id="editControlPrecio">
-          Control manual del precio
-        </label>
-
-        <label>
-          <input type="checkbox" id="editControlStock">
-          Control manual del stock
-        </label>
-
-        <label>
-          <input type="checkbox" id="editOferta">
-          En oferta
-        </label>
-
-        <label>
-          <input type="checkbox" id="editEnvio">
-          Envío gratis
-        </label>
-
-        <label>
-          <input type="checkbox" id="editStockBajo">
-          Alerta de stock bajo
-        </label>
-      </div>
-
-      <div class="acciones">
-        <button type="submit" class="btn-guardar">
-          Aplicar cambios en pantalla
-        </button>
-
-        <button type="button" class="btn-cancelar" id="cancelarEdicion">
-          Cancelar
-        </button>
-
-        <button type="button" class="btn-cms" id="copiarProducto">
-          Copiar producto editado
-        </button>
-      </div>
-
-      <div id="mensajeEditor"></div>
-
-    </form>
-  </section>
-
-  <div id="nc-root"></div>
-
-  <script>
-  (() => {
-    "use strict";
-
-    const buscador = document.getElementById("buscarProducto");
-    const resultados = document.getElementById("resultadosBusqueda");
-    const resumen = document.getElementById("resumen");
-
-    const editor = document.getElementById("editorProducto");
-    const formulario = document.getElementById("formularioProducto");
-    const mensaje = document.getElementById("mensajeEditor");
-
-    let productos = [];
-    let categorias = [];
-    let productoActual = null;
-    let productoEditado = null;
-
-    function normalizar(valor) {
-      return String(valor ?? "")
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .toLowerCase()
-        .trim();
-    }
-
-    function obtenerCategoria(producto) {
-      const id = producto.cat ?? producto.category ?? "";
-
-      const categoria = categorias.find(c => c.id === id);
-
-      return categoria
-        ? categoria.emoji + " " + categoria.name
-        : id || "Sin categoría";
-    }
-
-    function cargarCategorias() {
-      const select = document.getElementById("editCategoria");
-
-      select.innerHTML = "";
-
-      categorias.forEach(categoria => {
-        const opcion = document.createElement("option");
-        opcion.value = categoria.id;
-        opcion.textContent =
-          (categoria.emoji || "") + " " + categoria.name;
-
-        select.appendChild(opcion);
+      this.setState({
+        seleccionado: productos.length - 1,
+        busqueda: "",
+        mensaje: "Producto nuevo agregado. Completa sus datos."
       });
-    }
+    },
 
-    function dibujarProductos(lista) {
-      resultados.innerHTML = "";
+    eliminarProducto: function () {
+      const indice = this.state.seleccionado;
 
-      if (!lista.length) {
-        resultados.innerHTML =
-          '<p class="sin-resultados">No se encontraron productos.</p>';
+      if (indice < 0) return;
+
+      if (!window.confirm("¿Eliminar este producto del catálogo?")) {
         return;
       }
 
-      lista.forEach(producto => {
-        const elemento = document.createElement("article");
-        elemento.className = "resultado";
+      const productos = this.obtenerProductos().slice();
 
-        const nombre = document.createElement("strong");
-        nombre.textContent = producto.name || "Producto sin nombre";
+      productos.splice(indice, 1);
 
-        const stock = Number(producto.stock ?? 0);
-        const estado = document.createElement("div");
+      this.props.onChange(productos);
 
-        estado.className = "detalle " +
-          (stock > 0 ? "disponible" : "agotado");
+      this.setState({
+        seleccionado: -1,
+        mensaje: "Producto eliminado. Recuerda guardar los cambios."
+      });
+    },
 
-        estado.textContent = stock > 0
-          ? "● Disponible"
-          : "● Agotado";
+    cambiarCampo: function (campo, valor) {
+      this.actualizarProducto(
+        this.state.seleccionado,
+        { [campo]: valor }
+      );
 
-        const detalles = document.createElement("div");
-        detalles.className = "detalle";
+      this.setState({
+        mensaje: "Cambio aplicado al borrador de Decap CMS."
+      });
+    },
 
-        detalles.textContent =
-          "ID: " + (producto.id ?? "—") +
-          " | Código: " + (producto.barcode ?? "—") +
-          " | Precio: $" + Number(producto.price ?? 0).toFixed(2) +
-          " | Stock: " + stock +
-          " | Categoría: " + obtenerCategoria(producto);
+    buscar: function (texto) {
+      this.setState({
+        busqueda: texto,
+        seleccionado: -1
+      });
+    },
 
-        const boton = document.createElement("button");
-        boton.type = "button";
-        boton.className = "btn-editar";
-        boton.textContent = "✏️ Editar producto";
+    seleccionar: function (indice) {
+      this.setState({
+        seleccionado: indice,
+        mensaje: ""
+      });
+    },
 
-        boton.addEventListener("click", () => {
-          abrirEditor(producto);
+    campoTexto: function (etiqueta, campo, tipo) {
+      const producto = this.obtenerProductos()[this.state.seleccionado];
+      if (!producto) return null;
+
+      return h("div", { className: "campo", key: campo }, [
+        h("label", {}, etiqueta),
+        h("input", {
+          type: tipo || "text",
+          value: producto[campo] == null ? "" : producto[campo],
+          onChange: (e) => {
+            let valor = e.target.value;
+
+            if (tipo === "number") {
+              valor = valor === "" ? 0 : Number(valor);
+            }
+
+            this.cambiarCampo(campo, valor);
+          }
+        })
+      ]);
+    },
+
+    campoBooleano: function (etiqueta, campo) {
+      const producto = this.obtenerProductos()[this.state.seleccionado];
+      if (!producto) return null;
+
+      return h("label", { key: campo }, [
+        h("input", {
+          type: "checkbox",
+          checked: Boolean(producto[campo]),
+          onChange: (e) => {
+            this.cambiarCampo(campo, e.target.checked);
+          }
+        }),
+        " " + etiqueta
+      ]);
+    },
+
+    render: function () {
+      const productos = this.obtenerProductos();
+      const busqueda = normalizar(this.state.busqueda);
+
+      const encontrados = productos
+        .map((producto, indice) => ({ producto, indice }))
+        .filter(({ producto }) => {
+          if (!busqueda) return true;
+
+          return [
+            producto.name,
+            producto.id,
+            producto.barcode,
+            producto.cat,
+            producto.category
+          ].some(valor => normalizar(valor).includes(busqueda));
         });
 
-        elemento.appendChild(nombre);
-        elemento.appendChild(estado);
-        elemento.appendChild(detalles);
-        elemento.appendChild(boton);
+      const producto = productos[this.state.seleccionado];
 
-        resultados.appendChild(elemento);
-      });
+      return h("div", { className: "panel" }, [
+
+        h("h2", {}, "🔎 Buscador de productos"),
+
+        h("p", { className: "nota" },
+          "Busca por nombre, código de barras, ID o categoría."
+        ),
+
+        h("input", {
+          className: "buscador",
+          type: "search",
+          placeholder: "Escribe el nombre, código, ID o categoría...",
+          value: this.state.busqueda,
+          onChange: (e) => this.buscar(e.target.value)
+        }),
+
+        h("div", { className: "contador" },
+          encontrados.length + " productos encontrados de " +
+          productos.length + " registrados."
+        ),
+
+        h("button", {
+          className: "btn-principal",
+          onClick: this.agregarProducto
+        }, "+ Agregar producto"),
+
+        h("div", {}, encontrados.map(({ producto: p, indice }) => {
+          return h("div", {
+            className: "resultado",
+            key: p.id || indice
+          }, [
+
+            p.img
+              ? h("img", {
+                  src: p.img,
+                  alt: p.name || "Producto",
+                  onError: function (e) {
+                    e.target.style.display = "none";
+                  }
+                })
+              : h("div", {
+                  style: {
+                    width: "75px",
+                    height: "75px",
+                    background: "#eee",
+                    borderRadius: "8px",
+                    display: "grid",
+                    placeItems: "center"
+                  }
+                }, "📦"),
+
+            h("div", { className: "resultado-info" }, [
+              h("strong", {}, p.name || "Producto sin nombre"),
+              h("small", {}, "ID: " + (p.id || "Sin ID")),
+              h("small", {}, "Código: " + (p.barcode || "Sin código")),
+              h("small", {}, "Precio: $" + Number(p.price || 0).toFixed(2)),
+              h("small", {}, "Stock: " + (p.stock == null ? 0 : p.stock)),
+              h("small", {}, "Categoría: " + (p.cat || p.category || "Sin categoría"))
+            ]),
+
+            h("button", {
+              className: "btn-principal",
+              onClick: () => this.seleccionar(indice)
+            }, "Editar")
+          ]);
+        })),
+
+        encontrados.length === 0
+          ? h("div", { className: "sin-resultados" },
+              "No se encontraron productos."
+            )
+          : null,
+
+        producto
+          ? h("div", { className: "editor" }, [
+
+              h("h3", {}, "✏️ Editar producto"),
+
+              h("div", { className: "form-grid" }, [
+
+                this.campoTexto("ID único", "id"),
+                this.campoTexto("Nombre del producto", "name"),
+                this.campoTexto("Precio", "price", "number"),
+                this.campoTexto("Código de barras", "barcode"),
+                this.campoTexto("Stock", "stock", "number"),
+                h("div", { className: "campo" }, [
+                  h("label", {}, "Categoría"),
+                  h("select", {
+                    value: producto.cat || "abarrotes",
+                    onChange: (e) => this.cambiarCampo("cat", e.target.value)
+                  }, CATEGORIAS.map(c =>
+                    h("option", { value: c.value, key: c.value }, c.label)
+                  ))
+                ]),
+
+                h("div", { className: "campo" }, [
+                  h("label", {}, "Descripción"),
+                  h("textarea", {
+                    value: producto.descripcion || "",
+                    onChange: (e) =>
+                      this.cambiarCampo("descripcion", e.target.value)
+                  })
+                ]),
+
+                h("div", { className: "campo" }, [
+                  h("label", {}, "Ruta de imagen en img/"),
+                  h("input", {
+                    type: "text",
+                    placeholder: "img/producto.jpg",
+                    value: producto.img || "",
+                    onChange: (e) =>
+                      this.cambiarCampo("img", e.target.value)
+                  }),
+                  h("p", { className: "nota" },
+                    "Sube primero la imagen desde la sección Media de Decap CMS. Después coloca aquí la ruta guardada."
+                  )
+                ]),
+
+                this.campoBooleano("Control manual del precio", "control_precio"),
+                this.campoBooleano("Control manual del stock", "control_stock"),
+                this.campoBooleano("En oferta", "oferta"),
+                this.campoTexto("Descuento (%)", "descuento", "number"),
+                this.campoTexto("Fin de promoción", "promo_fin"),
+                this.campoBooleano("Envío gratis", "envio_gratis"),
+                this.campoBooleano("Alerta de stock bajo", "stock_bajo")
+              ]),
+
+              h("div", { className: "checks" }),
+
+              h("button", {
+                className: "btn-secundario",
+                onClick: () => this.seleccionar(-1)
+              }, "Cerrar editor"),
+
+              h("button", {
+                className: "btn-peligro",
+                onClick: this.eliminarProducto
+              }, "Eliminar producto"),
+
+              h("p", { className: "nota" },
+                "Los cambios se aplican al borrador del catálogo. Para guardarlos definitivamente, utiliza el botón Guardar de Decap CMS."
+              )
+            ])
+          : null,
+
+        this.state.mensaje
+          ? h("div", { className: "mensaje", style: { display: "block" } },
+              this.state.mensaje
+            )
+          : null
+      ]);
     }
+  });
 
-    function buscar() {
-      const termino = normalizar(buscador.value);
+  const ProductsPreview = createClass({
+    render: function () {
+      const productos = Array.isArray(this.props.value)
+        ? this.props.value
+        : [];
 
-      if (!termino) {
-        resultados.innerHTML = "";
-        resumen.textContent =
-          productos.length + " productos disponibles en el catálogo.";
-        return;
-      }
-
-      const encontrados = productos.filter(producto => {
-        const campos = [
-          producto.name,
-          producto.id,
-          producto.barcode,
-          producto.cat,
-          producto.category,
-          obtenerCategoria(producto)
-        ];
-
-        return campos.some(campo =>
-          normalizar(campo).includes(termino)
-        );
-      });
-
-      encontrados.sort((a, b) => {
-        const agotadoA = Number(a.stock ?? 0) <= 0;
-        const agotadoB = Number(b.stock ?? 0) <= 0;
-
-        if (agotadoA !== agotadoB) {
-          return agotadoA ? 1 : -1;
-        }
-
-        return normalizar(a.name).localeCompare(
-          normalizar(b.name)
-        );
-      });
-
-      resumen.textContent =
-        encontrados.length + " productos encontrados.";
-
-      dibujarProductos(encontrados);
+      return h("div", {}, [
+        h("strong", {}, productos.length + " productos"),
+        h("p", {}, "Catálogo de La Casita")
+      ]);
     }
+  });
 
-    function abrirEditor(producto) {
-      productoActual = producto;
-      productoEditado = null;
+  CMS.registerWidget(
+    "products-editor",
+    ProductsEditor,
+    ProductsPreview
+  );
 
-      document.getElementById("productoSeleccionado").textContent =
-        "Producto seleccionado: " + producto.name;
-
-      document.getElementById("editId").value =
-        producto.id ?? "";
-
-      document.getElementById("editNombre").value =
-        producto.name ?? "";
-
-      document.getElementById("editDescripcion").value =
-        producto.descripcion ?? "";
-
-      document.getElementById("editPrecio").value =
-        producto.price ?? 0;
-
-      document.getElementById("editStock").value =
-        producto.stock ?? 0;
-
-      document.getElementById("editCodigo").value =
-        producto.barcode ?? "";
-
-      document.getElementById("editCategoria").value =
-        producto.cat ?? producto.category ?? "";
-
-      document.getElementById("editImagen").value =
-        producto.img ?? "";
-
-      document.getElementById("editDescuento").value =
-        producto.descuento ?? 0;
-
-      document.getElementById("editPromoFin").value =
-        producto.promo_fin
-          ? String(producto.promo_fin).slice(0, 16)
-          : "";
-
-      document.getElementById("editControlPrecio").checked =
-        Boolean(producto.control_precio);
-
-      document.getElementById("editControlStock").checked =
-        Boolean(producto.control_stock);
-
-      document.getElementById("editOferta").checked =
-        Boolean(producto.oferta);
-
-      document.getElementById("editEnvio").checked =
-        Boolean(producto.envio_gratis);
-
-      document.getElementById("editStockBajo").checked =
-        Boolean(producto.stock_bajo);
-
-      mensaje.textContent = "";
-
-      editor.style.display = "block";
-
-      editor.scrollIntoView({
-        behavior: "smooth",
-        block: "start"
-      });
-    }
-
-    formulario.addEventListener("submit", event => {
-      event.preventDefault();
-
-      if (!productoActual) return;
-
-      const actualizado = {
-        ...productoActual,
-        name: document.getElementById("editNombre").value.trim(),
-        descripcion: document.getElementById("editDescripcion").value,
-        price: Number(document.getElementById("editPrecio").value),
-        stock: Number(document.getElementById("editStock").value || 0),
-        barcode: document.getElementById("editCodigo").value.trim(),
-        cat: document.getElementById("editCategoria").value,
-        img: document.getElementById("editImagen").value.trim(),
-        descuento: Number(document.getElementById("editDescuento").value || 0),
-        promo_fin: document.getElementById("editPromoFin").value,
-        control_precio: document.getElementById("editControlPrecio").checked,
-        control_stock: document.getElementById("editControlStock").checked,
-        oferta: document.getElementById("editOferta").checked,
-        envio_gratis: document.getElementById("editEnvio").checked,
-        stock_bajo: document.getElementById("editStockBajo").checked
-      };
-
-      productoEditado = actualizado;
-
-      const indice = productos.findIndex(p => p === productoActual);
-
-      if (indice !== -1) {
-        productos[indice] = actualizado;
-      }
-
-      productoActual = actualizado;
-
-      document.getElementById("productoSeleccionado").textContent =
-        "Producto modificado: " + actualizado.name;
-
-      mensaje.textContent =
-        "Cambios aplicados en la vista del panel. " +
-        "Todavía debes copiarlos y guardarlos en Decap CMS para que lleguen a GitHub.";
-
-      buscar();
-    });
-
-    document.getElementById("cancelarEdicion")
-      .addEventListener("click", () => {
-        editor.style.display = "none";
-        productoActual = null;
-        productoEditado = null;
-      });
-
-    document.getElementById("copiarProducto")
-      .addEventListener("click", async () => {
-        if (!productoActual) {
-          mensaje.textContent = "Primero selecciona un producto.";
-          return;
-        }
-
-        const texto = JSON.stringify(
-          productoEditado || productoActual,
-          null,
-          2
-        );
-
-        try {
-          await navigator.clipboard.writeText(texto);
-
-          mensaje.textContent =
-            "Producto copiado. Ahora abre Decap CMS, localiza el producto " +
-            "en la lista, sustituye sus datos y guarda los cambios.";
-
-          window.open(
-            window.location.origin +
-            window.location.pathname +
-            "#/collections/catalogo/entries/catalogo",
-            "_blank"
-          );
-
-        } catch (error) {
-          console.error(error);
-          mensaje.textContent =
-            "No se pudo copiar automáticamente. Revisa los permisos del navegador.";
-        }
-      });
-
-    fetch("../data/catalogo.json?v=" + Date.now())
-      .then(response => {
-        if (!response.ok) {
-          throw new Error("HTTP " + response.status);
-        }
-
-        return response.json();
-      })
-      .then(data => {
-        productos = Array.isArray(data.productos)
-          ? data.productos
-          : Array.isArray(data.products)
-            ? data.products
-            : [];
-
-        categorias = Array.isArray(data.categorias)
-          ? data.categorias
-          : Array.isArray(data.categories)
-            ? data.categories
-            : [];
-
-        cargarCategorias();
-
-        resumen.textContent =
-          productos.length + " productos cargados correctamente.";
-
-        buscador.disabled = false;
-        buscar();
-      })
-      .catch(error => {
-        console.error(error);
-        resumen.textContent =
-          "Error al cargar data/catalogo.json.";
-      });
-
-    buscador.addEventListener("input", buscar);
-
-  })();
-  </script>
-
-  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+})();
+</script>
 
 </body>
 </html>
