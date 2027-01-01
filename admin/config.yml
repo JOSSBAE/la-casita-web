@@ -20,7 +20,10 @@ collections:
         file: "data/catalogo.json"
         fields:
 
+          # =====================================
           # CATEGORÍAS
+          # =====================================
+
           - label: "Categorías"
             name: "categorias"
             widget: "list"
@@ -30,7 +33,10 @@ collections:
               - { label: "Nombre visible", name: "name", widget: "string" }
               - { label: "Emoji", name: "emoji", widget: "string" }
 
+          # =====================================
           # PRODUCTOS
+          # =====================================
+
           - label: "Productos"
             name: "productos"
             widget: "list"
@@ -62,15 +68,27 @@ collections:
 
               - { label: "Imagen", name: "img", widget: "image", required: false }
               - { label: "Código de barras", name: "barcode", widget: "string", required: false }
+
               - { label: "Stock (existencias)", name: "stock", widget: "number", value_type: "float", default: 0, required: false }
 
-              # CONTROL DE SINCRONIZACIÓN
+              # =====================================
+              # CONTROL MANUAL
+              # =====================================
+
               - { label: "Control manual del precio", name: "control_precio", widget: "boolean", default: false, required: false }
+
               - { label: "Control manual del stock", name: "control_stock", widget: "boolean", default: false, required: false }
 
+              # =====================================
               # PROMOCIONES
+              # =====================================
+
               - { label: "En oferta", name: "oferta", widget: "boolean", default: false, required: false }
+
               - { label: "Descuento (%)", name: "descuento", widget: "number", value_type: "int", default: 0, min: 0, max: 100, required: false }
+
               - { label: "Promoción termina", name: "promo_fin", widget: "datetime", required: false }
+
               - { label: "Envío gratis", name: "envio_gratis", widget: "boolean", default: false, required: false }
+
               - { label: "Alerta de stock bajo", name: "stock_bajo", widget: "boolean", default: false, required: false }
