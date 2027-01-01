@@ -1,11 +1,155 @@
+
 <!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Panel · La Casita</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    .buscador-panel {
+      background: #fff;
+      padding: 20px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .buscador-panel h2 {
+      margin: 0 0 12px;
+      color: #333;
+    }
+
+    #buscarProducto {
+      width: 100%;
+      max-width: 600px;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    #resultadosBusqueda {
+      max-width: 600px;
+      margin-top: 12px;
+    }
+
+    .resultado {
+      background: #fff;
+      padding: 12px;
+      margin-bottom: 8px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+
+    .resultado strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .resultado small {
+      color: #666;
+    }
+
+    .sin-resultados {
+      color: #777;
+      padding: 10px 0;
+    }
+  </style>
 </head>
+
 <body>
+
+  <section class="buscador-panel">
+    <h2>🔎 Buscar productos</h2>
+
+    <input
+      type="search"
+      id="buscarProducto"
+      placeholder="Buscar por nombre, código de barras, ID o categoría..."
+      autocomplete="off"
+    />
+
+    <div id="resultadosBusqueda"></div>
+  </section>
+
+  <div id="nc-root"></div>
+
+  <script>
+    const buscador = document.getElementById("buscarProducto");
+    const resultados = document.getElementById("resultadosBusqueda");
+
+    let productos = [];
+
+    fetch("../data/catalogo.json")
+      .then(response => {
+        if (!response.ok) {
+          throw new Error("No se pudo cargar el catálogo");
+        }
+        return response.json();
+      })
+      .then(data => {
+        productos = data.products || data.productos || [];
+      })
+      .catch(error => {
+        resultados.innerHTML =
+          '<p class="sin-resultados">No se pudo cargar el catálogo.</p>';
+        console.error(error);
+      });
+
+    buscador.addEventListener("input", function () {
+      const termino = this.value.trim().toLowerCase();
+
+      resultados.innerHTML = "";
+
+      if (!termino) return;
+
+      const encontrados = productos.filter(producto => {
+        const campos = [
+          producto.name,
+          producto.id,
+          producto.barcode,
+          producto.category,
+          producto.cat
+        ];
+
+        return campos.some(campo =>
+          String(campo ?? "").toLowerCase().includes(termino)
+        );
+      }).slice(0, 30);
+
+      if (encontrados.length === 0) {
+        resultados.innerHTML =
+          '<p class="sin-resultados">No se encontraron productos.</p>';
+        return;
+      }
+
+      encontrados.forEach(producto => {
+        const elemento = document.createElement("div");
+        elemento.className = "resultado";
+
+        const nombre = document.createElement("strong");
+        nombre.textContent = producto.name || "Producto sin nombre";
+
+        const detalles = document.createElement("small");
+        detalles.textContent =
+          "ID: " + (producto.id ?? "—") +
+          " | Código: " + (producto.barcode ?? "—") +
+          " | Categoría: " + (producto.category ?? producto.cat ?? "—");
+
+        elemento.appendChild(nombre);
+        elemento.appendChild(detalles);
+        resultados.appendChild(elemento);
+      });
+    });
+  </script>
+
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+
 </body>
 </html>
