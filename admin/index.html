@@ -129,24 +129,41 @@
         return;
       }
 
-      encontrados.forEach(producto => {
-        const elemento = document.createElement("div");
-        elemento.className = "resultado";
+    
+encontrados.forEach(producto => {
+  const elemento = document.createElement("div");
+  elemento.className = "resultado";
 
-        const nombre = document.createElement("strong");
-        nombre.textContent = producto.name || "Producto sin nombre";
+  const nombre = document.createElement("strong");
+  nombre.textContent = producto.name || "Producto sin nombre";
 
-        const detalles = document.createElement("small");
-        detalles.textContent =
-          "ID: " + (producto.id ?? "—") +
-          " | Código: " + (producto.barcode ?? "—") +
-          " | Categoría: " + (producto.category ?? producto.cat ?? "—");
+  const detalles = document.createElement("small");
+  detalles.textContent =
+    "ID: " + (producto.id ?? "—") +
+    " | Código: " + (producto.barcode ?? "—") +
+    " | Categoría: " + (producto.cat ?? producto.category ?? "—");
 
-        elemento.appendChild(nombre);
-        elemento.appendChild(detalles);
-        resultados.appendChild(elemento);
-      });
-    });
+  const boton = document.createElement("button");
+  boton.textContent = "✏️ Editar producto";
+  boton.style.cssText =
+    "display:block;margin-top:10px;padding:9px 14px;" +
+    "background:#198754;color:white;border:0;" +
+    "border-radius:6px;cursor:pointer;";
+
+  boton.addEventListener("click", function() {
+    window.open(
+      "/la-casita-web/admin/#/collections/catalogo/entries/catalogo",
+      "_blank"
+    );
+  });
+
+  elemento.appendChild(nombre);
+  elemento.appendChild(detalles);
+  elemento.appendChild(boton);
+
+  resultados.appendChild(elemento);
+});
+
   </script>
 
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
