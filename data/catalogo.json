@@ -3991,7 +3991,7 @@
       "name": "PIEZA AGUA MINERAL 2 LITROS",
       "price": 25,
       "cat": "bebidas",
-      "img": "",
+      "img": "img/aguamineral2.webp",
       "barcode": "02020200202",
       "stock": 3
     },
