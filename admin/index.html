@@ -183,10 +183,12 @@
           boton.textContent = "✏️ Abrir editor del catálogo";
 
           boton.addEventListener("click", function () {
-            window.open(
-              "/la-casita-web/admin/#/collections/catalogo/entries/catalogo",
-              "_blank"
-            );
+          window.open(
+  window.location.origin +
+  window.location.pathname +
+  "#/collections/catalogo/entries/catalogo",
+  "_blank"
+);
           });
 
           elemento.appendChild(nombre);
