@@ -1,80 +1,89 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Panel · La Casita</title>
 
   <style>
+    * { box-sizing: border-box; }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
       background: #f5f5f5;
+      color: #333;
     }
 
     .buscador-panel {
-      background: #fff;
-      padding: 20px;
+      background: white;
+      padding: 22px;
       border-bottom: 1px solid #ddd;
     }
 
     .buscador-panel h2 {
-      margin: 0 0 12px;
-      color: #333;
+      margin: 0 0 15px;
     }
 
     #buscarProducto {
       width: 100%;
-      max-width: 600px;
-      padding: 12px;
+      max-width: 650px;
+      padding: 13px;
       border: 1px solid #ccc;
       border-radius: 8px;
       font-size: 16px;
-      box-sizing: border-box;
+    }
+
+    .resumen {
+      margin-top: 12px;
+      color: #666;
+      font-size: 13px;
     }
 
     #resultadosBusqueda {
-      max-width: 600px;
-      margin-top: 12px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+      max-width: 1100px;
     }
 
     .resultado {
-      background: #fff;
-      padding: 12px;
-      margin-bottom: 8px;
+      background: white;
       border: 1px solid #ddd;
-      border-radius: 8px;
+      border-radius: 10px;
+      padding: 15px;
     }
 
     .resultado strong {
       display: block;
-      margin-bottom: 5px;
+      margin-bottom: 8px;
     }
 
-    .resultado small {
+    .detalle {
       color: #666;
-      display: block;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .disponible {
+      color: #198754;
+      font-weight: bold;
+    }
+
+    .agotado {
+      color: #dc3545;
+      font-weight: bold;
     }
 
     .sin-resultados {
       color: #777;
-      padding: 10px 0;
+      padding: 12px 0;
     }
 
-    .boton-editar {
-      display: block;
-      margin-top: 10px;
-      padding: 9px 14px;
-      background: #198754;
-      color: white;
-      border: 0;
-      border-radius: 6px;
-      cursor: pointer;
-    }
-
-    .boton-editar:hover {
-      background: #146c43;
+    #nc-root {
+      background: white;
     }
   </style>
 </head>
@@ -82,14 +91,18 @@
 <body>
 
   <section class="buscador-panel">
-    <h2>🔎 Buscar productos</h2>
+    <h2>🔎 Buscador de productos · La Casita</h2>
 
     <input
       type="search"
       id="buscarProducto"
-      placeholder="Buscar por nombre, código de barras, ID o categoría..."
+      placeholder="Nombre, código de barras, ID o categoría..."
       autocomplete="off"
-    />
+    >
+
+    <div class="resumen" id="resumen">
+      Cargando catálogo...
+    </div>
 
     <div id="resultadosBusqueda"></div>
   </section>
@@ -97,109 +110,159 @@
   <div id="nc-root"></div>
 
   <script>
-    (() => {
-      "use strict";
+  (() => {
+    "use strict";
 
-      const buscador = document.getElementById("buscarProducto");
-      const resultados = document.getElementById("resultadosBusqueda");
+    const buscador = document.getElementById("buscarProducto");
+    const resultados = document.getElementById("resultadosBusqueda");
+    const resumen = document.getElementById("resumen");
 
-      let productos = [];
+    let productos = [];
+    let categorias = [];
 
-      // Cargar catálogo
-      fetch("../data/catalogo.json?v=" + Date.now())
-        .then(response => {
-          if (!response.ok) {
-            throw new Error("Error HTTP: " + response.status);
-          }
+    function normalizar(valor) {
+      return String(valor ?? "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .trim();
+    }
 
-          return response.json();
-        })
-        .then(data => {
-          productos = Array.isArray(data.productos)
-            ? data.productos
-            : Array.isArray(data.products)
-              ? data.products
-              : [];
+    function obtenerCategoria(producto) {
+      const id = producto.cat ?? producto.category ?? "";
 
-          console.log("Productos cargados:", productos.length);
+      const categoria = categorias.find(c =>
+        c.id === id
+      );
 
-          if (productos.length === 0) {
-            resultados.textContent =
-              "El catálogo se cargó, pero no se encontraron productos.";
-          }
-        })
-        .catch(error => {
-          console.error("Error cargando catálogo:", error);
+      return categoria
+        ? categoria.emoji + " " + categoria.name
+        : id || "Sin categoría";
+    }
 
-          resultados.textContent =
-            "No se pudo cargar el catálogo. Revisa data/catalogo.json.";
-        });
+    function dibujarProductos(lista) {
+      resultados.innerHTML = "";
 
-      // Buscar productos
-      buscador.addEventListener("input", function () {
-        const termino = this.value.trim().toLowerCase();
+      if (!lista.length) {
+        resultados.innerHTML =
+          '<p class="sin-resultados">No se encontraron productos.</p>';
+        return;
+      }
 
+      lista.forEach(producto => {
+        const elemento = document.createElement("article");
+        elemento.className = "resultado";
+
+        const nombre = document.createElement("strong");
+        nombre.textContent = producto.name || "Producto sin nombre";
+
+        const stock = Number(producto.stock ?? 0);
+        const estado = document.createElement("div");
+
+        estado.className = "detalle " +
+          (stock > 0 ? "disponible" : "agotado");
+
+        estado.textContent = stock > 0
+          ? "● Disponible"
+          : "● Agotado";
+
+        const detalles = document.createElement("div");
+        detalles.className = "detalle";
+
+        detalles.textContent =
+          "ID: " + (producto.id ?? "—") +
+          " | Código: " + (producto.barcode ?? "—") +
+          " | Precio: $" + Number(producto.price ?? 0).toFixed(2) +
+          " | Stock: " + stock +
+          " | Categoría: " + obtenerCategoria(producto);
+
+        elemento.appendChild(nombre);
+        elemento.appendChild(estado);
+        elemento.appendChild(detalles);
+
+        resultados.appendChild(elemento);
+      });
+    }
+
+    function buscar() {
+      const termino = normalizar(buscador.value);
+
+      if (!termino) {
         resultados.innerHTML = "";
+        resumen.textContent =
+          productos.length + " productos disponibles en el catálogo.";
+        return;
+      }
 
-        if (!termino) return;
+      const encontrados = productos.filter(producto => {
+        const campos = [
+          producto.name,
+          producto.id,
+          producto.barcode,
+          producto.cat,
+          producto.category,
+          obtenerCategoria(producto)
+        ];
 
-        const encontrados = productos.filter(producto => {
-          const campos = [
-            producto.name,
-            producto.id,
-            producto.barcode,
-            producto.cat,
-            producto.category
-          ];
-
-          return campos.some(campo =>
-            String(campo ?? "").toLowerCase().includes(termino)
-          );
-        }).slice(0, 30);
-
-        if (encontrados.length === 0) {
-          resultados.textContent = "No se encontraron productos.";
-          return;
-        }
-
-        encontrados.forEach(producto => {
-          const elemento = document.createElement("div");
-          elemento.className = "resultado";
-
-          const nombre = document.createElement("strong");
-          nombre.textContent =
-            producto.name || "Producto sin nombre";
-
-          const detalles = document.createElement("small");
-
-          detalles.textContent =
-            "ID: " + (producto.id ?? "—") +
-            " | Código: " + (producto.barcode ?? "—") +
-            " | Categoría: " +
-            (producto.cat ?? producto.category ?? "—");
-
-          const boton = document.createElement("button");
-          boton.className = "boton-editar";
-          boton.textContent = "✏️ Abrir editor del catálogo";
-
-          boton.addEventListener("click", function () {
-          window.open(
-  window.location.origin +
-  window.location.pathname +
-  "#/collections/catalogo/entries/catalogo",
-  "_blank"
-);
-          });
-
-          elemento.appendChild(nombre);
-          elemento.appendChild(detalles);
-          elemento.appendChild(boton);
-
-          resultados.appendChild(elemento);
-        });
+        return campos.some(campo =>
+          normalizar(campo).includes(termino)
+        );
       });
 
-    })();
+      encontrados.sort((a, b) => {
+        const agotadoA = Number(a.stock ?? 0) <= 0;
+        const agotadoB = Number(b.stock ?? 0) <= 0;
+
+        if (agotadoA !== agotadoB) {
+          return agotadoA ? 1 : -1;
+        }
+
+        return normalizar(a.name).localeCompare(
+          normalizar(b.name)
+        );
+      });
+
+      resumen.textContent =
+        encontrados.length + " productos encontrados.";
+
+      dibujarProductos(encontrados);
+    }
+
+    fetch("../data/catalogo.json?v=" + Date.now())
+      .then(response => {
+        if (!response.ok) {
+          throw new Error("HTTP " + response.status);
+        }
+        return response.json();
+      })
+      .then(data => {
+        productos = Array.isArray(data.productos)
+          ? data.productos
+          : Array.isArray(data.products)
+            ? data.products
+            : [];
+
+        categorias = Array.isArray(data.categorias)
+          ? data.categorias
+          : Array.isArray(data.categories)
+            ? data.categories
+            : [];
+
+        resumen.textContent =
+          productos.length + " productos cargados correctamente.";
+
+        buscador.disabled = false;
+        buscar();
+      })
+      .catch(error => {
+        console.error(error);
+        resumen.textContent =
+          "Error al cargar data/catalogo.json.";
+      });
+
+    buscador.addEventListener("input", buscar);
+
+  })();
   </script>
 
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
