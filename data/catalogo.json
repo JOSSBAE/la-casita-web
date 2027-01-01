@@ -1390,7 +1390,7 @@
       "name": "PIEZA BICARBONATO",
       "price": 3,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/bicarbonato.webp",
       "barcode": "SINBARRAS15",
       "stock": 16
     },
