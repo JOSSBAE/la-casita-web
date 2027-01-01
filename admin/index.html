@@ -82,8 +82,126 @@
       padding: 12px 0;
     }
 
+    button {
+      cursor: pointer;
+      border: 0;
+      border-radius: 7px;
+      padding: 10px 15px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .btn-editar {
+      background: #0d6efd;
+      color: white;
+      margin-top: 12px;
+    }
+
+    .btn-guardar {
+      background: #198754;
+      color: white;
+    }
+
+    .btn-cancelar {
+      background: #6c757d;
+      color: white;
+    }
+
+    .btn-cms {
+      background: #212529;
+      color: white;
+    }
+
+    .editor {
+      display: none;
+      background: white;
+      margin: 22px;
+      padding: 22px;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      max-width: 900px;
+    }
+
+    .editor h2 {
+      margin-top: 0;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .campo {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .campo.completo {
+      grid-column: 1 / -1;
+    }
+
+    .campo label {
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .campo input,
+    .campo textarea,
+    .campo select {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #ccc;
+      border-radius: 7px;
+      font: inherit;
+    }
+
+    .campo textarea {
+      min-height: 75px;
+      resize: vertical;
+    }
+
+    .checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin: 18px 0;
+    }
+
+    .checks label {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 14px;
+    }
+
+    .acciones {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    #mensajeEditor {
+      margin-top: 15px;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
     #nc-root {
       background: white;
+    }
+
+    @media (max-width: 600px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .editor {
+        margin: 12px;
+        padding: 15px;
+      }
     }
   </style>
 </head>
@@ -107,6 +225,114 @@
     <div id="resultadosBusqueda"></div>
   </section>
 
+  <!-- EDITOR INDIVIDUAL -->
+  <section class="editor" id="editorProducto">
+
+    <h2>✏️ Editar producto</h2>
+    <p id="productoSeleccionado"></p>
+
+    <form id="formularioProducto">
+
+      <div class="form-grid">
+
+        <div class="campo">
+          <label for="editId">ID del producto</label>
+          <input id="editId" type="text" readonly>
+        </div>
+
+        <div class="campo">
+          <label for="editNombre">Nombre</label>
+          <input id="editNombre" type="text" required>
+        </div>
+
+        <div class="campo completo">
+          <label for="editDescripcion">Descripción</label>
+          <textarea id="editDescripcion"></textarea>
+        </div>
+
+        <div class="campo">
+          <label for="editPrecio">Precio</label>
+          <input id="editPrecio" type="number" min="0" step="0.01" required>
+        </div>
+
+        <div class="campo">
+          <label for="editStock">Stock</label>
+          <input id="editStock" type="number" min="0" step="1">
+        </div>
+
+        <div class="campo">
+          <label for="editCodigo">Código de barras</label>
+          <input id="editCodigo" type="text">
+        </div>
+
+        <div class="campo">
+          <label for="editCategoria">Categoría</label>
+          <select id="editCategoria"></select>
+        </div>
+
+        <div class="campo completo">
+          <label for="editImagen">Ruta o URL de imagen</label>
+          <input id="editImagen" type="text">
+        </div>
+
+        <div class="campo">
+          <label for="editDescuento">Descuento (%)</label>
+          <input id="editDescuento" type="number" min="0" max="100" step="1">
+        </div>
+
+        <div class="campo">
+          <label for="editPromoFin">Fin de promoción</label>
+          <input id="editPromoFin" type="datetime-local">
+        </div>
+
+      </div>
+
+      <div class="checks">
+        <label>
+          <input type="checkbox" id="editControlPrecio">
+          Control manual del precio
+        </label>
+
+        <label>
+          <input type="checkbox" id="editControlStock">
+          Control manual del stock
+        </label>
+
+        <label>
+          <input type="checkbox" id="editOferta">
+          En oferta
+        </label>
+
+        <label>
+          <input type="checkbox" id="editEnvio">
+          Envío gratis
+        </label>
+
+        <label>
+          <input type="checkbox" id="editStockBajo">
+          Alerta de stock bajo
+        </label>
+      </div>
+
+      <div class="acciones">
+        <button type="submit" class="btn-guardar">
+          Aplicar cambios en pantalla
+        </button>
+
+        <button type="button" class="btn-cancelar" id="cancelarEdicion">
+          Cancelar
+        </button>
+
+        <button type="button" class="btn-cms" id="copiarProducto">
+          Copiar producto editado
+        </button>
+      </div>
+
+      <div id="mensajeEditor"></div>
+
+    </form>
+  </section>
+
   <div id="nc-root"></div>
 
   <script>
@@ -117,8 +343,14 @@
     const resultados = document.getElementById("resultadosBusqueda");
     const resumen = document.getElementById("resumen");
 
+    const editor = document.getElementById("editorProducto");
+    const formulario = document.getElementById("formularioProducto");
+    const mensaje = document.getElementById("mensajeEditor");
+
     let productos = [];
     let categorias = [];
+    let productoActual = null;
+    let productoEditado = null;
 
     function normalizar(valor) {
       return String(valor ?? "")
@@ -131,13 +363,26 @@
     function obtenerCategoria(producto) {
       const id = producto.cat ?? producto.category ?? "";
 
-      const categoria = categorias.find(c =>
-        c.id === id
-      );
+      const categoria = categorias.find(c => c.id === id);
 
       return categoria
         ? categoria.emoji + " " + categoria.name
         : id || "Sin categoría";
+    }
+
+    function cargarCategorias() {
+      const select = document.getElementById("editCategoria");
+
+      select.innerHTML = "";
+
+      categorias.forEach(categoria => {
+        const opcion = document.createElement("option");
+        opcion.value = categoria.id;
+        opcion.textContent =
+          (categoria.emoji || "") + " " + categoria.name;
+
+        select.appendChild(opcion);
+      });
     }
 
     function dibujarProductos(lista) {
@@ -176,9 +421,19 @@
           " | Stock: " + stock +
           " | Categoría: " + obtenerCategoria(producto);
 
+        const boton = document.createElement("button");
+        boton.type = "button";
+        boton.className = "btn-editar";
+        boton.textContent = "✏️ Editar producto";
+
+        boton.addEventListener("click", () => {
+          abrirEditor(producto);
+        });
+
         elemento.appendChild(nombre);
         elemento.appendChild(estado);
         elemento.appendChild(detalles);
+        elemento.appendChild(boton);
 
         resultados.appendChild(elemento);
       });
@@ -228,11 +483,160 @@
       dibujarProductos(encontrados);
     }
 
+    function abrirEditor(producto) {
+      productoActual = producto;
+      productoEditado = null;
+
+      document.getElementById("productoSeleccionado").textContent =
+        "Producto seleccionado: " + producto.name;
+
+      document.getElementById("editId").value =
+        producto.id ?? "";
+
+      document.getElementById("editNombre").value =
+        producto.name ?? "";
+
+      document.getElementById("editDescripcion").value =
+        producto.descripcion ?? "";
+
+      document.getElementById("editPrecio").value =
+        producto.price ?? 0;
+
+      document.getElementById("editStock").value =
+        producto.stock ?? 0;
+
+      document.getElementById("editCodigo").value =
+        producto.barcode ?? "";
+
+      document.getElementById("editCategoria").value =
+        producto.cat ?? producto.category ?? "";
+
+      document.getElementById("editImagen").value =
+        producto.img ?? "";
+
+      document.getElementById("editDescuento").value =
+        producto.descuento ?? 0;
+
+      document.getElementById("editPromoFin").value =
+        producto.promo_fin
+          ? String(producto.promo_fin).slice(0, 16)
+          : "";
+
+      document.getElementById("editControlPrecio").checked =
+        Boolean(producto.control_precio);
+
+      document.getElementById("editControlStock").checked =
+        Boolean(producto.control_stock);
+
+      document.getElementById("editOferta").checked =
+        Boolean(producto.oferta);
+
+      document.getElementById("editEnvio").checked =
+        Boolean(producto.envio_gratis);
+
+      document.getElementById("editStockBajo").checked =
+        Boolean(producto.stock_bajo);
+
+      mensaje.textContent = "";
+
+      editor.style.display = "block";
+
+      editor.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    }
+
+    formulario.addEventListener("submit", event => {
+      event.preventDefault();
+
+      if (!productoActual) return;
+
+      const actualizado = {
+        ...productoActual,
+        name: document.getElementById("editNombre").value.trim(),
+        descripcion: document.getElementById("editDescripcion").value,
+        price: Number(document.getElementById("editPrecio").value),
+        stock: Number(document.getElementById("editStock").value || 0),
+        barcode: document.getElementById("editCodigo").value.trim(),
+        cat: document.getElementById("editCategoria").value,
+        img: document.getElementById("editImagen").value.trim(),
+        descuento: Number(document.getElementById("editDescuento").value || 0),
+        promo_fin: document.getElementById("editPromoFin").value,
+        control_precio: document.getElementById("editControlPrecio").checked,
+        control_stock: document.getElementById("editControlStock").checked,
+        oferta: document.getElementById("editOferta").checked,
+        envio_gratis: document.getElementById("editEnvio").checked,
+        stock_bajo: document.getElementById("editStockBajo").checked
+      };
+
+      productoEditado = actualizado;
+
+      const indice = productos.findIndex(p => p === productoActual);
+
+      if (indice !== -1) {
+        productos[indice] = actualizado;
+      }
+
+      productoActual = actualizado;
+
+      document.getElementById("productoSeleccionado").textContent =
+        "Producto modificado: " + actualizado.name;
+
+      mensaje.textContent =
+        "Cambios aplicados en la vista del panel. " +
+        "Todavía debes copiarlos y guardarlos en Decap CMS para que lleguen a GitHub.";
+
+      buscar();
+    });
+
+    document.getElementById("cancelarEdicion")
+      .addEventListener("click", () => {
+        editor.style.display = "none";
+        productoActual = null;
+        productoEditado = null;
+      });
+
+    document.getElementById("copiarProducto")
+      .addEventListener("click", async () => {
+        if (!productoActual) {
+          mensaje.textContent = "Primero selecciona un producto.";
+          return;
+        }
+
+        const texto = JSON.stringify(
+          productoEditado || productoActual,
+          null,
+          2
+        );
+
+        try {
+          await navigator.clipboard.writeText(texto);
+
+          mensaje.textContent =
+            "Producto copiado. Ahora abre Decap CMS, localiza el producto " +
+            "en la lista, sustituye sus datos y guarda los cambios.";
+
+          window.open(
+            window.location.origin +
+            window.location.pathname +
+            "#/collections/catalogo/entries/catalogo",
+            "_blank"
+          );
+
+        } catch (error) {
+          console.error(error);
+          mensaje.textContent =
+            "No se pudo copiar automáticamente. Revisa los permisos del navegador.";
+        }
+      });
+
     fetch("../data/catalogo.json?v=" + Date.now())
       .then(response => {
         if (!response.ok) {
           throw new Error("HTTP " + response.status);
         }
+
         return response.json();
       })
       .then(data => {
@@ -247,6 +651,8 @@
           : Array.isArray(data.categories)
             ? data.categories
             : [];
+
+        cargarCategorias();
 
         resumen.textContent =
           productos.length + " productos cargados correctamente.";
