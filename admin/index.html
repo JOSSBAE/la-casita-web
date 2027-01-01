@@ -54,11 +54,27 @@
 
     .resultado small {
       color: #666;
+      display: block;
     }
 
     .sin-resultados {
       color: #777;
       padding: 10px 0;
+    }
+
+    .boton-editar {
+      display: block;
+      margin-top: 10px;
+      padding: 9px 14px;
+      background: #198754;
+      color: white;
+      border: 0;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .boton-editar:hover {
+      background: #146c43;
     }
   </style>
 </head>
@@ -81,89 +97,107 @@
   <div id="nc-root"></div>
 
   <script>
-    const buscador = document.getElementById("buscarProducto");
-    const resultados = document.getElementById("resultadosBusqueda");
+    (() => {
+      "use strict";
 
-    let productos = [];
+      const buscador = document.getElementById("buscarProducto");
+      const resultados = document.getElementById("resultadosBusqueda");
 
-    fetch("../data/catalogo.json")
-      .then(response => {
-        if (!response.ok) {
-          throw new Error("No se pudo cargar el catálogo");
+      let productos = [];
+
+      // Cargar catálogo
+      fetch("../data/catalogo.json?v=" + Date.now())
+        .then(response => {
+          if (!response.ok) {
+            throw new Error("Error HTTP: " + response.status);
+          }
+
+          return response.json();
+        })
+        .then(data => {
+          productos = Array.isArray(data.productos)
+            ? data.productos
+            : Array.isArray(data.products)
+              ? data.products
+              : [];
+
+          console.log("Productos cargados:", productos.length);
+
+          if (productos.length === 0) {
+            resultados.textContent =
+              "El catálogo se cargó, pero no se encontraron productos.";
+          }
+        })
+        .catch(error => {
+          console.error("Error cargando catálogo:", error);
+
+          resultados.textContent =
+            "No se pudo cargar el catálogo. Revisa data/catalogo.json.";
+        });
+
+      // Buscar productos
+      buscador.addEventListener("input", function () {
+        const termino = this.value.trim().toLowerCase();
+
+        resultados.innerHTML = "";
+
+        if (!termino) return;
+
+        const encontrados = productos.filter(producto => {
+          const campos = [
+            producto.name,
+            producto.id,
+            producto.barcode,
+            producto.cat,
+            producto.category
+          ];
+
+          return campos.some(campo =>
+            String(campo ?? "").toLowerCase().includes(termino)
+          );
+        }).slice(0, 30);
+
+        if (encontrados.length === 0) {
+          resultados.textContent = "No se encontraron productos.";
+          return;
         }
-        return response.json();
-      })
-      .then(data => {
-        productos = data.products || data.productos || [];
-      })
-      .catch(error => {
-        resultados.innerHTML =
-          '<p class="sin-resultados">No se pudo cargar el catálogo.</p>';
-        console.error(error);
+
+        encontrados.forEach(producto => {
+          const elemento = document.createElement("div");
+          elemento.className = "resultado";
+
+          const nombre = document.createElement("strong");
+          nombre.textContent =
+            producto.name || "Producto sin nombre";
+
+          const detalles = document.createElement("small");
+
+          detalles.textContent =
+            "ID: " + (producto.id ?? "—") +
+            " | Código: " + (producto.barcode ?? "—") +
+            " | Categoría: " +
+            (producto.cat ?? producto.category ?? "—");
+
+          const boton = document.createElement("button");
+          boton.className = "boton-editar";
+          boton.textContent = "✏️ Abrir editor del catálogo";
+
+          boton.addEventListener("click", function () {
+            window.open(
+              "/la-casita-web/admin/#/collections/catalogo/entries/catalogo",
+              "_blank"
+            );
+          });
+
+          elemento.appendChild(nombre);
+          elemento.appendChild(detalles);
+          elemento.appendChild(boton);
+
+          resultados.appendChild(elemento);
+        });
       });
 
-    buscador.addEventListener("input", function () {
-      const termino = this.value.trim().toLowerCase();
-
-      resultados.innerHTML = "";
-
-      if (!termino) return;
-
-      const encontrados = productos.filter(producto => {
-        const campos = [
-          producto.name,
-          producto.id,
-          producto.barcode,
-          producto.category,
-          producto.cat
-        ];
-
-        return campos.some(campo =>
-          String(campo ?? "").toLowerCase().includes(termino)
-        );
-      }).slice(0, 30);
-
-      if (encontrados.length === 0) {
-        resultados.innerHTML =
-          '<p class="sin-resultados">No se encontraron productos.</p>';
-        return;
-      }
-
-    
-encontrados.forEach(producto => {
-  const elemento = document.createElement("div");
-  elemento.className = "resultado";
-
-  const nombre = document.createElement("strong");
-  nombre.textContent = producto.name || "Producto sin nombre";
-
-  const detalles = document.createElement("small");
-  detalles.textContent =
-    "ID: " + (producto.id ?? "—") +
-    " | Código: " + (producto.barcode ?? "—") +
-    " | Categoría: " + (producto.cat ?? producto.category ?? "—");
-
-  const boton = document.createElement("button");
-  boton.textContent = "✏️ Editar producto";
-  boton.style.cssText =
-    "display:block;margin-top:10px;padding:9px 14px;" +
-    "background:#198754;color:white;border:0;" +
-    "border-radius:6px;cursor:pointer;";
-
-  boton.addEventListener("click", function() {
-    window.open(
-      "/la-casita-web/admin/#/collections/catalogo/entries/catalogo",
-      "_blank"
-    );
-  });
-
-  elemento.appendChild(nombre);
-  elemento.appendChild(detalles);
-  elemento.appendChild(boton);
-
-  resultados.appendChild(elemento);
-});
-
+    })();
   </script>
 
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
