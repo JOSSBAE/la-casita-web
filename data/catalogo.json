@@ -3055,7 +3055,7 @@
       "name": "PIEZA FRESCA 2.5L",
       "price": 43,
       "cat": "bebidas",
-      "img": "",
+      "img": "img/fresca-2-5l.webp",
       "barcode": "7501055311804",
       "stock": 5
     },
@@ -3694,7 +3694,7 @@
       "name": "PIEZA CANELITAS MAXI TUBO",
       "price": 36,
       "cat": "galletas",
-      "img": "img/canelitas-maxi-tubo.webp",
+      "img": "img/canelitasmaxitubo.webp",
       "barcode": "7501030000000",
       "stock": 3
     },
@@ -3739,7 +3739,7 @@
       "name": "PIEZA VUALA VAINILLA",
       "price": 22,
       "cat": "abarrotes",
-      "img": "img/vuala-vainilla.webp",
+      "img": "img/vualavainilla.webp",
       "barcode": "828822828",
       "stock": 10
     },
@@ -3757,7 +3757,7 @@
       "name": "PIEZA FLAUTIS SPICYHOT",
       "price": 17,
       "cat": "botanas",
-      "img": "",
+      "img": "img/flautyspicy.webp",
       "barcode": "7503055032024",
       "stock": 9
     },
@@ -3766,7 +3766,7 @@
       "name": "PIEZA SHAMPOO HEAD Y SHOULDER",
       "price": 20,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/shampoo-head-y-shoulder.webp",
       "barcode": "7506195148679",
       "stock": 3
     },
@@ -3775,7 +3775,7 @@
       "name": "PIEZA SHAMPOO CAPRICE MORADO",
       "price": 22,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/shampoocaprice.webp",
       "barcode": "7509546073033",
       "stock": 3
     },
@@ -3793,7 +3793,7 @@
       "name": "PIEZA SHAMPOO SAVILE",
       "price": 21,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/savile.webp",
       "barcode": "7506192505550",
       "stock": 3
     },
@@ -3829,7 +3829,7 @@
       "name": "PIEZA BIG MIX SABOR INGLESA-LIMON",
       "price": 60,
       "cat": "botanas",
-      "img": "",
+      "img": "img/big-mix-sabor-inglesa-limon.webp",
       "barcode": "7500810013113",
       "stock": 1
     },
@@ -3865,7 +3865,7 @@
       "name": "PIEZA TRODDOS RANCHERO 55G",
       "price": 15,
       "cat": "botanas",
-      "img": "img/troddos-ranchero-55g.webp",
+      "img": "img/troddoranchero-ss.webp",
       "barcode": "7501480000000",
       "stock": 3
     },
@@ -3892,7 +3892,7 @@
       "name": "PIEZA TRODDOS QUECHO",
       "price": 15,
       "cat": "botanas",
-      "img": "img/troddos-quecho.webp",
+      "img": "img/troddoquecho.webp",
       "barcode": "7501480000000",
       "stock": 3
     },
@@ -3910,7 +3910,7 @@
       "name": "PIEZA ROLLO PAPEL SUELTO",
       "price": 5,
       "cat": "abarrotes",
-      "img": "img/rollo-papel-suelto.webp",
+      "img": "img/papelsuelto.webp",
       "barcode": "PAPEL SUELTO",
       "stock": 2
     },
@@ -3928,7 +3928,7 @@
       "name": "PIEZA PALITOS DE PAPA STIX CHILE",
       "price": 16,
       "cat": "botanas",
-      "img": "img/palitos-de-papa-stix-chile.webp",
+      "img": "img/palitostix.webp",
       "barcode": "7503020000000",
       "stock": 1
     },
@@ -3937,7 +3937,7 @@
       "name": "PIEZA SUEROX",
       "price": 22,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/suerox.webp",
       "barcode": "9999999099",
       "stock": 6
     },
