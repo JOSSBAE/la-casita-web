@@ -1120,7 +1120,7 @@
       "name": "PIEZA DETERGENTE FOCA",
       "price": 25,
       "cat": "limpieza",
-      "img": "",
+      "img": "img/detergente-foca.webp",
       "barcode": "7501026026560",
       "stock": 3
     },
@@ -2623,7 +2623,7 @@
       "name": "PIEZA DETERGENTE FOCA LIQUIDO",
       "price": 22,
       "cat": "limpieza",
-      "img": "",
+      "img": "img/detergente-foca-liquido.webp",
       "barcode": "7501026028038",
       "stock": 5
     },
@@ -3631,7 +3631,7 @@
       "name": "PIEZA DETERGENTE FOCA CHICO",
       "price": 15,
       "cat": "limpieza",
-      "img": "",
+      "img": "img/detergentefocachico.webp",
       "barcode": "09339393939339399392",
       "stock": 3
     },
