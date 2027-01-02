@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -133,7 +132,8 @@ mensaje:"",
 galeriaAbierta:false,
 imagenes:[],
 cargandoImagenes:false,
-errorGaleria:""
+errorGaleria:"",
+busquedaImagen:""
 };
 },
 
@@ -190,13 +190,14 @@ this.setState({
 galeriaAbierta:true,
 cargandoImagenes:true,
 errorGaleria:"",
-imagenes:[]
+imagenes:[],
+busquedaImagen:""
 });
 this.cargarImagenes();
 },
 
 cerrarGaleria:function(){
-this.setState({galeriaAbierta:false});
+this.setState({galeriaAbierta:false,busquedaImagen:""});
 },
 
 cargarImagenes:function(){
@@ -305,6 +306,104 @@ producto.cat,producto.category
 });
 
 const producto=productos[this.state.seleccionado];
+
+const renderGaleria = () => {
+  if(!this.state.galeriaAbierta) return null;
+
+  const busquedaImg = normalizar(this.state.busquedaImagen);
+  const imagenesFiltradas = this.state.imagenes
+    .filter((imagen)=>{
+      if(!busquedaImg) return true;
+      return normalizar(imagen.nombre).includes(busquedaImg);
+    })
+    .sort((a,b)=>a.nombre.localeCompare(b.nombre,"es",{sensitivity:"base"}));
+
+  return h("div",{className:"modal-fondo"},[
+    h("div",{className:"modal"},[
+      h("div",{className:"modal-cabecera"},[
+        h("h2",{},"🖼️ Imágenes de La Casita"),
+        h("button",{
+          className:"btn-peligro",
+          onClick:this.cerrarGaleria
+        },"Cerrar")
+      ]),
+
+      h("p",{className:"nota"},
+        "Selecciona una imagen de la carpeta img/ de tu repositorio. " +
+        "Puedes buscar por nombre para encontrarla más rápido."),
+
+      h("input",{
+        className:"buscador",
+        type:"search",
+        placeholder:"🔍 Buscar imagen por nombre (ej. coca, sabritas, zuko...)",
+        value:this.state.busquedaImagen,
+        onChange:(e)=>this.setState({busquedaImagen:e.target.value})
+      }),
+
+      h("button",{
+        className:"btn-secundario",
+        onClick:this.cargarImagenes
+      },"↻ Actualizar galería"),
+
+      this.state.cargandoImagenes
+        ? h("div",{className:"estado-galeria"},"Cargando imágenes desde GitHub...")
+        : null,
+
+      this.state.errorGaleria
+        ? h("div",{className:"estado-galeria"},[
+            h("p",{},this.state.errorGaleria),
+            h("p",{className:"nota"},
+              "Comprueba que el repositorio sea público y que exista la carpeta img/.")
+          ])
+        : null,
+
+      !this.state.cargandoImagenes &&
+      !this.state.errorGaleria &&
+      this.state.imagenes.length > 0
+        ? h("div",{className:"contador"},
+            imagenesFiltradas.length + " imagen" +
+            (imagenesFiltradas.length === 1 ? "" : "es") +
+            " encontrada" + (imagenesFiltradas.length === 1 ? "" : "s") +
+            " de " + this.state.imagenes.length + " disponibles."
+          )
+        : null,
+
+      !this.state.cargandoImagenes &&
+      !this.state.errorGaleria &&
+      this.state.imagenes.length > 0 &&
+      imagenesFiltradas.length === 0
+        ? h("div",{className:"sin-resultados"},
+            busquedaImg
+              ? 'No hay imágenes que coincidan con "' + this.state.busquedaImagen + '".'
+              : "No se encontraron imágenes en la carpeta img/."
+          )
+        : null,
+
+      !this.state.cargandoImagenes &&
+      !this.state.errorGaleria &&
+      imagenesFiltradas.length > 0
+        ? h("div",{className:"galeria"},
+            imagenesFiltradas.map((imagen)=>{
+              return h("div",{
+                className:"tarjeta-imagen",
+                key:imagen.ruta
+              },[
+                h("img",{
+                  src:imagen.url,
+                  alt:imagen.nombre
+                }),
+                h("small",{},imagen.nombre),
+                h("button",{
+                  className:"btn-principal",
+                  onClick:()=>this.seleccionarImagen(imagen)
+                },"Usar imagen")
+              ]);
+            })
+          )
+        : null
+    ])
+  ]);
+};
 
 return h("div",{className:"panel"},[
 
@@ -469,65 +568,7 @@ this.state.mensaje
 ?h("div",{className:"mensaje"},this.state.mensaje)
 :null,
 
-this.state.galeriaAbierta
-?h("div",{className:"modal-fondo"},[
-h("div",{className:"modal"},[
-h("div",{className:"modal-cabecera"},[
-h("h2",{},"🖼️ Imágenes de La Casita"),
-h("button",{
-className:"btn-peligro",
-onClick:this.cerrarGaleria
-},"Cerrar")
-]),
-
-h("p",{className:"nota"},
-"Selecciona una imagen de la carpeta img/ de tu repositorio."),
-
-h("button",{
-className:"btn-secundario",
-onClick:this.cargarImagenes
-},"↻ Actualizar galería"),
-
-this.state.cargandoImagenes
-?h("div",{className:"estado-galeria"},"Cargando imágenes desde GitHub...")
-:null,
-
-this.state.errorGaleria
-?h("div",{className:"estado-galeria"},[
-h("p",{},this.state.errorGaleria),
-h("p",{className:"nota"},
-"Comprueba que el repositorio sea público y que exista la carpeta img/.")
-])
-:null,
-
-!this.state.cargandoImagenes&&
-!this.state.errorGaleria&&
-this.state.imagenes.length===0
-?h("div",{className:"estado-galeria"},
-"No se encontraron imágenes en img/.")
-:null,
-
-h("div",{className:"galeria"},
-this.state.imagenes.map((imagen)=>{
-return h("div",{
-className:"tarjeta-imagen",
-key:imagen.ruta
-},[
-h("img",{
-src:imagen.url,
-alt:imagen.nombre
-}),
-h("small",{},imagen.nombre),
-h("button",{
-className:"btn-principal",
-onClick:()=>this.seleccionarImagen(imagen)
-},"Usar imagen")
-]);
-})
-)
-])
-])
-:null
+renderGaleria()
 ]);
 }
 });
