@@ -78,7 +78,7 @@
       "cat": "dulces",
       "img": "img/mazapan.webp",
       "barcode": "724869000000",
-      "stock": 39
+      "stock": 37
     },
     {
       "id": "oreop",
@@ -141,7 +141,7 @@
       "cat": "chocolates",
       "img": "img/bocadin.webp",
       "barcode": "757528000000",
-      "stock": 40
+      "stock": 35
     },
     {
       "id": "chiclescanels",
@@ -159,7 +159,7 @@
       "cat": "dulces",
       "img": "img/rockaleta.webp",
       "barcode": "7501010000000",
-      "stock": 15
+      "stock": 12
     },
     {
       "id": "cucharamix",
@@ -177,7 +177,7 @@
       "cat": "dulces",
       "img": "img/miniskinkles.webp",
       "barcode": "SINBARRAS100",
-      "stock": 6
+      "stock": 5
     },
     {
       "id": "chipiletas",
@@ -222,7 +222,7 @@
       "cat": "botanas",
       "img": "img/chips-fuego.webp",
       "barcode": "757528000000",
-      "stock": 14
+      "stock": 9
     },
     {
       "id": "chipss",
@@ -276,7 +276,7 @@
       "cat": "chocolates",
       "img": "img/paleta-payaso.webp",
       "barcode": "7622200000000",
-      "stock": 2
+      "stock": 0
     },
     {
       "id": "tutsipop",
@@ -330,7 +330,7 @@
       "cat": "energetizantes",
       "img": "img/powerade-azul.webp",
       "barcode": "7501060000000",
-      "stock": 7
+      "stock": 6
     },
     {
       "id": "frutsi",
@@ -348,7 +348,7 @@
       "cat": "bebidas",
       "img": "img/coca-cola-2-5lt.webp",
       "barcode": "7501060000000",
-      "stock": 9
+      "stock": 6
     },
     {
       "id": "coca15",
@@ -366,7 +366,7 @@
       "cat": "abarrotes",
       "img": "img/tortilla.webp",
       "barcode": "11",
-      "stock": 3
+      "stock": 1.5
     },
     {
       "id": "crakisf",
@@ -375,7 +375,7 @@
       "cat": "botanas",
       "img": "img/crakis-fuego.webp",
       "barcode": "20804039",
-      "stock": 7
+      "stock": 6
     },
     {
       "id": "crakisa",
@@ -474,7 +474,7 @@
       "cat": "sopas",
       "img": "img/sopa-nissin-pollo.webp",
       "barcode": "70662140031",
-      "stock": 8
+      "stock": 7
     },
     {
       "id": "nissinc",
@@ -483,7 +483,7 @@
       "cat": "sopas",
       "img": "img/sopa-nissin-camaron-habanero-y-limon.webp",
       "barcode": "7503060000000",
-      "stock": 15
+      "stock": 8
     },
     {
       "id": "fanta",
@@ -501,7 +501,7 @@
       "cat": "bebidas",
       "img": "",
       "barcode": "7501055303786",
-      "stock": 3
+      "stock": 2
     },
     {
       "id": "mirinda",
@@ -519,7 +519,7 @@
       "cat": "bebidas",
       "img": "img/manzanita.webp",
       "barcode": "818111",
-      "stock": 1
+      "stock": 0
     },
     {
       "id": "sprite",
@@ -564,7 +564,7 @@
       "cat": "botanas",
       "img": "img/sabritas-crujiente-jalapeno.webp",
       "barcode": "7500480000000",
-      "stock": 10
+      "stock": 7
     },
     {
       "id": "crujfh",
@@ -573,7 +573,7 @@
       "cat": "botanas",
       "img": "img/crujientes-flamin-hot.webp",
       "barcode": "7500480000000",
-      "stock": 9
+      "stock": 8
     },
     {
       "id": "cheetosb",
@@ -600,7 +600,7 @@
       "cat": "abarrotes",
       "img": "img/huevo.webp",
       "barcode": "20202",
-      "stock": 215
+      "stock": 212
     },
     {
       "id": "voltmora",
@@ -735,7 +735,7 @@
       "cat": "botanas",
       "img": "img/cheetos-poff.webp",
       "barcode": "7500480000000",
-      "stock": 7
+      "stock": 6
     },
     {
       "id": "emppir",
@@ -798,7 +798,7 @@
       "cat": "galletas",
       "img": "img/galletas-globitos.webp",
       "barcode": "724865000000",
-      "stock": 9
+      "stock": 7
     },
     {
       "id": "bizcoch",
@@ -852,7 +852,7 @@
       "cat": "botanas",
       "img": "img/sabritas-crema-y-especias.webp",
       "barcode": "7500480000000",
-      "stock": 6
+      "stock": 4
     },
     {
       "id": "cheetosj",
@@ -879,7 +879,7 @@
       "cat": "bebidas",
       "img": "img/coca-cola-3l.webp",
       "barcode": "7501060000000",
-      "stock": 7
+      "stock": 3
     },
     {
       "id": "aguamin",
@@ -951,7 +951,7 @@
       "cat": "abarrotes",
       "img": "img/garrafon-de-agua.webp",
       "barcode": "9192929293",
-      "stock": 3
+      "stock": 2
     },
     {
       "id": "soda",
@@ -987,7 +987,7 @@
       "cat": "bebidas",
       "img": "img/fuze-tea.webp",
       "barcode": "7501060000000",
-      "stock": 8
+      "stock": 6
     },
     {
       "id": "cacahuate_cheetos",
@@ -1014,7 +1014,7 @@
       "cat": "snacks",
       "img": "img/palomitas-preparadas.webp",
       "barcode": "9292929",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "papasq",
@@ -1041,7 +1041,7 @@
       "cat": "botanas",
       "img": "img/doritos-dinamita.webp",
       "barcode": "7500480000000",
-      "stock": 10
+      "stock": 9
     },
     {
       "id": "icecola",
@@ -1212,7 +1212,7 @@
       "cat": "galletas",
       "img": "img/emperador-nuez.webp",
       "barcode": "7500480000000",
-      "stock": 2
+      "stock": 1
     },
     {
       "id": "chokis",
@@ -1284,7 +1284,7 @@
       "cat": "bebidas",
       "img": "img/jugo-bida-fresa.webp",
       "barcode": "7501010000000",
-      "stock": 14
+      "stock": 13
     },
     {
       "id": "uffoc",
@@ -1347,7 +1347,7 @@
       "cat": "bebidas",
       "img": "img/jugo-bida-mango.webp",
       "barcode": "7501010000000",
-      "stock": 13
+      "stock": 12
     },
     {
       "id": "sabfh",
@@ -1356,7 +1356,7 @@
       "cat": "botanas",
       "img": "img/sabritas-flamin-hot.webp",
       "barcode": "7500480000000",
-      "stock": 7
+      "stock": 6
     },
     {
       "id": "royal",
@@ -1464,7 +1464,7 @@
       "cat": "abarrotes",
       "img": "img/recarga-50.webp",
       "barcode": "20202",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "nissinhp",
@@ -1554,7 +1554,7 @@
       "cat": "bebidas",
       "img": "img/agua-bluebay-sabor-fresa.webp",
       "barcode": "20857936",
-      "stock": 5
+      "stock": 3
     },
     {
       "id": "andinietas",
@@ -1572,7 +1572,7 @@
       "cat": "abarrotes",
       "img": "img/recarga-30.webp",
       "barcode": "109292",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "sapito",
@@ -1599,7 +1599,7 @@
       "cat": "abarrotes",
       "img": "img/recarga-20.webp",
       "barcode": "1020292",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "pieza-rc-cola-237-ml-7501198356182",
@@ -1608,7 +1608,7 @@
       "cat": "bebidas",
       "img": "",
       "barcode": "7501198356182",
-      "stock": 39
+      "stock": 38
     },
     {
       "id": "pieza-rc-cola-355-ml-7501198355420",
@@ -1617,7 +1617,7 @@
       "cat": "bebidas",
       "img": "",
       "barcode": "7501198355420",
-      "stock": 12
+      "stock": 10
     },
     {
       "id": "pieza-rc-cola-2-l-06717401",
@@ -1626,7 +1626,7 @@
       "cat": "bebidas",
       "img": "",
       "barcode": "06717401",
-      "stock": 18
+      "stock": 17
     },
     {
       "id": "pieza-rc-cola-600-ml-7501198356250",
@@ -1977,7 +1977,7 @@
       "cat": "dulces",
       "img": "img/max-air.webp",
       "barcode": "7622200000000",
-      "stock": 40
+      "stock": 38
     },
     {
       "id": "bubulubu",
@@ -2085,7 +2085,7 @@
       "cat": "snacks",
       "img": "img/solo-queso-y-jalapeno.webp",
       "barcode": "9292992",
-      "stock": 0
+      "stock": -1
     },
     {
       "id": "saborig",
@@ -2094,7 +2094,7 @@
       "cat": "botanas",
       "img": "img/sabritones-original.webp",
       "barcode": "7500480000000",
-      "stock": 4
+      "stock": 3
     },
     {
       "id": "paletabx",
@@ -2211,7 +2211,7 @@
       "cat": "galletas",
       "img": "img/pan-nito-bimbo.webp",
       "barcode": "7501000000000",
-      "stock": 6
+      "stock": 4
     },
     {
       "id": "tubopr",
@@ -2265,7 +2265,7 @@
       "cat": "botanas",
       "img": "img/ruffles-queso-48g.webp",
       "barcode": "7500480000000",
-      "stock": 7
+      "stock": 6
     },
     {
       "id": "doritos_3d",
@@ -2274,7 +2274,7 @@
       "cat": "botanas",
       "img": "img/doritos-3d-flamin-hot.webp",
       "barcode": "100192000000",
-      "stock": 7
+      "stock": 6
     },
     {
       "id": "sabrejitas",
@@ -2409,7 +2409,7 @@
       "cat": "snacks",
       "img": "img/donachocolate.webp",
       "barcode": "7503050000000",
-      "stock": 5
+      "stock": 4
     },
     {
       "id": "dona_fresa",
@@ -2463,7 +2463,7 @@
       "cat": "gaming",
       "img": "img/xbox-1-hora.webp",
       "barcode": "1029292",
-      "stock": 0
+      "stock": -1
     },
     {
       "id": "nutrile",
@@ -2472,7 +2472,7 @@
       "cat": "abarrotes",
       "img": "img/nutri-leche.webp",
       "barcode": "949394000000000",
-      "stock": 4
+      "stock": 3
     },
     {
       "id": "pieza-1-control-xbox-01292982823",
@@ -2486,11 +2486,11 @@
     {
       "id": "bolzazafh",
       "name": "PIEZA BOLZAZA CHEETOS FLAMIN HOT",
-      "price": 27,
+      "price": 28,
       "cat": "botanas",
       "img": "img/bolzaza-cheetos-flamin-hot.webp",
       "barcode": "7500480000000",
-      "stock": 10
+      "stock": 4
     },
     {
       "id": "pakfh",
@@ -2513,7 +2513,7 @@
     {
       "id": "bolzazar",
       "name": "PIEZA BOLZAZA RUFFLES",
-      "price": 27,
+      "price": 28,
       "cat": "botanas",
       "img": "img/bolzaza-ruffles.webp",
       "barcode": "7500480000000",
@@ -2522,7 +2522,7 @@
     {
       "id": "bolzazat",
       "name": "PIEZA BOLZAZA CHEETOS TORCIDOS",
-      "price": 27,
+      "price": 28,
       "cat": "botanas",
       "img": "img/bolzaza-cheetos-torcidos.webp",
       "barcode": "7500480000000",
@@ -2562,7 +2562,7 @@
       "cat": "abarrotes",
       "img": "img/aceite-justo-vegetal-800ml.webp",
       "barcode": "7501040000000",
-      "stock": 5
+      "stock": 4
     },
     {
       "id": "aceitenut",
@@ -2652,7 +2652,7 @@
       "cat": "snacks",
       "img": "img/helado-en-vaso-grande-cookis-and-cream.webp",
       "barcode": "787424000000",
-      "stock": 8
+      "stock": 5
     },
     {
       "id": "heladon",
@@ -2715,7 +2715,7 @@
       "cat": "botanas",
       "img": "img/troddos-atrevidos.webp",
       "barcode": "99887766677",
-      "stock": 9
+      "stock": 8
     },
     {
       "id": "vuala",
@@ -2850,7 +2850,7 @@
       "cat": "abarrotes",
       "img": "img/salchichas-chimex.webp",
       "barcode": "987886677",
-      "stock": 37
+      "stock": 23
     },
     {
       "id": "pralina",
@@ -2868,7 +2868,7 @@
       "cat": "abarrotes",
       "img": "img/recarga-10.webp",
       "barcode": "2929292",
-      "stock": 0
+      "stock": 1
     },
     {
       "id": "milky",
@@ -2922,7 +2922,7 @@
       "cat": "botanas",
       "img": "img/fritos-chorizo-medianas.webp",
       "barcode": "7500480000000",
-      "stock": 5
+      "stock": 4
     },
     {
       "id": "pakmez",
@@ -2958,7 +2958,7 @@
       "cat": "abarrotes",
       "img": "img/vasos-desechables.webp",
       "barcode": "SINBARRAS8",
-      "stock": 37
+      "stock": 17
     },
     {
       "id": "boingmc",
@@ -3030,7 +3030,7 @@
       "cat": "galletas",
       "img": "img/bunuelos.webp",
       "barcode": "7503020000000",
-      "stock": 4
+      "stock": 3
     },
     {
       "id": "coca25d",
@@ -3048,7 +3048,7 @@
       "cat": "abarrotes",
       "img": "img/great-value-te-negro.webp",
       "barcode": "7506500000000",
-      "stock": 6
+      "stock": 4
     },
     {
       "id": "pieza-fresca-2-5l-7501055311804",
@@ -3075,7 +3075,7 @@
       "cat": "abarrotes",
       "img": "img/mayonesa-mediana.webp",
       "barcode": "7501000000000",
-      "stock": 3
+      "stock": 2
     },
     {
       "id": "orbit",
@@ -3084,7 +3084,7 @@
       "cat": "dulces",
       "img": "img/orbit-chicle.webp",
       "barcode": "7502270000000",
-      "stock": 2
+      "stock": 19
     },
     {
       "id": "capitan",
@@ -3102,7 +3102,7 @@
       "cat": "bebidas",
       "img": "img/jugo-de-osos.webp",
       "barcode": "9228283",
-      "stock": 28
+      "stock": 26
     },
     {
       "id": "botanitas",
@@ -3174,7 +3174,7 @@
       "cat": "abarrotes",
       "img": "img/papel-bano-completo-4pz.webp",
       "barcode": "20805357",
-      "stock": 7
+      "stock": 6
     },
     {
       "id": "nutriled",
@@ -3300,7 +3300,7 @@
       "cat": "galletas",
       "img": "img/barritas-marinela.webp",
       "barcode": "7501030000000",
-      "stock": 4
+      "stock": 3
     },
     {
       "id": "chipsahoy",
@@ -3372,7 +3372,7 @@
       "cat": "abarrotes",
       "img": "img/arroz-great-value.webp",
       "barcode": "8777780000000",
-      "stock": 3
+      "stock": 2
     },
     {
       "id": "pakdark",
@@ -3426,7 +3426,7 @@
       "cat": "snacks",
       "img": "img/mini-pizzas.webp",
       "barcode": "2929939393",
-      "stock": 1
+      "stock": 0
     },
     {
       "id": "cheetosmix",
@@ -3552,7 +3552,7 @@
       "cat": "botanas",
       "img": "img/pringless.webp",
       "barcode": "7501010000000",
-      "stock": 3
+      "stock": 2
     },
     {
       "id": "skittles_moras",
@@ -3588,7 +3588,7 @@
       "cat": "botanas",
       "img": "img/fritoschile.webp",
       "barcode": "7500480000000",
-      "stock": 3
+      "stock": 2
     },
     {
       "id": "maruchan_camaron_hab",
@@ -3660,7 +3660,7 @@
       "cat": "abarrotes",
       "img": "img/yomifresa.webp",
       "barcode": "7501020000000",
-      "stock": 1
+      "stock": 0
     },
     {
       "id": "yomi_vainilla",
@@ -3669,7 +3669,7 @@
       "cat": "abarrotes",
       "img": "img/yomivainilla.webp",
       "barcode": "7501020000000",
-      "stock": 2
+      "stock": 1
     },
     {
       "id": "maiz_palomero",
@@ -3741,7 +3741,7 @@
       "cat": "abarrotes",
       "img": "img/vuala-vainilla.webp",
       "barcode": "828822828",
-      "stock": 12
+      "stock": 10
     },
     {
       "id": "polvorones_suelto",
@@ -3975,7 +3975,7 @@
       "cat": "abarrotes",
       "img": "",
       "barcode": "MEDIA CREMA",
-      "stock": 5
+      "stock": 4
     },
     {
       "id": "nissin_camaron_normal",
@@ -4196,5 +4196,5 @@
       "id": "promo_combo_pizza_bida"
     }
   ],
-  "generado": "2026-12-31T23:52:03.859Z"
+  "generado": "2027-01-02T06:37:03.000Z"
 }
