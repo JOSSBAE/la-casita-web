@@ -3703,7 +3703,7 @@
       "name": "PIEZA RASTRILLO RASER",
       "price": 21,
       "cat": "abarrotes",
-      "img": "img/rastrillo-raser.webp",
+      "img": "img/rastrillo.webp",
       "barcode": "20800321",
       "stock": 2
     },
@@ -3784,7 +3784,7 @@
       "name": "PIEZA JABON ESCUDO ANTIBACTERIAL",
       "price": 19,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/jabonescudo.webp",
       "barcode": "7506425652716",
       "stock": 2
     },
@@ -3802,7 +3802,7 @@
       "name": "PIEZA RAID KILLER",
       "price": 25,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/raidkiller.webp",
       "barcode": "7591005574007",
       "stock": 1
     },
@@ -3820,7 +3820,7 @@
       "name": "PIEZA JUMEX UVA LITRO",
       "price": 32,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/jumexuvalitro.webp",
       "barcode": "88898",
       "stock": 2
     },
@@ -3955,7 +3955,7 @@
       "name": "PIEZA LECHE FORTY DESLACTOSADA",
       "price": 26,
       "cat": "abarrotes",
-      "img": "img/leche-forty-deslactosada.webp",
+      "img": "img/fortydeslac.webp",
       "barcode": "200202000000",
       "stock": 2
     },
