@@ -499,7 +499,7 @@
       "name": "PIEZA FRESCA",
       "price": 23,
       "cat": "bebidas",
-      "img": "",
+      "img": "img/fresca.webp",
       "barcode": "7501055303786",
       "stock": 2
     },
@@ -3973,7 +3973,7 @@
       "name": "PIEZA MEDIA CREMA",
       "price": 23,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/mediacrema.webp",
       "barcode": "MEDIA CREMA",
       "stock": 4
     },
@@ -3982,7 +3982,7 @@
       "name": "PIEZA SOPA NISSIN CAMARON NORMAL",
       "price": 17,
       "cat": "sopas",
-      "img": "img/sopa-nissin-camaron-normal.webp",
+      "img": "img/nissincamaronnormal.webp",
       "barcode": "NISSIN CAMARON",
       "stock": 3
     },
@@ -4060,7 +4060,7 @@
     },
     {
       "barcode": "PROMO-PIZZA",
-      "img": "",
+      "img": "img/mini-pizzas.webp",
       "descuento": 15,
       "price": 40,
       "name": "PIZZA INDIVIDUAL 22 CM",
@@ -4105,7 +4105,7 @@
     },
     {
       "barcode": "PROMO-HELADO-CC-P",
-      "img": "",
+      "img": "img/helado-en-vaso-normal-cookis-and-cream.webp",
       "descuento": 0,
       "price": 15,
       "name": "HELADO COOKIES & CREAM VASO PEQUEÑO",
