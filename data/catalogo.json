@@ -3712,7 +3712,7 @@
       "name": "PIEZA POLVORONES MAXI TUBO",
       "price": 37,
       "cat": "galletas",
-      "img": "img/polvorones-maxi-tubo.webp",
+      "img": "img/polvoronesmaxitubo.webp",
       "barcode": "7501030000000",
       "stock": 3
     },
@@ -3748,7 +3748,7 @@
       "name": "PIEZA POLVORONES SUELTO",
       "price": 3,
       "cat": "abarrotes",
-      "img": "img/polvorones-suelto.webp",
+      "img": "img/polvoroness.webp",
       "barcode": "8767777777",
       "stock": 11
     },
@@ -3856,7 +3856,7 @@
       "name": "PIEZA PAN MOLIDO 250G",
       "price": 21,
       "cat": "abarrotes",
-      "img": "",
+      "img": "img/panmolido.webp",
       "barcode": "06172242",
       "stock": 2
     },
